@@ -1,0 +1,128 @@
+TAP Got it -> Got it @926,499
+SAVE f00_current n=4 pkg=True sample=['⁇  View', '⁇  Swerve', 'The model is not loaded', 'Close the full screen view.']
+SAVE f01_relaunch n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120']
+MISS App settings
+TAP ⚙ -> ⚙ @867,152
+SAVE f02_settings n=8 pkg=True sample=['App settings', 'Appearance', 'Language · System default', 'Theme · Bambu  ›', 'Model view · Solid', 'Units · mm', 'Accent colour — available&#10;Pink — in development&#10;Grey — unavailable', 'Close']
+TAP Language -> Language · System default @540,927
+SAVE f03_language n=5 pkg=True sample=['Choose language', 'System default', 'Русский', 'English', 'CANCEL']
+TAP Русский -> Русский @540,1187
+SAVE f04_after_ru n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120']
+MISS App settings
+MISS Настройки приложения
+TAP ⚙ -> ⚙ @867,152
+SAVE f05_settings2 n=8 pkg=True sample=['Настройки приложения', 'Внешний вид', 'Язык · Русский', 'Тема · Bambu  ›', 'Вид модели · Сплошной', 'Единицы · мм', 'Акцентный цвет — работает&#10;Розовый — в разработке&#10;Серый — недоступно', 'Закрыть']
+TAP Тема -> Тема · Bambu  › @540,1069
+SAVE f06_theme n=15 pkg=True sample=['Выберите оформление', 'Один интерфейс · четыре цветовые темы', 'Bambu ✓', 'Графит · зелёный', 'Orca', 'Графит · бирюзовый', 'Prusa', 'Графит · оранжевый']
+TAP Отмена -> Отмена @540,1713
+MISS Закрыть
+MISS Close
+MISS Модель
+MISS Model
+SAVE f07_model n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS Deploy a full-screen 3D view
+MISS Развернуть 3D-просмотр на весь экран
+MISS ⛶
+SAVE f08_fs3d n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+SAVE f09_fs3d_back n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS Печать
+MISS Print
+SAVE f10_print n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS Камера
+MISS Camera
+SAVE f11_camera n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS Закрыть
+MISS Close
+MISS Печать
+MISS Print
+MISS Файлы
+MISS Files
+SAVE f13_files n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS Закрыть
+MISS Close
+MISS Отмена
+MISS Cancel
+MISS OK
+MISS ОК
+MISS v0.120
+MISS Version 0.120
+MISS 0.120
+SAVE f14_update n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS ОК
+MISS OK
+MISS Позже
+MISS Later
+MISS Отмена
+MISS Cancel
+MISS Модель
+MISS Model
+MISS ＋
+MISS Open model
+MISS Открыть
+SAVE f15_picker n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS cube20
+MISS Download
+MISS Загрузки
+MISS Files
+MISS Файлы
+MISS Download
+MISS Загрузки
+MISS Documents
+MISS Документы
+SAVE f16_picker_dl n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+MISS cube20
+SAVE f17_after_import n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home']
+COVER c280_f10
+SAVE c280_f10_start n=48 pkg=True sample=['H2C ▾', 'ABS ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.120']
+TAP Модель -> Модель @32,595
+TAP Подготовка -> Подготовка @85,583
+TAP Нарезка -> Нарезка @139,595
+TAP Просмотр -> Просмотр @193,595
+TAP Печать -> Печать @247,595
+TAP Печать -> Печать @247,595
+SAVE c280_f10_print n=31 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.120', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние']
+TAP Камера -> Камера @78,439
+SAVE c280_f10_camera n=4 pkg=True sample=['Камера · Bambu Lab H2C', 'Сначала подключите принтер по Wi‑Fi.', 'Подключить по Wi‑Fi', 'Закрыть']
+TAP Закрыть -> Закрыть @140,412
+COVER_REC {"tag": "c280_f10", "w": 280, "font": 1.0, "start_ok": true, "tabs": ["Модель", "Подготовка", "Нарезка", "Просмотр", "Печать"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+COVER c280_f13
+SAVE c280_f13_start n=48 pkg=True sample=['H2C ▾', 'ABS ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.120']
+TAP Модель -> Модель @32,595
+TAP Подготовка -> Подготовка @85,583
+TAP Нарезка -> Нарезка @139,583
+TAP Просмотр -> Просмотр @193,583
+TAP Печать -> Печать @247,595
+TAP Печать -> Печать @247,595
+SAVE c280_f13_print n=30 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.120', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние']
+TAP Камера -> Камера @78,492
+SAVE c280_f13_camera n=4 pkg=True sample=['Камера · Bambu Lab H2C', 'Сначала подключите принтер по Wi‑Fi.', 'Подключить по Wi‑Fi', 'Закрыть']
+TAP Закрыть -> Закрыть @140,421
+COVER_REC {"tag": "c280_f13", "w": 280, "font": 1.3, "start_ok": true, "tabs": ["Модель", "Подготовка", "Нарезка", "Просмотр", "Печать"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+COVER c320_f10
+SAVE c320_f10_start n=48 pkg=True sample=['H2C ▾', 'ABS ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.120']
+TAP Модель -> Модель @40,591
+TAP Подготовка -> Подготовка @100,579
+TAP Нарезка -> Нарезка @160,591
+TAP Просмотр -> Просмотр @220,591
+TAP Печать -> Печать @280,591
+TAP Печать -> Печать @280,591
+SAVE c320_f10_print n=31 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.120', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние']
+TAP Камера -> Камера @90,443
+SAVE c320_f10_camera n=4 pkg=True sample=['Камера · Bambu Lab H2C', 'Сначала подключите принтер по Wi‑Fi.', 'Подключить по Wi‑Fi', 'Закрыть']
+TAP Закрыть -> Закрыть @160,392
+COVER_REC {"tag": "c320_f10", "w": 320, "font": 1.0, "start_ok": true, "tabs": ["Модель", "Подготовка", "Нарезка", "Просмотр", "Печать"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+COVER c320_f13
+SAVE c320_f13_start n=48 pkg=True sample=['H2C ▾', 'ABS ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.120']
+TAP Модель -> Модель @40,591
+TAP Подготовка -> Подготовка @100,579
+TAP Нарезка -> Нарезка @160,579
+TAP Просмотр -> Просмотр @220,579
+TAP Печать -> Печать @280,591
+TAP Печать -> Печать @280,591
+SAVE c320_f13_print n=30 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.120', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние']
+TAP Камера -> Камера @90,496
+SAVE c320_f13_camera n=4 pkg=True sample=['Камера · Bambu Lab H2C', 'Сначала подключите принтер по Wi‑Fi.', 'Подключить по Wi‑Fi', 'Закрыть']
+TAP Закрыть -> Закрыть @160,421
+COVER_REC {"tag": "c320_f13", "w": 320, "font": 1.3, "start_ok": true, "tabs": ["Модель", "Подготовка", "Нарезка", "Просмотр", "Печать"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+SAVE f99_restored n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120']
+FOLLOWUP_DONE

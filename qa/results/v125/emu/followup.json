@@ -1,0 +1,282 @@
+{
+  "update_labels": [
+    "Up to date",
+    "You have the latest version v0.125. No download was started.",
+    "OK"
+  ],
+  "update_pkg": true,
+  "update_no_download": true,
+  "update_offers_old": false,
+  "ams_labels": [
+    "Connect · Bambu Lab A1 №1",
+    "Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.",
+    "⌕ Найти по Wi‑Fi",
+    "Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.",
+    "Адрес в Wi‑Fi",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    "Серийный номер",
+    "Код с экрана принтера",
+    "?",
+    "Enter access code",
+    "CANCEL",
+    "CONNECT",
+    "Часть адреса 1",
+    "Часть адреса 2",
+    "Часть адреса 3",
+    "Часть адреса 4",
+    "Где найти код доступа",
+    "Показать код"
+  ],
+  "ams_wifi": true,
+  "second_tap_labels": [
+    "Connect · Bambu Lab A1 №1",
+    "Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.",
+    "⌕ Найти по Wi‑Fi",
+    "Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.",
+    "Адрес в Wi‑Fi",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    "Серийный номер",
+    "Код с экрана принтера",
+    "?",
+    "Enter access code",
+    "CANCEL",
+    "CONNECT",
+    "Часть адреса 1",
+    "Часть адреса 2",
+    "Часть адреса 3",
+    "Часть адреса 4",
+    "Где найти код доступа",
+    "Показать код"
+  ],
+  "second_tap_connect": true,
+  "fu_cloud_labels": [
+    "Internet and cloud",
+    "The slicer currently talks to the printer over home Wi‑Fi.",
+    "Bambu Lab does not provide an official cloud login for a third-party phone app. Bambu Connect is computer-only. Developer Mode works only on the home network and turns cloud off.",
+    "You can watch and manage printers over the internet in the official Bambu Handy app. Home Wi‑Fi in this slicer stays available.",
+    "Open Bambu Handy",
+    "Connect over Wi‑Fi",
+    "Close"
+  ],
+  "fu_cloud_width": {
+    "bounds": [
+      10,
+      694,
+      1069,
+      1706
+    ],
+    "w_px": 1059,
+    "h_px": 1012,
+    "screen_w": 1069,
+    "ratio": 0.991
+  },
+  "cloud_closed": true,
+  "land_xml_rotation_before": "1",
+  "land_xml_rotation": "1",
+  "land_root": [
+    0,
+    0,
+    2400,
+    1080
+  ],
+  "land_print_labels": [
+    "Print",
+    "FPS —",
+    "⚙",
+    "v0.125",
+    "Bambu Lab A1 №1",
+    "Список принтеров · 4",
+    "▾",
+    "Farm",
+    "All printers and their status. Printing is not started from here.",
+    "No connection · 3",
+    "Bambu Lab H2C",
+    "Not connected · tap to select and connect",
+    "Bambu Lab A1 №1",
+    "Not connected · tap to select and connect",
+    "Model",
+    "Prepare",
+    "Slice",
+    "Preview",
+    "Print",
+    "App frame rate",
+    "App settings",
+    "Version 0.125. Check for updates",
+    "Bambu Lab H2C · Not connected · tap to select and connect",
+    "Bambu Lab A1 №1 · Not connected · tap to select and connect",
+    "Модель",
+    "Подготовка",
+    "Нарезка",
+    "Просмотр",
+    "Печать"
+  ],
+  "land_farm": true,
+  "land_refresh_first": false,
+  "land_camera_after_scroll": true,
+  "land_camera_labels": [
+    "Camera · Bambu Lab A1 №1",
+    "First connect the printer over Wi‑Fi.",
+    "Connect over Wi‑Fi",
+    "Close"
+  ],
+  "land_wifi": true,
+  "land_watch": false,
+  "land_camera_width": {
+    "bounds": [
+      10,
+      249,
+      2389,
+      831
+    ],
+    "w_px": 2379,
+    "h_px": 582,
+    "screen_w": 2389,
+    "ratio": 0.996
+  },
+  "dialog_widths": {
+    "default_camera": {
+      "bounds": [
+        10,
+        909,
+        1069,
+        1491
+      ],
+      "w_px": 1059,
+      "h_px": 582,
+      "screen_w": 1069,
+      "ratio": 0.991
+    },
+    "c280_f10_camera": {
+      "bounds": [
+        4,
+        196,
+        276,
+        443
+      ],
+      "w_px": 272,
+      "h_px": 247,
+      "screen_w": 276,
+      "ratio": 0.986
+    },
+    "c280_f13_camera": {
+      "bounds": [
+        4,
+        179,
+        276,
+        460
+      ],
+      "w_px": 272,
+      "h_px": 281,
+      "screen_w": 276,
+      "ratio": 0.986
+    },
+    "c320_f10_camera": {
+      "bounds": [
+        4,
+        196,
+        316,
+        443
+      ],
+      "w_px": 312,
+      "h_px": 247,
+      "screen_w": 316,
+      "ratio": 0.987
+    },
+    "c320_f13_camera": {
+      "bounds": [
+        4,
+        179,
+        316,
+        460
+      ],
+      "w_px": 312,
+      "h_px": 281,
+      "screen_w": 316,
+      "ratio": 0.987
+    },
+    "c320_f15_camera": {
+      "bounds": [
+        4,
+        172,
+        316,
+        467
+      ],
+      "w_px": 312,
+      "h_px": 295,
+      "screen_w": 316,
+      "ratio": 0.987
+    },
+    "fold600_camera": {
+      "bounds": [
+        4,
+        330,
+        596,
+        562
+      ],
+      "w_px": 592,
+      "h_px": 232,
+      "screen_w": 596,
+      "ratio": 0.993
+    },
+    "land_ok_camera": {
+      "bounds": [
+        10,
+        249,
+        2389,
+        831
+      ],
+      "w_px": 2379,
+      "h_px": 582,
+      "screen_w": 2389,
+      "ratio": 0.996
+    },
+    "cloud_panel": {
+      "bounds": [
+        10,
+        694,
+        1069,
+        1706
+      ],
+      "w_px": 1059,
+      "h_px": 1012,
+      "screen_w": 1069,
+      "ratio": 0.991
+    },
+    "fold600_cloud": {
+      "bounds": [
+        4,
+        250,
+        596,
+        642
+      ],
+      "w_px": 592,
+      "h_px": 392,
+      "screen_w": 596,
+      "ratio": 0.993
+    },
+    "fu_cloud": {
+      "bounds": [
+        10,
+        694,
+        1069,
+        1706
+      ],
+      "w_px": 1059,
+      "h_px": 1012,
+      "screen_w": 1069,
+      "ratio": 0.991
+    }
+  }
+}

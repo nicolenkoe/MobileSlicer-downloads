@@ -1,0 +1,152 @@
+Модель	Model
+Подготовка	Prepare
+Нарезка	Slice
+Просмотр	Preview
+Предпросмотр	Preview
+Печать	Print
+Настройки приложения	App settings
+Язык	Language
+Язык · 	Language · 
+Как в системе	System default
+Русский	Русский
+Выберите язык	Choose language
+Подгот.	Prep.
+Резка	Slice
+Слои	Layers
+Гран.	Bounds
+Удал.	Delete
+Повор.	Rotate
+Размер	Size
+Масштаб	Scale
+Поворот	Rotate
+Сдвиг	Move
+Копии	Copies
+Границы	Bounds
+Удалить	Delete
+Ещё	More
+Подготовка →	Prepare →
+Далее: нарезка →	Next: slice →
+Далее: предпросмотр →	Next: preview →
+Далее: печать →	Next: print →
+Принтер и пластик	Printer and filament
+Материал	Filament
+Качество	Quality
+Заполнение	Infill
+Поддержки	Supports
+Прилипание	Bed adhesion
+Прилипание к столу	Bed adhesion
+Температура и скорость	Temperature and speed
+Покрытие стола	Build plate type
+Слой, мм	Layer height, mm
+Стенки	Wall loops
+Заполнение, %	Infill, %
+Верхние слои	Top layers
+Нижние слои	Bottom layers
+Сопло, °C	Nozzle, °C
+Стол, °C	Bed, °C
+Сопло: 	Nozzle: 
+Стол: 	Bed: 
+Стол 	Plate 
+＋ Стол	+ Plate
+＋ Новый стол	+ New plate
+Светлая	Light
+Графит · зелёный	Graphite · green
+Графит · бирюзовый	Graphite · cyan
+Графит · оранжевый	Graphite · orange
+Белый · синий	White · blue
+Выберите оформление	Choose appearance
+Один интерфейс · четыре цветовые темы	One interface · four themes
+Тему можно изменить в настройках позже.	You can change the theme later in settings.
+Внешний вид	Appearance
+Тема · 	Theme · 
+Закрыть	Close
+Отмена	Cancel
+ОК	OK
+Понятно	Got it
+Сохранить	Save
+Применить	Apply
+Назад	Back
+Проверить сертификат	Verify certificate
+▶ Смотреть видео	▶ Watch video
+▣ Камера принтера	▣ Printer camera
+▤ Файлы принтера	▤ Printer files
+Файлы принтера	Printer files
+Повторная печать	Reprint
+▶ Повторить печать	▶ Reprint
+Повторить печать?	Reprint this file?
+Сортировка	Sort
+Сортировка файлов	Sort files
+По имени	Name
+По размеру	Size
+По дате	Date
+Поиск в текущей папке	Search this folder
+↑ Папка	↑ Parent
+Папка	Folder
+Состояние принтера	Printer status
+Подключить принтер	Connect printer
+Настройки подключения	Connection settings
+↻ Обновить состояние	↻ Refresh status
+Введите LAN Access Code	Enter LAN Access Code
+Введите код доступа	Enter access code
+Где найти LAN-код	Where to find the LAN code
+Где найти LAN Access Code	Where to find LAN Access Code
+Подключение · 	Connect · 
+Подключиться	Connect
+Локальная сеть · серийный номер и LAN-код нужны для авторизации.	Local network · serial number and LAN access code are required.
+Код доступа не введён. Нажмите ?, чтобы узнать, где его найти.	Access code is missing. Tap ? to find it.
+Проверьте IP-адрес принтера.	Check printer IP address.
+Не удалось открыть защищённое видео	Unable to open secure video
+Защищённый RTSPS · авторизация по LAN-коду.	Secure RTSPS · LAN access code authentication.
+Формат видео или описание потока не поддерживается	Video format or stream description is unsupported
+Поток не получен	No video stream received
+Сертификат или TLS-соединение не прошли проверку	Certificate or TLS verification failed
+Подтвердите сертификат камеры	Confirm camera certificate
+Сертификат камеры совпадает	Camera certificate matches
+Сертификат камеры изменился	Camera certificate changed
+Цветной проект · локальная нарезка, тест	Multi-colour project · local slicing (test)
+Нарезать цветную модель	Slice multi-colour model
+Сохранить цветной 3MF	Save coloured 3MF
+Предпросмотр цветов →	Colour preview →
+Цветная нарезка · тест	Multi-colour slicing · test
+Траектории по цветам · отправка отключена	Toolpaths by colour · sending disabled
+Передать 3MF	Upload 3MF
+Передать G-code · тест	Upload G-code · test
+Готов	Ready
+Пауза	Paused
+Завершено	Finished
+Задание прервано	Job interrupted
+Печать будет отменена.	The print will be cancelled.
+Правый · Vortek	Right · Vortek
+Левый · обычное сопло	Left · standard nozzle
+Левый	Left
+Правый	Right
+AMS · катушки и сушка	AMS · spools and drying
+Дополнительно	More
+Подключение через интернет	Internet connection
+Уведомления	Notifications
+Обновить сейчас	Update now
+Позже	Later
+Проверить обновление	Check for updates
+Обновление	Update
+Нужна свежая нарезка	Fresh slicing required
+Выберите катушку 	Select spool 
+Авторасстановка	Auto arrange
+Автоориент.	Auto orient
+Разрез плоскостью · тест	Plane cut · test
+Авто (профиль Orca)	Auto (Orca profile)
+Без юбки и каймы	No skirt or brim
+Юбка (skirt)	Skirt
+Кайма (brim)	Brim
+В разработке	In development
+Недоступно	Unavailable
+● Работает	● Available
+◉ В разработке	◉ In development
+○ Недоступно	○ Unavailable
+мм	mm
+ г	 g
+ мин	 min
+ ч	 h
+ · тест	 · test
+ (тест)	 (test)
+ · не подходит	 · incompatible
+ · выбран ранее	 · previously selected

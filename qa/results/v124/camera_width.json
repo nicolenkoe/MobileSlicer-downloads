@@ -1,0 +1,197 @@
+[
+  {
+    "name": "v124_default",
+    "bounds": [
+      10,
+      909,
+      1069,
+      1491
+    ],
+    "w_px": 1059,
+    "w_dp": 403.4,
+    "screen_px": 1080,
+    "screen_dp": 411.4,
+    "ratio": 0.981,
+    "looks_540": false
+  },
+  {
+    "name": "v123_default",
+    "bounds": [
+      21,
+      909,
+      1059,
+      1491
+    ],
+    "w_px": 1038,
+    "w_dp": 395.4,
+    "screen_px": 1080,
+    "screen_dp": 411.4,
+    "ratio": 0.961,
+    "looks_540": false
+  },
+  {
+    "name": "v124_c280_f10",
+    "bounds": [
+      4,
+      196,
+      276,
+      443
+    ],
+    "w_px": 272,
+    "w_dp": 272.0,
+    "screen_px": 280,
+    "screen_dp": 280.0,
+    "ratio": 0.971,
+    "looks_540": false
+  },
+  {
+    "name": "v123_c280_f10",
+    "bounds": [
+      8,
+      196,
+      272,
+      443
+    ],
+    "w_px": 264,
+    "w_dp": 264.0,
+    "screen_px": 280,
+    "screen_dp": 280.0,
+    "ratio": 0.943,
+    "looks_540": false
+  },
+  {
+    "name": "v124_c320_f10",
+    "bounds": [
+      4,
+      209,
+      316,
+      431
+    ],
+    "w_px": 312,
+    "w_dp": 312.0,
+    "screen_px": 320,
+    "screen_dp": 320.0,
+    "ratio": 0.975,
+    "looks_540": false
+  },
+  {
+    "name": "v123_c320_f10",
+    "bounds": [
+      8,
+      209,
+      312,
+      431
+    ],
+    "w_px": 304,
+    "w_dp": 304.0,
+    "screen_px": 320,
+    "screen_dp": 320.0,
+    "ratio": 0.95,
+    "looks_540": false
+  },
+  {
+    "name": "v124_c280_f13",
+    "bounds": [
+      4,
+      179,
+      276,
+      460
+    ],
+    "w_px": 272,
+    "w_dp": 272.0,
+    "screen_px": 280,
+    "screen_dp": 280.0,
+    "ratio": 0.971,
+    "looks_540": false
+  },
+  {
+    "name": "v124_c320_f13",
+    "bounds": [
+      4,
+      179,
+      316,
+      460
+    ],
+    "w_px": 312,
+    "w_dp": 312.0,
+    "screen_px": 320,
+    "screen_dp": 320.0,
+    "ratio": 0.975,
+    "looks_540": false
+  },
+  {
+    "name": "v124_c320_f15",
+    "bounds": [
+      4,
+      172,
+      316,
+      467
+    ],
+    "w_px": 312,
+    "w_dp": 312.0,
+    "screen_px": 320,
+    "screen_dp": 320.0,
+    "ratio": 0.975,
+    "looks_540": false
+  },
+  {
+    "name": "v124_fold600",
+    "bounds": [
+      4,
+      330,
+      596,
+      562
+    ],
+    "w_px": 592,
+    "w_dp": 592.0,
+    "screen_px": 600,
+    "screen_dp": 600.0,
+    "ratio": 0.987,
+    "looks_540": false
+  },
+  {
+    "name": "v123_fold600",
+    "bounds": [
+      30,
+      330,
+      570,
+      562
+    ],
+    "w_px": 540,
+    "w_dp": 540.0,
+    "screen_px": 600,
+    "screen_dp": 600.0,
+    "ratio": 0.9,
+    "looks_540": true
+  },
+  {
+    "name": "v124_land",
+    "bounds": [
+      10,
+      249,
+      2389,
+      831
+    ],
+    "w_px": 2379,
+    "w_dp": 906.3,
+    "screen_px": 2400,
+    "screen_dp": 914.3,
+    "ratio": 0.991,
+    "looks_540": false
+  },
+  {
+    "name": "v123_land",
+    "bounds": [
+      491,
+      249,
+      1909,
+      831
+    ],
+    "w_px": 1418,
+    "w_dp": 540.2,
+    "screen_px": 2400,
+    "screen_dp": 914.3,
+    "ratio": 0.591,
+    "looks_540": true
+  }
+]

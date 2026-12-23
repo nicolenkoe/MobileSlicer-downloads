@@ -1,0 +1,8 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/%d0%90%d0%b4%d0%bc%d0%b8%d0%bd/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+System.Management.Automation.RemoteException
+Signer #1 certificate DN: CN=MobileSlicer Local Release, OU=MobileSlicer, O=MobileSlicer, L=Local, C=RU
+Signer #1 certificate SHA-256 digest: e3ff4c66a8d928b51cbc97e7ebc4a2fb81ac4e44e20fbcddc23e3a255a04ba39
+Signer #1 certificate SHA-1 digest: 4e1ac94443418bee2c1e59f88ac4bd8392d1e96e

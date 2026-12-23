@@ -1,0 +1,152 @@
+{
+  "skip_visible": false,
+  "files_labels": [
+    "Connect · Bambu Lab H2C",
+    "Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.",
+    "⌕ Найти по Wi‑Fi",
+    "Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.",
+    "Адрес в Wi‑Fi",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    "Серийный номер",
+    "Код с экрана принтера",
+    "?",
+    "Enter access code",
+    "CANCEL",
+    "CONNECT",
+    "Часть адреса 1",
+    "Часть адреса 2",
+    "Часть адреса 3",
+    "Часть адреса 4",
+    "Где найти код доступа",
+    "Показать код"
+  ],
+  "files_wifi": true,
+  "ams_labels": [
+    "Connect · Bambu Lab H2C",
+    "Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.",
+    "⌕ Найти по Wi‑Fi",
+    "Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.",
+    "Адрес в Wi‑Fi",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    "Серийный номер",
+    "Код с экрана принтера",
+    "?",
+    "Enter access code",
+    "CANCEL",
+    "CONNECT",
+    "Часть адреса 1",
+    "Часть адреса 2",
+    "Часть адреса 3",
+    "Часть адреса 4",
+    "Где найти код доступа",
+    "Показать код"
+  ],
+  "ams_action": true,
+  "second_tap_labels": [
+    "Connect · Bambu Lab H2C",
+    "Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.",
+    "⌕ Найти по Wi‑Fi",
+    "Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.",
+    "Адрес в Wi‑Fi",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    "Серийный номер",
+    "Код с экрана принтера",
+    "?",
+    "Enter access code",
+    "CANCEL",
+    "CONNECT",
+    "Часть адреса 1",
+    "Часть адреса 2",
+    "Часть адреса 3",
+    "Часть адреса 4",
+    "Где найти код доступа",
+    "Показать код"
+  ],
+  "second_tap_connect": true,
+  "land_root": {
+    "xml_rotation": "1",
+    "user_rotation": "1",
+    "bounds": [
+      2400,
+      1080
+    ],
+    "wm": "Physical size: 1080x2400"
+  },
+  "land_print": {
+    "xml_rotation": "1",
+    "user_rotation": "1",
+    "bounds": [
+      2400,
+      1080
+    ],
+    "wm": "Physical size: 1080x2400"
+  },
+  "land_farm": true,
+  "land_skip": false,
+  "land_camera_found": true,
+  "land_after_scroll": {
+    "xml_rotation": "1",
+    "user_rotation": "1",
+    "bounds": [
+      2400,
+      1080
+    ],
+    "wm": "Physical size: 1080x2400"
+  },
+  "land_camera_labels": [
+    "Camera · Bambu Lab H2C",
+    "First connect the printer over Wi‑Fi.",
+    "Connect over Wi‑Fi",
+    "Close"
+  ],
+  "land_camera_root": {
+    "xml_rotation": "1",
+    "user_rotation": "1",
+    "bounds": null,
+    "wm": "Physical size: 1080x2400"
+  },
+  "land_wifi": true,
+  "land_reason": true,
+  "land_watch": false,
+  "land_expand": false,
+  "land_camera_width": {
+    "bounds": [
+      10,
+      249,
+      2389,
+      831
+    ],
+    "w_px": 2379,
+    "h_px": 582,
+    "screen_w": 2389,
+    "ratio": 0.996
+  },
+  "land_fs_blocked": true,
+  "restored": {
+    "xml_rotation": "0",
+    "user_rotation": "0",
+    "bounds": [
+      1080,
+      2400
+    ],
+    "wm": "Physical size: 1080x2400"
+  }
+}

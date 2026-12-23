@@ -1,0 +1,741 @@
+  Class descriptor  : 'Lru/mobile/slicer/CameraStage$1;'
+  Access flags      : 0x0000 ()
+  Superclass        : 'Landroid/view/ScaleGestureDetector$SimpleOnScaleGestureListener;'
+  Interfaces        -
+  Static fields     -
+  Instance fields   -
+    #0              : (in Lru/mobile/slicer/CameraStage$1;)
+      name          : 'this$0'
+      type          : 'Lru/mobile/slicer/CameraStage;'
+      access        : 0x1010 (FINAL SYNTHETIC)
+  Direct methods    -
+    #0              : (in Lru/mobile/slicer/CameraStage$1;)
+      name          : '<init>'
+      type          : '(Lru/mobile/slicer/CameraStage;)V'
+      access        : 0x10000 (CONSTRUCTOR)
+      code          -
+      registers     : 2
+      ins           : 2
+      outs          : 1
+      insns size    : 6 16-bit code units
+4a5f60:                                        |[4a5f60] ru.mobile.slicer.CameraStage$1.<init>:(Lru/mobile/slicer/CameraStage;)V
+4a5f70: 5b01 9a56                              |0000: iput-object v1, v0, Lru/mobile/slicer/CameraStage$1;.this$0:Lru/mobile/slicer/CameraStage; // field@569a
+4a5f74: 7010 db08 0000                         |0002: invoke-direct {v0}, Landroid/view/ScaleGestureDetector$SimpleOnScaleGestureListener;.<init>:()V // method@08db
+4a5f7a: 0e00                                   |0005: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=26
+      locals        :
+        0x0000 - 0x0006 reg=0 this Lru/mobile/slicer/CameraStage$1;
+        0x0000 - 0x0006 reg=1 (null) Lru/mobile/slicer/CameraStage;
+
+  Virtual methods   -
+    #0              : (in Lru/mobile/slicer/CameraStage$1;)
+      name          : 'onScale'
+      type          : '(Landroid/view/ScaleGestureDetector;)Z'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 5
+      ins           : 2
+      outs          : 4
+      insns size    : 26 16-bit code units
+4a5f1c:                                        |[4a5f1c] ru.mobile.slicer.CameraStage$1.onScale:(Landroid/view/ScaleGestureDetector;)Z
+4a5f2c: 5430 9a56                              |0000: iget-object v0, v3, Lru/mobile/slicer/CameraStage$1;.this$0:Lru/mobile/slicer/CameraStage; // field@569a
+4a5f30: 5431 9a56                              |0002: iget-object v1, v3, Lru/mobile/slicer/CameraStage$1;.this$0:Lru/mobile/slicer/CameraStage; // field@569a
+4a5f34: 7110 31f1 0100                         |0004: invoke-static {v1}, Lru/mobile/slicer/CameraStage;.access$0:(Lru/mobile/slicer/CameraStage;)F // method@f131
+4a5f3a: 0a01                                   |0007: move-result v1
+4a5f3c: 6e10 df08 0400                         |0008: invoke-virtual {v4}, Landroid/view/ScaleGestureDetector;.getScaleFactor:()F // method@08df
+4a5f42: 0a02                                   |000b: move-result v2
+4a5f44: c821                                   |000c: mul-float/2addr v1, v2
+4a5f46: 6e10 dd08 0400                         |000d: invoke-virtual {v4}, Landroid/view/ScaleGestureDetector;.getFocusX:()F // method@08dd
+4a5f4c: 0a02                                   |0010: move-result v2
+4a5f4e: 6e10 de08 0400                         |0011: invoke-virtual {v4}, Landroid/view/ScaleGestureDetector;.getFocusY:()F // method@08de
+4a5f54: 0a04                                   |0014: move-result v4
+4a5f56: 7140 32f1 1042                         |0015: invoke-static {v0, v1, v2, v4}, Lru/mobile/slicer/CameraStage;.access$1:(Lru/mobile/slicer/CameraStage;FFF)V // method@f132
+4a5f5c: 1214                                   |0018: const/4 v4, #int 1 // #1
+4a5f5e: 0f04                                   |0019: return v4
+      catches       : (none)
+      positions     :
+        0x0000 line=28
+        0x0018 line=29
+      locals        :
+        0x0000 - 0x001a reg=3 this Lru/mobile/slicer/CameraStage$1;
+        0x0000 - 0x001a reg=4 (null) Landroid/view/ScaleGestureDetector;
+
+  source_file_idx   : 10032 (CameraStage.java)
+
+  Class descriptor  : 'Lru/mobile/slicer/CameraStage$2;'
+  Access flags      : 0x0000 ()
+  Superclass        : 'Landroid/view/GestureDetector$SimpleOnGestureListener;'
+  Interfaces        -
+  Static fields     -
+  Instance fields   -
+    #0              : (in Lru/mobile/slicer/CameraStage$2;)
+      name          : 'this$0'
+      type          : 'Lru/mobile/slicer/CameraStage;'
+      access        : 0x1010 (FINAL SYNTHETIC)
+  Direct methods    -
+    #0              : (in Lru/mobile/slicer/CameraStage$2;)
+      name          : '<init>'
+      type          : '(Lru/mobile/slicer/CameraStage;)V'
+      access        : 0x10000 (CONSTRUCTOR)
+      code          -
+      registers     : 2
+      ins           : 2
+      outs          : 1
+      insns size    : 6 16-bit code units
+4a6028:                                        |[4a6028] ru.mobile.slicer.CameraStage$2.<init>:(Lru/mobile/slicer/CameraStage;)V
+4a6038: 5b01 9b56                              |0000: iput-object v1, v0, Lru/mobile/slicer/CameraStage$2;.this$0:Lru/mobile/slicer/CameraStage; // field@569b
+4a603c: 7010 9108 0000                         |0002: invoke-direct {v0}, Landroid/view/GestureDetector$SimpleOnGestureListener;.<init>:()V // method@0891
+4a6042: 0e00                                   |0005: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=32
+      locals        :
+        0x0000 - 0x0006 reg=0 this Lru/mobile/slicer/CameraStage$2;
+        0x0000 - 0x0006 reg=1 (null) Lru/mobile/slicer/CameraStage;
+
+  Virtual methods   -
+    #0              : (in Lru/mobile/slicer/CameraStage$2;)
+      name          : 'onDoubleTap'
+      type          : '(Landroid/view/MotionEvent;)Z'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 6
+      ins           : 2
+      outs          : 4
+      insns size    : 36 16-bit code units
+4a5f7c:                                        |[4a5f7c] ru.mobile.slicer.CameraStage$2.onDoubleTap:(Landroid/view/MotionEvent;)Z
+4a5f8c: 5440 9b56                              |0000: iget-object v0, v4, Lru/mobile/slicer/CameraStage$2;.this$0:Lru/mobile/slicer/CameraStage; // field@569b
+4a5f90: 7110 31f1 0000                         |0002: invoke-static {v0}, Lru/mobile/slicer/CameraStage;.access$0:(Lru/mobile/slicer/CameraStage;)F // method@f131
+4a5f96: 0a00                                   |0005: move-result v0
+4a5f98: 1401 6666 863f                         |0006: const v1, #float 1.05 // #3f866666
+4a5f9e: 2d00 0001                              |0009: cmpl-float v0, v0, v1
+4a5fa2: 1211                                   |000b: const/4 v1, #int 1 // #1
+4a5fa4: 3d00 0800                              |000c: if-lez v0, 0014 // +0008
+4a5fa8: 5445 9b56                              |000e: iget-object v5, v4, Lru/mobile/slicer/CameraStage$2;.this$0:Lru/mobile/slicer/CameraStage; // field@569b
+4a5fac: 6e10 40f1 0500                         |0010: invoke-virtual {v5}, Lru/mobile/slicer/CameraStage;.resetZoom:()V // method@f140
+4a5fb2: 0f01                                   |0013: return v1
+4a5fb4: 5440 9b56                              |0014: iget-object v0, v4, Lru/mobile/slicer/CameraStage$2;.this$0:Lru/mobile/slicer/CameraStage; // field@569b
+4a5fb8: 6e10 d008 0500                         |0016: invoke-virtual {v5}, Landroid/view/MotionEvent;.getX:()F // method@08d0
+4a5fbe: 0a02                                   |0019: move-result v2
+4a5fc0: 6e10 d208 0500                         |001a: invoke-virtual {v5}, Landroid/view/MotionEvent;.getY:()F // method@08d2
+4a5fc6: 0a05                                   |001d: move-result v5
+4a5fc8: 1503 2040                              |001e: const/high16 v3, #int 1075838976 // #4020
+4a5fcc: 7140 32f1 3052                         |0020: invoke-static {v0, v3, v2, v5}, Lru/mobile/slicer/CameraStage;.access$1:(Lru/mobile/slicer/CameraStage;FFF)V // method@f132
+4a5fd2: 0f01                                   |0023: return v1
+      catches       : (none)
+      positions     :
+        0x0000 line=38
+        0x0014 line=39
+        0x0023 line=40
+      locals        :
+        0x0000 - 0x0024 reg=4 this Lru/mobile/slicer/CameraStage$2;
+        0x0000 - 0x0024 reg=5 (null) Landroid/view/MotionEvent;
+
+    #1              : (in Lru/mobile/slicer/CameraStage$2;)
+      name          : 'onSingleTapConfirmed'
+      type          : '(Landroid/view/MotionEvent;)Z'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 3
+      ins           : 2
+      outs          : 1
+      insns size    : 34 16-bit code units
+4a5fd4:                                        |[4a5fd4] ru.mobile.slicer.CameraStage$2.onSingleTapConfirmed:(Landroid/view/MotionEvent;)Z
+4a5fe4: 5412 9b56                              |0000: iget-object v2, v1, Lru/mobile/slicer/CameraStage$2;.this$0:Lru/mobile/slicer/CameraStage; // field@569b
+4a5fe8: 7110 31f1 0200                         |0002: invoke-static {v2}, Lru/mobile/slicer/CameraStage;.access$0:(Lru/mobile/slicer/CameraStage;)F // method@f131
+4a5fee: 0a02                                   |0005: move-result v2
+4a5ff0: 1400 6666 863f                         |0006: const v0, #float 1.05 // #3f866666
+4a5ff6: 2e02 0200                              |0009: cmpg-float v2, v2, v0
+4a5ffa: 3c02 1500                              |000b: if-gtz v2, 0020 // +0015
+4a5ffe: 5412 9b56                              |000d: iget-object v2, v1, Lru/mobile/slicer/CameraStage$2;.this$0:Lru/mobile/slicer/CameraStage; // field@569b
+4a6002: 7110 33f1 0200                         |000f: invoke-static {v2}, Lru/mobile/slicer/CameraStage;.access$2:(Lru/mobile/slicer/CameraStage;)Ljava/lang/Runnable; // method@f133
+4a6008: 0c02                                   |0012: move-result-object v2
+4a600a: 3802 0d00                              |0013: if-eqz v2, 0020 // +000d
+4a600e: 5412 9b56                              |0015: iget-object v2, v1, Lru/mobile/slicer/CameraStage$2;.this$0:Lru/mobile/slicer/CameraStage; // field@569b
+4a6012: 7110 33f1 0200                         |0017: invoke-static {v2}, Lru/mobile/slicer/CameraStage;.access$2:(Lru/mobile/slicer/CameraStage;)Ljava/lang/Runnable; // method@f133
+4a6018: 0c02                                   |001a: move-result-object v2
+4a601a: 7210 eaa9 0200                         |001b: invoke-interface {v2}, Ljava/lang/Runnable;.run:()V // method@a9ea
+4a6020: 1212                                   |001e: const/4 v2, #int 1 // #1
+4a6022: 0f02                                   |001f: return v2
+4a6024: 1202                                   |0020: const/4 v2, #int 0 // #0
+4a6026: 0f02                                   |0021: return v2
+      catches       : (none)
+      positions     :
+        0x0000 line=34
+        0x0020 line=35
+      locals        :
+        0x0000 - 0x0022 reg=1 this Lru/mobile/slicer/CameraStage$2;
+        0x0000 - 0x0022 reg=2 (null) Landroid/view/MotionEvent;
+
+  source_file_idx   : 10032 (CameraStage.java)
+
+  Class descriptor  : 'Lru/mobile/slicer/CameraStage;'
+  Access flags      : 0x0010 (FINAL)
+  Superclass        : 'Landroid/widget/FrameLayout;'
+  Interfaces        -
+  Static fields     -
+  Instance fields   -
+    #0              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'content'
+      type          : 'Landroid/view/View;'
+      access        : 0x0002 (PRIVATE)
+    #1              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'dragging'
+      type          : 'Z'
+      access        : 0x0002 (PRIVATE)
+    #2              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'lastX'
+      type          : 'F'
+      access        : 0x0002 (PRIVATE)
+    #3              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'lastY'
+      type          : 'F'
+      access        : 0x0002 (PRIVATE)
+    #4              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'onTapExpand'
+      type          : 'Ljava/lang/Runnable;'
+      access        : 0x0002 (PRIVATE)
+    #5              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'scale'
+      type          : 'F'
+      access        : 0x0002 (PRIVATE)
+    #6              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'scaler'
+      type          : 'Landroid/view/ScaleGestureDetector;'
+      access        : 0x0012 (PRIVATE FINAL)
+    #7              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'taps'
+      type          : 'Landroid/view/GestureDetector;'
+      access        : 0x0012 (PRIVATE FINAL)
+    #8              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'tx'
+      type          : 'F'
+      access        : 0x0002 (PRIVATE)
+    #9              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'ty'
+      type          : 'F'
+      access        : 0x0002 (PRIVATE)
+  Direct methods    -
+    #0              : (in Lru/mobile/slicer/CameraStage;)
+      name          : '<init>'
+      type          : '(Landroid/content/Context;)V'
+      access        : 0x10000 (CONSTRUCTOR)
+      code          -
+      registers     : 4
+      ins           : 2
+      outs          : 3
+      insns size    : 42 16-bit code units
+4a6190:                                        |[4a6190] ru.mobile.slicer.CameraStage.<init>:(Landroid/content/Context;)V
+4a61a0: 7020 f20b 3200                         |0000: invoke-direct {v2, v3}, Landroid/widget/FrameLayout;.<init>:(Landroid/content/Context;)V // method@0bf2
+4a61a6: 1500 803f                              |0003: const/high16 v0, #int 1065353216 // #3f80
+4a61aa: 5920 a156                              |0005: iput v0, v2, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a61ae: 1400 1111 11ff                         |0007: const v0, #float -1.92827e+38 // #ff111111
+4a61b4: 6e20 41f1 0200                         |000a: invoke-virtual {v2, v0}, Lru/mobile/slicer/CameraStage;.setBackgroundColor:(I)V // method@f141
+4a61ba: 1210                                   |000d: const/4 v0, #int 1 // #1
+4a61bc: 6e20 42f1 0200                         |000e: invoke-virtual {v2, v0}, Lru/mobile/slicer/CameraStage;.setClickable:(Z)V // method@f142
+4a61c2: 2200 1102                              |0011: new-instance v0, Landroid/view/ScaleGestureDetector; // type@0211
+4a61c6: 2201 ef20                              |0013: new-instance v1, Lru/mobile/slicer/CameraStage$1; // type@20ef
+4a61ca: 7020 2bf1 2100                         |0015: invoke-direct {v1, v2}, Lru/mobile/slicer/CameraStage$1;.<init>:(Lru/mobile/slicer/CameraStage;)V // method@f12b
+4a61d0: 7030 dc08 3001                         |0018: invoke-direct {v0, v3, v1}, Landroid/view/ScaleGestureDetector;.<init>:(Landroid/content/Context;Landroid/view/ScaleGestureDetector$OnScaleGestureListener;)V // method@08dc
+4a61d6: 5b20 a256                              |001b: iput-object v0, v2, Lru/mobile/slicer/CameraStage;.scaler:Landroid/view/ScaleGestureDetector; // field@56a2
+4a61da: 2200 0002                              |001d: new-instance v0, Landroid/view/GestureDetector; // type@0200
+4a61de: 2201 f020                              |001f: new-instance v1, Lru/mobile/slicer/CameraStage$2; // type@20f0
+4a61e2: 7020 2df1 2100                         |0021: invoke-direct {v1, v2}, Lru/mobile/slicer/CameraStage$2;.<init>:(Lru/mobile/slicer/CameraStage;)V // method@f12d
+4a61e8: 7030 9208 3001                         |0024: invoke-direct {v0, v3, v1}, Landroid/view/GestureDetector;.<init>:(Landroid/content/Context;Landroid/view/GestureDetector$OnGestureListener;)V // method@0892
+4a61ee: 5b20 a356                              |0027: iput-object v0, v2, Lru/mobile/slicer/CameraStage;.taps:Landroid/view/GestureDetector; // field@56a3
+4a61f2: 0e00                                   |0029: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=23
+        0x0003 line=16
+        0x0007 line=24
+        0x000d line=25
+        0x0011 line=26
+        0x001d line=32
+        0x0029 line=43
+      locals        :
+        0x0000 - 0x002a reg=2 this Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x002a reg=3 (null) Landroid/content/Context;
+
+    #1              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'access$0'
+      type          : '(Lru/mobile/slicer/CameraStage;)F'
+      access        : 0x1008 (STATIC SYNTHETIC)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 0
+      insns size    : 3 16-bit code units
+4a6160:                                        |[4a6160] ru.mobile.slicer.CameraStage.access$0:(Lru/mobile/slicer/CameraStage;)F
+4a6170: 5200 a156                              |0000: iget v0, v0, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6174: 0f00                                   |0002: return v0
+      catches       : (none)
+      positions     :
+        0x0000 line=16
+      locals        :
+        0x0000 - 0x0003 reg=0 (null) Lru/mobile/slicer/CameraStage;
+
+    #2              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'access$1'
+      type          : '(Lru/mobile/slicer/CameraStage;FFF)V'
+      access        : 0x1008 (STATIC SYNTHETIC)
+      code          -
+      registers     : 4
+      ins           : 4
+      outs          : 4
+      insns size    : 4 16-bit code units
+4a61f4:                                        |[4a61f4] ru.mobile.slicer.CameraStage.access$1:(Lru/mobile/slicer/CameraStage;FFF)V
+4a6204: 7040 45f1 1032                         |0000: invoke-direct {v0, v1, v2, v3}, Lru/mobile/slicer/CameraStage;.zoomTo:(FFF)V // method@f145
+4a620a: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=57
+      locals        :
+        0x0000 - 0x0004 reg=0 (null) Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x0004 reg=1 (null) F
+        0x0000 - 0x0004 reg=2 (null) F
+        0x0000 - 0x0004 reg=3 (null) F
+
+    #3              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'access$2'
+      type          : '(Lru/mobile/slicer/CameraStage;)Ljava/lang/Runnable;'
+      access        : 0x1008 (STATIC SYNTHETIC)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 0
+      insns size    : 3 16-bit code units
+4a6178:                                        |[4a6178] ru.mobile.slicer.CameraStage.access$2:(Lru/mobile/slicer/CameraStage;)Ljava/lang/Runnable;
+4a6188: 5400 a056                              |0000: iget-object v0, v0, Lru/mobile/slicer/CameraStage;.onTapExpand:Ljava/lang/Runnable; // field@56a0
+4a618c: 1100                                   |0002: return-object v0
+      catches       : (none)
+      positions     :
+        0x0000 line=20
+      locals        :
+        0x0000 - 0x0003 reg=0 (null) Lru/mobile/slicer/CameraStage;
+
+    #4              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'apply'
+      type          : '()V'
+      access        : 0x0002 (PRIVATE)
+      code          -
+      registers     : 4
+      ins           : 1
+      outs          : 3
+      insns size    : 100 16-bit code units
+4a620c:                                        |[4a620c] ru.mobile.slicer.CameraStage.apply:()V
+4a621c: 5430 9c56                              |0000: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a6220: 3900 0300                              |0002: if-nez v0, 0005 // +0003
+4a6224: 0e00                                   |0004: return-void
+4a6226: 5430 9c56                              |0005: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a622a: 2000 1802                              |0007: instance-of v0, v0, Landroid/view/TextureView; // type@0218
+4a622e: 3800 2400                              |0009: if-eqz v0, 002d // +0024
+4a6232: 2200 9c00                              |000b: new-instance v0, Landroid/graphics/Matrix; // type@009c
+4a6236: 7010 3e03 0000                         |000d: invoke-direct {v0}, Landroid/graphics/Matrix;.<init>:()V // method@033e
+4a623c: 5231 a156                              |0010: iget v1, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6240: 5232 a156                              |0012: iget v2, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6244: 6e30 4603 1002                         |0014: invoke-virtual {v0, v1, v2}, Landroid/graphics/Matrix;.setScale:(FF)V // method@0346
+4a624a: 5231 a456                              |0017: iget v1, v3, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a624e: 5232 a556                              |0019: iget v2, v3, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a6252: 6e30 4303 1002                         |001b: invoke-virtual {v0, v1, v2}, Landroid/graphics/Matrix;.postTranslate:(FF)Z // method@0343
+4a6258: 5431 9c56                              |001e: iget-object v1, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a625c: 1f01 1802                              |0020: check-cast v1, Landroid/view/TextureView; // type@0218
+4a6260: 6e20 f608 0100                         |0022: invoke-virtual {v1, v0}, Landroid/view/TextureView;.setTransform:(Landroid/graphics/Matrix;)V // method@08f6
+4a6266: 5430 9c56                              |0025: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a626a: 1f00 1802                              |0027: check-cast v0, Landroid/view/TextureView; // type@0218
+4a626e: 6e10 f208 0000                         |0029: invoke-virtual {v0}, Landroid/view/TextureView;.invalidate:()V // method@08f2
+4a6274: 2837                                   |002c: goto 0063 // +0037
+4a6276: 5430 9c56                              |002d: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a627a: 1201                                   |002f: const/4 v1, #int 0 // #0
+4a627c: 6e20 c809 1000                         |0030: invoke-virtual {v0, v1}, Landroid/view/View;.setPivotX:(F)V // method@09c8
+4a6282: 5430 9c56                              |0033: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a6286: 6e20 c909 1000                         |0035: invoke-virtual {v0, v1}, Landroid/view/View;.setPivotY:(F)V // method@09c9
+4a628c: 5430 9c56                              |0038: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a6290: 5231 a156                              |003a: iget v1, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6294: 6e20 cf09 1000                         |003c: invoke-virtual {v0, v1}, Landroid/view/View;.setScaleX:(F)V // method@09cf
+4a629a: 5430 9c56                              |003f: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a629e: 5231 a156                              |0041: iget v1, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a62a2: 6e20 d009 1000                         |0043: invoke-virtual {v0, v1}, Landroid/view/View;.setScaleY:(F)V // method@09d0
+4a62a8: 5430 9c56                              |0046: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a62ac: 5231 a456                              |0048: iget v1, v3, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a62b0: 6e20 db09 1000                         |004a: invoke-virtual {v0, v1}, Landroid/view/View;.setTranslationX:(F)V // method@09db
+4a62b6: 5430 9c56                              |004d: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a62ba: 5231 a556                              |004f: iget v1, v3, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a62be: 6e20 dc09 1000                         |0051: invoke-virtual {v0, v1}, Landroid/view/View;.setTranslationY:(F)V // method@09dc
+4a62c4: 5430 9c56                              |0054: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a62c8: 2000 6702                              |0056: instance-of v0, v0, Landroid/widget/ImageView; // type@0267
+4a62cc: 3800 0b00                              |0058: if-eqz v0, 0063 // +000b
+4a62d0: 5430 9c56                              |005a: iget-object v0, v3, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a62d4: 1f00 6702                              |005c: check-cast v0, Landroid/widget/ImageView; // type@0267
+4a62d8: 6201 1801                              |005e: sget-object v1, Landroid/widget/ImageView$ScaleType;.FIT_CENTER:Landroid/widget/ImageView$ScaleType; // field@0118
+4a62dc: 6e20 250c 1000                         |0060: invoke-virtual {v0, v1}, Landroid/widget/ImageView;.setScaleType:(Landroid/widget/ImageView$ScaleType;)V // method@0c25
+4a62e2: 0e00                                   |0063: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=76
+        0x0005 line=77
+        0x000b line=78
+        0x0010 line=79
+        0x0017 line=80
+        0x001e line=81
+        0x0025 line=82
+        0x002c line=83
+        0x002d line=84
+        0x0033 line=85
+        0x0038 line=86
+        0x003f line=87
+        0x0046 line=88
+        0x004d line=89
+        0x0054 line=90
+        0x0063 line=92
+      locals        :
+        0x0000 - 0x0064 reg=3 this Lru/mobile/slicer/CameraStage;
+
+    #5              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'clamp'
+      type          : '()V'
+      access        : 0x0002 (PRIVATE)
+      code          -
+      registers     : 6
+      ins           : 1
+      outs          : 1
+      insns size    : 71 16-bit code units
+4a631c:                                        |[4a631c] ru.mobile.slicer.CameraStage.clamp:()V
+4a632c: 5250 a156                              |0000: iget v0, v5, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6330: 1401 ae47 813f                         |0002: const v1, #float 1.01 // #3f8147ae
+4a6336: 2e00 0001                              |0005: cmpg-float v0, v0, v1
+4a633a: 1501 803f                              |0007: const/high16 v1, #int 1065353216 // #3f80
+4a633e: 1202                                   |0009: const/4 v2, #int 0 // #0
+4a6340: 3c00 0900                              |000a: if-gtz v0, 0013 // +0009
+4a6344: 5951 a156                              |000c: iput v1, v5, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6348: 5952 a556                              |000e: iput v2, v5, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a634c: 5952 a456                              |0010: iput v2, v5, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a6350: 0e00                                   |0012: return-void
+4a6352: 6e10 3af1 0500                         |0013: invoke-virtual {v5}, Lru/mobile/slicer/CameraStage;.getWidth:()I // method@f13a
+4a6358: 0a00                                   |0016: move-result v0
+4a635a: 8200                                   |0017: int-to-float v0, v0
+4a635c: 5253 a156                              |0018: iget v3, v5, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6360: a703 0103                              |001a: sub-float v3, v1, v3
+4a6364: c830                                   |001c: mul-float/2addr v0, v3
+4a6366: 6e10 38f1 0500                         |001d: invoke-virtual {v5}, Lru/mobile/slicer/CameraStage;.getHeight:()I // method@f138
+4a636c: 0a03                                   |0020: move-result v3
+4a636e: 8233                                   |0021: int-to-float v3, v3
+4a6370: 5254 a156                              |0022: iget v4, v5, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6374: c741                                   |0024: sub-float/2addr v1, v4
+4a6376: c813                                   |0025: mul-float/2addr v3, v1
+4a6378: 5251 a456                              |0026: iget v1, v5, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a637c: 2d01 0102                              |0028: cmpl-float v1, v1, v2
+4a6380: 3d01 0400                              |002a: if-lez v1, 002e // +0004
+4a6384: 5952 a456                              |002c: iput v2, v5, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a6388: 5251 a456                              |002e: iget v1, v5, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a638c: 2e01 0100                              |0030: cmpg-float v1, v1, v0
+4a6390: 3b01 0400                              |0032: if-gez v1, 0036 // +0004
+4a6394: 5950 a456                              |0034: iput v0, v5, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a6398: 5250 a556                              |0036: iget v0, v5, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a639c: 2d00 0002                              |0038: cmpl-float v0, v0, v2
+4a63a0: 3d00 0400                              |003a: if-lez v0, 003e // +0004
+4a63a4: 5952 a556                              |003c: iput v2, v5, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a63a8: 5250 a556                              |003e: iget v0, v5, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a63ac: 2e00 0003                              |0040: cmpg-float v0, v0, v3
+4a63b0: 3b00 0400                              |0042: if-gez v0, 0046 // +0004
+4a63b4: 5953 a556                              |0044: iput v3, v5, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a63b8: 0e00                                   |0046: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=69
+        0x0013 line=70
+        0x0026 line=71
+        0x0036 line=72
+        0x0046 line=73
+      locals        :
+        0x0000 - 0x0047 reg=5 this Lru/mobile/slicer/CameraStage;
+
+    #6              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'zoomTo'
+      type          : '(FFF)V'
+      access        : 0x0002 (PRIVATE)
+      code          -
+      registers     : 7
+      ins           : 4
+      outs          : 2
+      insns size    : 50 16-bit code units
+4a6460:                                        |[4a6460] ru.mobile.slicer.CameraStage.zoomTo:(FFF)V
+4a6470: 1500 c040                              |0000: const/high16 v0, #int 1086324736 // #40c0
+4a6474: 7120 b4a9 4000                         |0002: invoke-static {v0, v4}, Ljava/lang/Math;.min:(FF)F // method@a9b4
+4a647a: 0a04                                   |0005: move-result v4
+4a647c: 1500 803f                              |0006: const/high16 v0, #int 1065353216 // #3f80
+4a6480: 7120 b0a9 4000                         |0008: invoke-static {v0, v4}, Ljava/lang/Math;.max:(FF)F // method@a9b0
+4a6486: 0a04                                   |000b: move-result v4
+4a6488: 5231 a156                              |000c: iget v1, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a648c: 1202                                   |000e: const/4 v2, #int 0 // #0
+4a648e: 2e01 0102                              |000f: cmpg-float v1, v1, v2
+4a6492: 3c01 0400                              |0011: if-gtz v1, 0015 // +0004
+4a6496: 5930 a156                              |0013: iput v0, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a649a: 5230 a156                              |0015: iget v0, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a649e: a900 0400                              |0017: div-float v0, v4, v0
+4a64a2: 5231 a456                              |0019: iget v1, v3, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a64a6: a701 0501                              |001b: sub-float v1, v5, v1
+4a64aa: c801                                   |001d: mul-float/2addr v1, v0
+4a64ac: c715                                   |001e: sub-float/2addr v5, v1
+4a64ae: 5935 a456                              |001f: iput v5, v3, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a64b2: 5235 a556                              |0021: iget v5, v3, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a64b6: a705 0605                              |0023: sub-float v5, v6, v5
+4a64ba: c805                                   |0025: mul-float/2addr v5, v0
+4a64bc: c756                                   |0026: sub-float/2addr v6, v5
+4a64be: 5936 a556                              |0027: iput v6, v3, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a64c2: 5934 a156                              |0029: iput v4, v3, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a64c6: 7010 37f1 0300                         |002b: invoke-direct {v3}, Lru/mobile/slicer/CameraStage;.clamp:()V // method@f137
+4a64cc: 7010 35f1 0300                         |002e: invoke-direct {v3}, Lru/mobile/slicer/CameraStage;.apply:()V // method@f135
+4a64d2: 0e00                                   |0031: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=58
+        0x000c line=59
+        0x0015 line=60
+        0x0019 line=61
+        0x0021 line=62
+        0x0029 line=63
+        0x002b line=64
+        0x002e line=65
+        0x0031 line=66
+      locals        :
+        0x0000 - 0x0032 reg=3 this Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x0032 reg=4 (null) F
+        0x0000 - 0x0032 reg=5 (null) F
+        0x0000 - 0x0032 reg=6 (null) F
+
+  Virtual methods   -
+    #0              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'bind'
+      type          : '(Landroid/view/View;Ljava/lang/Runnable;)V'
+      access        : 0x0000 ()
+      code          -
+      registers     : 4
+      ins           : 3
+      outs          : 3
+      insns size    : 20 16-bit code units
+4a62e4:                                        |[4a62e4] ru.mobile.slicer.CameraStage.bind:(Landroid/view/View;Ljava/lang/Runnable;)V
+4a62f4: 6e10 3ef1 0100                         |0000: invoke-virtual {v1}, Lru/mobile/slicer/CameraStage;.removeAllViews:()V // method@f13e
+4a62fa: 5b12 9c56                              |0003: iput-object v2, v1, Lru/mobile/slicer/CameraStage;.content:Landroid/view/View; // field@569c
+4a62fe: 5b13 a056                              |0005: iput-object v3, v1, Lru/mobile/slicer/CameraStage;.onTapExpand:Ljava/lang/Runnable; // field@56a0
+4a6302: 2203 6302                              |0007: new-instance v3, Landroid/widget/FrameLayout$LayoutParams; // type@0263
+4a6306: 12f0                                   |0009: const/4 v0, #int -1 // #ff
+4a6308: 7030 ef0b 0300                         |000a: invoke-direct {v3, v0, v0}, Landroid/widget/FrameLayout$LayoutParams;.<init>:(II)V // method@0bef
+4a630e: 6e30 34f1 2103                         |000d: invoke-virtual {v1, v2, v3}, Lru/mobile/slicer/CameraStage;.addView:(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V // method@f134
+4a6314: 6e10 40f1 0100                         |0010: invoke-virtual {v1}, Lru/mobile/slicer/CameraStage;.resetZoom:()V // method@f140
+4a631a: 0e00                                   |0013: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=46
+        0x0003 line=47
+        0x0005 line=48
+        0x0007 line=49
+        0x0010 line=50
+        0x0013 line=51
+      locals        :
+        0x0000 - 0x0014 reg=1 this Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x0014 reg=2 (null) Landroid/view/View;
+        0x0000 - 0x0014 reg=3 (null) Ljava/lang/Runnable;
+
+    #1              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'onInterceptTouchEvent'
+      type          : '(Landroid/view/MotionEvent;)Z'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 2
+      ins           : 2
+      outs          : 0
+      insns size    : 2 16-bit code units
+4a6044:                                        |[4a6044] ru.mobile.slicer.CameraStage.onInterceptTouchEvent:(Landroid/view/MotionEvent;)Z
+4a6054: 1211                                   |0000: const/4 v1, #int 1 // #1
+4a6056: 0f01                                   |0001: return v1
+      catches       : (none)
+      positions     :
+        0x0000 line=94
+      locals        :
+        0x0000 - 0x0002 reg=0 this Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x0002 reg=1 (null) Landroid/view/MotionEvent;
+
+    #2              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'onSizeChanged'
+      type          : '(IIII)V'
+      access        : 0x0004 (PROTECTED)
+      code          -
+      registers     : 7
+      ins           : 5
+      outs          : 5
+      insns size    : 39 16-bit code units
+4a63bc:                                        |[4a63bc] ru.mobile.slicer.CameraStage.onSizeChanged:(IIII)V
+4a63cc: 6f56 090c 3254                         |0000: invoke-super {v2, v3, v4, v5, v6}, Landroid/widget/FrameLayout;.onSizeChanged:(IIII)V // method@0c09
+4a63d2: 3d05 1d00                              |0003: if-lez v5, 0020 // +001d
+4a63d6: 3d06 1b00                              |0005: if-lez v6, 0020 // +001b
+4a63da: 5220 a156                              |0007: iget v0, v2, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a63de: 1401 ae47 813f                         |0009: const v1, #float 1.01 // #3f8147ae
+4a63e4: 2d00 0001                              |000c: cmpl-float v0, v0, v1
+4a63e8: 3d00 1200                              |000e: if-lez v0, 0020 // +0012
+4a63ec: 5220 a456                              |0010: iget v0, v2, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a63f0: 8233                                   |0012: int-to-float v3, v3
+4a63f2: 8255                                   |0013: int-to-float v5, v5
+4a63f4: c953                                   |0014: div-float/2addr v3, v5
+4a63f6: c830                                   |0015: mul-float/2addr v0, v3
+4a63f8: 5920 a456                              |0016: iput v0, v2, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a63fc: 5223 a556                              |0018: iget v3, v2, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a6400: 8244                                   |001a: int-to-float v4, v4
+4a6402: 8265                                   |001b: int-to-float v5, v6
+4a6404: c954                                   |001c: div-float/2addr v4, v5
+4a6406: c843                                   |001d: mul-float/2addr v3, v4
+4a6408: 5923 a556                              |001e: iput v3, v2, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a640c: 7010 37f1 0200                         |0020: invoke-direct {v2}, Lru/mobile/slicer/CameraStage;.clamp:()V // method@f137
+4a6412: 7010 35f1 0200                         |0023: invoke-direct {v2}, Lru/mobile/slicer/CameraStage;.apply:()V // method@f135
+4a6418: 0e00                                   |0026: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=109
+        0x0003 line=110
+        0x0020 line=111
+        0x0023 line=112
+        0x0026 line=113
+      locals        :
+        0x0000 - 0x0027 reg=2 this Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x0027 reg=3 (null) I
+        0x0000 - 0x0027 reg=4 (null) I
+        0x0000 - 0x0027 reg=5 (null) I
+        0x0000 - 0x0027 reg=6 (null) I
+
+    #3              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'onTouchEvent'
+      type          : '(Landroid/view/MotionEvent;)Z'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 6
+      ins           : 2
+      outs          : 2
+      insns size    : 124 16-bit code units
+4a6058:                                        |[4a6058] ru.mobile.slicer.CameraStage.onTouchEvent:(Landroid/view/MotionEvent;)Z
+4a6068: 6e10 39f1 0400                         |0000: invoke-virtual {v4}, Lru/mobile/slicer/CameraStage;.getParent:()Landroid/view/ViewParent; // method@f139
+4a606e: 0c00                                   |0003: move-result-object v0
+4a6070: 1211                                   |0004: const/4 v1, #int 1 // #1
+4a6072: 7220 110a 1000                         |0005: invoke-interface {v0, v1}, Landroid/view/ViewParent;.requestDisallowInterceptTouchEvent:(Z)V // method@0a11
+4a6078: 5440 a256                              |0008: iget-object v0, v4, Lru/mobile/slicer/CameraStage;.scaler:Landroid/view/ScaleGestureDetector; // field@56a2
+4a607c: 6e20 e208 5000                         |000a: invoke-virtual {v0, v5}, Landroid/view/ScaleGestureDetector;.onTouchEvent:(Landroid/view/MotionEvent;)Z // method@08e2
+4a6082: 5440 a356                              |000d: iget-object v0, v4, Lru/mobile/slicer/CameraStage;.taps:Landroid/view/GestureDetector; // field@56a3
+4a6086: 6e20 9508 5000                         |000f: invoke-virtual {v0, v5}, Landroid/view/GestureDetector;.onTouchEvent:(Landroid/view/MotionEvent;)Z // method@0895
+4a608c: 6e10 c608 0500                         |0012: invoke-virtual {v5}, Landroid/view/MotionEvent;.getActionMasked:()I // method@08c6
+4a6092: 0a00                                   |0015: move-result v0
+4a6094: 1202                                   |0016: const/4 v2, #int 0 // #0
+4a6096: 3900 1b00                              |0017: if-nez v0, 0032 // +001b
+4a609a: 6e10 d008 0500                         |0019: invoke-virtual {v5}, Landroid/view/MotionEvent;.getX:()F // method@08d0
+4a60a0: 0a00                                   |001c: move-result v0
+4a60a2: 5940 9e56                              |001d: iput v0, v4, Lru/mobile/slicer/CameraStage;.lastX:F // field@569e
+4a60a6: 6e10 d208 0500                         |001f: invoke-virtual {v5}, Landroid/view/MotionEvent;.getY:()F // method@08d2
+4a60ac: 0a05                                   |0022: move-result v5
+4a60ae: 5945 9f56                              |0023: iput v5, v4, Lru/mobile/slicer/CameraStage;.lastY:F // field@569f
+4a60b2: 5245 a156                              |0025: iget v5, v4, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a60b6: 1400 6666 863f                         |0027: const v0, #float 1.05 // #3f866666
+4a60bc: 2d05 0500                              |002a: cmpl-float v5, v5, v0
+4a60c0: 3d05 0300                              |002c: if-lez v5, 002f // +0003
+4a60c4: 0112                                   |002e: move v2, v1
+4a60c6: 5c42 9d56                              |002f: iput-boolean v2, v4, Lru/mobile/slicer/CameraStage;.dragging:Z // field@569d
+4a60ca: 284a                                   |0031: goto 007b // +004a
+4a60cc: 1223                                   |0032: const/4 v3, #int 2 // #2
+4a60ce: 3330 3f00                              |0033: if-ne v0, v3, 0072 // +003f
+4a60d2: 5543 9d56                              |0035: iget-boolean v3, v4, Lru/mobile/slicer/CameraStage;.dragging:Z // field@569d
+4a60d6: 3803 3b00                              |0037: if-eqz v3, 0072 // +003b
+4a60da: 5443 a256                              |0039: iget-object v3, v4, Lru/mobile/slicer/CameraStage;.scaler:Landroid/view/ScaleGestureDetector; // field@56a2
+4a60de: 6e10 e008 0300                         |003b: invoke-virtual {v3}, Landroid/view/ScaleGestureDetector;.isInProgress:()Z // method@08e0
+4a60e4: 0a03                                   |003e: move-result v3
+4a60e6: 3903 3300                              |003f: if-nez v3, 0072 // +0033
+4a60ea: 6e10 cc08 0500                         |0041: invoke-virtual {v5}, Landroid/view/MotionEvent;.getPointerCount:()I // method@08cc
+4a60f0: 0a03                                   |0044: move-result v3
+4a60f2: 3313 2d00                              |0045: if-ne v3, v1, 0072 // +002d
+4a60f6: 5240 a456                              |0047: iget v0, v4, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a60fa: 6e10 d008 0500                         |0049: invoke-virtual {v5}, Landroid/view/MotionEvent;.getX:()F // method@08d0
+4a6100: 0a02                                   |004c: move-result v2
+4a6102: 5243 9e56                              |004d: iget v3, v4, Lru/mobile/slicer/CameraStage;.lastX:F // field@569e
+4a6106: c732                                   |004f: sub-float/2addr v2, v3
+4a6108: c620                                   |0050: add-float/2addr v0, v2
+4a610a: 5940 a456                              |0051: iput v0, v4, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a610e: 5240 a556                              |0053: iget v0, v4, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a6112: 6e10 d208 0500                         |0055: invoke-virtual {v5}, Landroid/view/MotionEvent;.getY:()F // method@08d2
+4a6118: 0a02                                   |0058: move-result v2
+4a611a: 5243 9f56                              |0059: iget v3, v4, Lru/mobile/slicer/CameraStage;.lastY:F // field@569f
+4a611e: c732                                   |005b: sub-float/2addr v2, v3
+4a6120: c620                                   |005c: add-float/2addr v0, v2
+4a6122: 5940 a556                              |005d: iput v0, v4, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a6126: 6e10 d008 0500                         |005f: invoke-virtual {v5}, Landroid/view/MotionEvent;.getX:()F // method@08d0
+4a612c: 0a00                                   |0062: move-result v0
+4a612e: 5940 9e56                              |0063: iput v0, v4, Lru/mobile/slicer/CameraStage;.lastX:F // field@569e
+4a6132: 6e10 d208 0500                         |0065: invoke-virtual {v5}, Landroid/view/MotionEvent;.getY:()F // method@08d2
+4a6138: 0a05                                   |0068: move-result v5
+4a613a: 5945 9f56                              |0069: iput v5, v4, Lru/mobile/slicer/CameraStage;.lastY:F // field@569f
+4a613e: 7010 37f1 0400                         |006b: invoke-direct {v4}, Lru/mobile/slicer/CameraStage;.clamp:()V // method@f137
+4a6144: 7010 35f1 0400                         |006e: invoke-direct {v4}, Lru/mobile/slicer/CameraStage;.apply:()V // method@f135
+4a614a: 2807                                   |0071: goto 0078 // +0007
+4a614c: 3210 0700                              |0072: if-eq v0, v1, 0079 // +0007
+4a6150: 1235                                   |0074: const/4 v5, #int 3 // #3
+4a6152: 3350 0300                              |0075: if-ne v0, v5, 0078 // +0003
+4a6156: 2802                                   |0077: goto 0079 // +0002
+4a6158: 2803                                   |0078: goto 007b // +0003
+4a615a: 5c42 9d56                              |0079: iput-boolean v2, v4, Lru/mobile/slicer/CameraStage;.dragging:Z // field@569d
+4a615e: 0f01                                   |007b: return v1
+      catches       : (none)
+      positions     :
+        0x0000 line=97
+        0x0008 line=98
+        0x000d line=99
+        0x0012 line=100
+        0x0016 line=101
+        0x0032 line=102
+        0x0047 line=103
+        0x0072 line=104
+        0x007b line=105
+      locals        :
+        0x0000 - 0x007c reg=4 this Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x007c reg=5 (null) Landroid/view/MotionEvent;
+
+    #4              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'resetZoom'
+      type          : '()V'
+      access        : 0x0000 ()
+      code          -
+      registers     : 2
+      ins           : 1
+      outs          : 1
+      insns size    : 13 16-bit code units
+4a641c:                                        |[4a641c] ru.mobile.slicer.CameraStage.resetZoom:()V
+4a642c: 1500 803f                              |0000: const/high16 v0, #int 1065353216 // #3f80
+4a6430: 5910 a156                              |0002: iput v0, v1, Lru/mobile/slicer/CameraStage;.scale:F // field@56a1
+4a6434: 1200                                   |0004: const/4 v0, #int 0 // #0
+4a6436: 5910 a556                              |0005: iput v0, v1, Lru/mobile/slicer/CameraStage;.ty:F // field@56a5
+4a643a: 5910 a456                              |0007: iput v0, v1, Lru/mobile/slicer/CameraStage;.tx:F // field@56a4
+4a643e: 7010 35f1 0100                         |0009: invoke-direct {v1}, Lru/mobile/slicer/CameraStage;.apply:()V // method@f135
+4a6444: 0e00                                   |000c: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=55
+      locals        :
+        0x0000 - 0x000d reg=1 this Lru/mobile/slicer/CameraStage;
+
+    #5              : (in Lru/mobile/slicer/CameraStage;)
+      name          : 'setExpandAction'
+      type          : '(Ljava/lang/Runnable;)V'
+      access        : 0x0000 ()
+      code          -
+      registers     : 2
+      ins           : 2
+      outs          : 0
+      insns size    : 3 16-bit code units
+4a6448:                                        |[4a6448] ru.mobile.slicer.CameraStage.setExpandAction:(Ljava/lang/Runnable;)V
+4a6458: 5b01 a056                              |0000: iput-object v1, v0, Lru/mobile/slicer/CameraStage;.onTapExpand:Ljava/lang/Runnable; // field@56a0
+4a645c: 0e00                                   |0002: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=53
+      locals        :
+        0x0000 - 0x0003 reg=0 this Lru/mobile/slicer/CameraStage;
+        0x0000 - 0x0003 reg=1 (null) Ljava/lang/Runnable;
+
+  source_file_idx   : 10032 (CameraStage.java)
+

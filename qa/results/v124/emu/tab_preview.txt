@@ -1,0 +1,19 @@
+Preview
+FPS —
+⚙
+v0.124
+● Load the trajectories of layers
+Next: print →
+Model
+Prepare
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.124. Check for updates
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

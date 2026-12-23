@@ -1,0 +1,9 @@
+STATUS 206
+URL https://drive.usercontent.google.com/download?id=1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF&export=download&confirm=t
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="MobileSlicer-v0.124.apk"
+Content-Length: 1
+Last-Modified: Sun, 20 Dec 2026 10:44:04 GMT
+Content-Range: bytes 0-0/30570858
+Date: Sun, 20 Dec 2026 11:36:52 GMT
+Note: GET without confirm=t returned Drive virus-scan HTML naming MobileSlicer-v0.124.apk (29M).

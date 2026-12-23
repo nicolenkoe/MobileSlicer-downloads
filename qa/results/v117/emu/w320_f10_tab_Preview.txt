@@ -1,0 +1,11 @@
+Preview
+FPS —
+⚙
+v0.117
+● Load the trajectories of layers
+Next: print →
+Model
+Prep.
+Slice
+Preview
+Print

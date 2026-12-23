@@ -1,0 +1,3 @@
+encoding=utf-8
+bytes=138798854
+chars=138759803

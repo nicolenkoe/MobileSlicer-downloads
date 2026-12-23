@@ -1,0 +1,51 @@
+INSTALL Performing Incremental Install
+Performing Streamed Install
+Success
+
+PUSH bar120.stl
+PUSH cube20.stl
+PUSH cube40.stl
+PUSH plate80.stl
+PUSH tower.stl
+OPEN Starting: Intent { act=android.intent.action.VIEW dat=content://com.android.externalstorage.documents/... typ=model/stl cmp=ru.mobile.slicer/.MainActivity }
+
+AFTER_OPEN ['05', ':', '36', 'сб, 12 декабря']
+MODEL_STATE ['05', ':', '36', 'сб, 12 декабря']
+MISS Масштаб
+MISS Размер
+MISS Scale
+MISS Копии
+MISS Copy
+MISS Копии
+MISS Copy
+MISS Поворот
+MISS Повор.
+MISS Rotate
+MISS Сдвиг
+MISS Move
+MISS Перемещение
+MISS Ещё
+MISS More
+MISS Авторасстановка
+MISS Авторасстанов
+MISS Сдвиг
+MISS Move
+MISS Ещё
+MISS Авторасстановка
+MISS Масштаб
+MISS Размер
+MISS Границы
+MISS Гран.
+MISS Ещё
+MISS По столам
+MISS Стол 
+MISS Добавить на стол
+MISS Заменить
+SECOND ['05', ':', '36', 'сб, 12 декабря']
+MISS Ещё
+MISS Авторасстановка
+TAB Подготовка: ['05', ':', '36', 'сб, 12 декабря']
+TAB Нарезка: ['05', ':', '36', 'сб, 12 декабря']
+TAB Просмотр: ['05', ':', '36', 'сб, 12 декабря']
+TAB Печать: ['05', ':', '36', 'сб, 12 декабря']
+TAB Модель: ['05', ':', '36', 'сб, 12 декабря']

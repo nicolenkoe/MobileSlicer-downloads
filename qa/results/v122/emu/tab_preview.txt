@@ -1,0 +1,19 @@
+Preview
+FPS —
+⚙
+v0.122
+Сначала нарежьте модель. Обычная нарезка доступна всегда.
+● Slice locally · test
+Model
+Prepare
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.122. Check for updates
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

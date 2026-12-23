@@ -1,0 +1,7 @@
+Fold6 retry end 2026-12-20 ~11:21 local
+USB RFCX7071S8J: not present
+adb devices: emulator-5554 only
+mdns: empty after Fold6 timeout
+ping 192.168.3.80: timeout 2/2
+adb connect 192.168.3.80:34639: 10060 timeout
+Physical Fold6 UI / live camera: BLOCKED

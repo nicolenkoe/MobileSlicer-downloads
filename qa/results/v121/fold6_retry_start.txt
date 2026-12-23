@@ -1,0 +1,7 @@
+Fold6 retry start 2026-12-20 ~11:05 local
+USB RFCX7071S8J: not present in Get-PnpDevice
+adb devices: emulator-5554 only
+mdns: only emulator adb-EMULATOR37X3X10X0
+ping 192.168.3.80: timeout 2/2
+adb connect 192.168.3.80:34639: 10060 timeout
+Lock file stale (until 2026-12-12); lock not taken because device offline.

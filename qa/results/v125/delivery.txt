@@ -1,0 +1,23 @@
+v0.125 delivery · 20 декабря 2026
+
+Локальный APK SHA-256 3F38BCEAE324B3C6B8A84601366B3A6A78BF53345147BE52EEEE1E08D90F7898
+MD5 E13D7235245310D6E399AD91E5434B02
+размер 30574954
+
+Рабочий Drive ID 1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF
+имя MobileSlicer-v0.125.apk
+Range 206, Content-Range bytes 0-0/30574954
+скачанный SHA совпал
+
+GitHub latest tag v0.125
+https://github.com/nicolenkoe/MobileSlicer-downloads/releases/latest/download/MobileSlicer.apk
+скачанный SHA совпал
+
+Приватный ZIP ID 1V-vXm3FU8IQ6EnlcOws8GULlDGujt7kW
+имя MobileSlicer-source-v0.125.zip
+MD5 67ff8ae384ff9740fcfde97cfed0688a
+размер 40811631
+
+Эмулятор: v0.124 после чистой установки показала «Update available · v0.125».
+Описание в диалоге: «пока не приложено» (P3, как в прошлых выпусках).
+Fold6 offline. Fold7 не трогал.

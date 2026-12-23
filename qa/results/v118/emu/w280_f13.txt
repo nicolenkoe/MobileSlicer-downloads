@@ -1,0 +1,14 @@
+Slice
+FPS —
+⚙
+v0.118
+The model is not loaded · Bambu Lab H2C · ABS
+OrcaSlicer 2.5.1 · Test engine
+Обычная нарезка: один материал. Работает и для моделей с цветами объектов.
+● Slice locally · test
+Next: preview →
+Model
+Prep.
+Slice
+Preview
+Print

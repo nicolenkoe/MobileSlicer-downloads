@@ -1,0 +1,10 @@
+# v0.113 camera JVM re-run — Windows QA host · 2026-12-10
+Java: Android Studio JBR (OpenJDK 25)
+Classpath: build/v113/classes; tools/json-test.jar; paho.jar; conscrypt-android.jar; sdk/platforms/android-35/android.jar
+
+CameraCapabilityTest: PASS — Camera capability, secure URL validation and disabled state PASS
+CameraFailureTest: PASS — Sanitized camera diagnostics PASS
+CameraEndpointTest: FAIL — NoClassDefFoundError org/conscrypt/SSLClientSessionCache (LanTransfer/Conscrypt on desktop JVM)
+CameraRtspTunnelTest: FAIL — same Conscrypt NoClassDefFoundError in probeClosedReason class load chain
+
+Note: v111 Linux check-release had all four PASS. Re-run full qa/check-release.sh 113 on Linux build host for authoritative JVM result.

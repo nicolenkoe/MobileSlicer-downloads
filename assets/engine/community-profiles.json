@@ -1,0 +1,1429 @@
+[
+  {
+    "model": "Anycubic 4Max Pro",
+    "machine": "Anycubic 4Max Pro 0.4 nozzle",
+    "key": "oc-c9804026b5ca",
+    "width": 270.0,
+    "depth": 205.0,
+    "height": 200.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic 4Max Pro 2",
+    "machine": "Anycubic 4Max Pro 2 0.4 nozzle",
+    "key": "oc-aa49293131b2",
+    "width": 270.0,
+    "depth": 210.0,
+    "height": 190.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Chiron",
+    "machine": "Anycubic Chiron 0.4 nozzle",
+    "key": "oc-91eeab885bf6",
+    "width": 400.0,
+    "depth": 400.0,
+    "height": 450.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Kobra",
+    "machine": "Anycubic Kobra 0.4 nozzle",
+    "key": "oc-10cdf9ca9fb5",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Kobra 2",
+    "machine": "Anycubic Kobra 2 0.4 nozzle",
+    "key": "oc-88f5a11b28a0",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Kobra 3",
+    "machine": "Anycubic Kobra 3 0.4 nozzle",
+    "key": "oc-1c2596f767bf",
+    "width": 255.0,
+    "depth": 255.0,
+    "height": 260.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Kobra 3 Max",
+    "machine": "Anycubic Kobra 3 Max 0.4 nozzle",
+    "key": "oc-119de3b1c8ae",
+    "width": 426.0,
+    "depth": 420.0,
+    "height": 501.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Kobra Max",
+    "machine": "Anycubic Kobra Max 0.4 nozzle",
+    "key": "oc-9c89a79d88f1",
+    "width": 400.0,
+    "depth": 400.0,
+    "height": 450.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Kobra Plus",
+    "machine": "Anycubic Kobra Plus 0.4 nozzle",
+    "key": "oc-b2d12b3b591e",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 350.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic Vyper",
+    "machine": "Anycubic Vyper 0.4 nozzle",
+    "key": "oc-c21a1783b72e",
+    "width": 250.0,
+    "depth": 255.0,
+    "height": 265.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Anycubic i3 Mega S",
+    "machine": "Anycubic i3 Mega S 0.4 nozzle",
+    "key": "oc-b7e579ddcc00",
+    "width": 210.0,
+    "depth": 210.0,
+    "height": 205.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Anycubic"
+  },
+  {
+    "model": "Artillery Genius",
+    "machine": "Artillery Genius 0.4 nozzle",
+    "key": "oc-dcf05ac5e978",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Artillery"
+  },
+  {
+    "model": "Artillery Genius Pro",
+    "machine": "Artillery Genius Pro 0.4 nozzle",
+    "key": "oc-634e1706b65d",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Artillery"
+  },
+  {
+    "model": "Artillery Hornet",
+    "machine": "Artillery Hornet 0.4 nozzle",
+    "key": "oc-3f178dc1b05c",
+    "width": 230.0,
+    "depth": 230.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Artillery"
+  },
+  {
+    "model": "Artillery Sidewinder X1",
+    "machine": "Artillery Sidewinder X1 0.4 nozzle",
+    "key": "oc-b626c9cc5d6a",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 400.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Artillery"
+  },
+  {
+    "model": "Artillery Sidewinder X2",
+    "machine": "Artillery Sidewinder X2 0.4 nozzle",
+    "key": "oc-497107850b92",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 400.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Artillery"
+  },
+  {
+    "model": "Comgrow T500",
+    "machine": "Comgrow T500 0.4 nozzle",
+    "key": "oc-cf3ef786cc55",
+    "width": 500.0,
+    "depth": 500.0,
+    "height": 500.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Comgrow"
+  },
+  {
+    "model": "Creality CR-10 Max",
+    "machine": "Creality CR-10 Max 0.4 nozzle",
+    "key": "oc-fb5c8082f995",
+    "width": 450.0,
+    "depth": 450.0,
+    "height": 470.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality CR-10 SE",
+    "machine": "Creality CR-10 SE 0.4 nozzle",
+    "key": "oc-4310ab1c9124",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 265.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality CR-10 V2",
+    "machine": "Creality CR-10 V2 0.4 nozzle",
+    "key": "oc-d86590dd7a14",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 400.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality CR-M4",
+    "machine": "Creality CR-M4 0.4 nozzle",
+    "key": "oc-400e0a452a4b",
+    "width": 450.0,
+    "depth": 450.0,
+    "height": 470.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3",
+    "machine": "Creality Ender-3 0.4 nozzle",
+    "key": "oc-0eb77bcfdd62",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 Pro",
+    "machine": "Creality Ender-3 Pro 0.4 nozzle",
+    "key": "oc-0a36194fa674",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 S1",
+    "machine": "Creality Ender-3 S1 0.4 nozzle",
+    "key": "oc-545d941bb228",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 270.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 S1 Plus",
+    "machine": "Creality Ender-3 S1 Plus 0.4 nozzle",
+    "key": "oc-0a70cadf653c",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 S1 Pro",
+    "machine": "Creality Ender-3 S1 Pro 0.4 nozzle",
+    "key": "oc-0b57577de653",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 270.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 V2",
+    "machine": "Creality Ender-3 V2 0.4 nozzle",
+    "key": "oc-b1754357554c",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 V2 Neo",
+    "machine": "Creality Ender-3 V2 Neo 0.4 nozzle",
+    "key": "oc-9639934e6caa",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 V3",
+    "machine": "Creality Ender-3 V3 0.4 nozzle",
+    "key": "oc-d80c390e4782",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 V3 KE",
+    "machine": "Creality Ender-3 V3 KE 0.4 nozzle",
+    "key": "oc-f09712e5a56d",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 245.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 V3 Plus",
+    "machine": "Creality Ender-3 V3 Plus 0.4 nozzle",
+    "key": "oc-93ea6f17dbcc",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 330.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-3 V3 SE",
+    "machine": "Creality Ender-3 V3 SE 0.4 nozzle",
+    "key": "oc-e6937654abe0",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-5",
+    "machine": "Creality Ender-5 0.4 nozzle",
+    "key": "oc-d7b8d75dead3",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-5 Plus",
+    "machine": "Creality Ender-5 Plus 0.4 nozzle",
+    "key": "oc-b1b9c8cbe889",
+    "width": 350.0,
+    "depth": 350.0,
+    "height": 400.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-5 Pro (2019)",
+    "machine": "Creality Ender-5 Pro (2019) 0.4 nozzle",
+    "key": "oc-b7de3f09ab0c",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-5 S1",
+    "machine": "Creality Ender-5 S1 0.4 nozzle",
+    "key": "oc-1379f0ecc405",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-5S",
+    "machine": "Creality Ender-5S 0.4 nozzle",
+    "key": "oc-a0af3dc04f0b",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Ender-6",
+    "machine": "Creality Ender-6 0.4 nozzle",
+    "key": "oc-fb10591cedee",
+    "width": 250.0,
+    "depth": 250.0,
+    "height": 400.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Hi",
+    "machine": "Creality Hi 0.4 nozzle",
+    "key": "oc-a740b7b888d0",
+    "width": 260.0,
+    "depth": 260.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality K1",
+    "machine": "Creality K1 (0.4 nozzle)",
+    "key": "oc-ac49033ef2e6",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality K1 Max",
+    "machine": "Creality K1 Max (0.4 nozzle)",
+    "key": "oc-ac2bcae78b37",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality K1 SE",
+    "machine": "Creality K1 SE 0.4 nozzle",
+    "key": "oc-8ce86722c9d8",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality K1C",
+    "machine": "Creality K1C 0.4 nozzle",
+    "key": "oc-f6790dc9a770",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality K2",
+    "machine": "Creality K2 0.4 nozzle",
+    "key": "oc-8970481f38a3",
+    "width": 260.0,
+    "depth": 260.0,
+    "height": 260.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality K2 Plus",
+    "machine": "Creality K2 Plus 0.4 nozzle",
+    "key": "oc-7069dad93d08",
+    "width": 350.0,
+    "depth": 350.0,
+    "height": 350.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality K2 Pro",
+    "machine": "Creality K2 Pro 0.4 nozzle",
+    "key": "oc-b001afdba8db",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "Creality Sermoon V1",
+    "machine": "Creality Sermoon V1 0.4 nozzle",
+    "key": "oc-a1afdd7c5c53",
+    "width": 175.0,
+    "depth": 175.0,
+    "height": 165.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS"
+    ],
+    "vendor": "Creality"
+  },
+  {
+    "model": "E3NG v1.2S",
+    "machine": "E3NG v1.2S - 0.4 nozzle",
+    "key": "oc-a6d88a06c7e3",
+    "width": 232.0,
+    "depth": 232.0,
+    "height": 245.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "RH3D"
+  },
+  {
+    "model": "Elegoo Centauri",
+    "machine": "Elegoo Centauri 0.4 nozzle",
+    "key": "oc-06564d33ffed",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 256.0,
+    "materials": [
+      "PLA",
+      "ABS"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Centauri Carbon",
+    "machine": "Elegoo Centauri Carbon 0.4 nozzle",
+    "key": "oc-1cdae1b07d48",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 256.0,
+    "materials": [
+      "PLA",
+      "ABS"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Centauri Carbon 2",
+    "machine": "Elegoo Centauri Carbon 2 0.4 nozzle",
+    "key": "oc-8470a099e3a7",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 256.0,
+    "materials": [
+      "PLA",
+      "ABS"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune",
+    "machine": "Elegoo Neptune 0.4 nozzle",
+    "key": "oc-542ecd13922b",
+    "width": 210.0,
+    "depth": 210.0,
+    "height": 200.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 2",
+    "machine": "Elegoo Neptune 2 0.4 nozzle",
+    "key": "oc-7f5ffcd64667",
+    "width": 235.0,
+    "depth": 235.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 2S",
+    "machine": "Elegoo Neptune 2S 0.4 nozzle",
+    "key": "oc-db54bb41ccf1",
+    "width": 235.0,
+    "depth": 235.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 3",
+    "machine": "Elegoo Neptune 3 0.4 nozzle",
+    "key": "oc-2c8f7b39e9d9",
+    "width": 235.0,
+    "depth": 235.0,
+    "height": 280.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 3 Max",
+    "machine": "Elegoo Neptune 3 Max 0.4 nozzle",
+    "key": "oc-5a60d99e89a3",
+    "width": 425.0,
+    "depth": 425.0,
+    "height": 500.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 3 Plus",
+    "machine": "Elegoo Neptune 3 Plus 0.4 nozzle",
+    "key": "oc-b952fa748f52",
+    "width": 325.0,
+    "depth": 325.0,
+    "height": 400.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 3 Pro",
+    "machine": "Elegoo Neptune 3 Pro 0.4 nozzle",
+    "key": "oc-d439bcbd13a3",
+    "width": 230.0,
+    "depth": 230.0,
+    "height": 280.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 4",
+    "machine": "Elegoo Neptune 4 0.4 nozzle",
+    "key": "oc-2d76262c0328",
+    "width": 230.0,
+    "depth": 230.0,
+    "height": 265.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 4 Max",
+    "machine": "Elegoo Neptune 4 Max 0.4 nozzle",
+    "key": "oc-4e8f70f90673",
+    "width": 426.0,
+    "depth": 426.0,
+    "height": 480.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 4 Plus",
+    "machine": "Elegoo Neptune 4 Plus 0.4 nozzle",
+    "key": "oc-0aca30b2fccc",
+    "width": 325.0,
+    "depth": 325.0,
+    "height": 385.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune 4 Pro",
+    "machine": "Elegoo Neptune 4 Pro 0.4 nozzle",
+    "key": "oc-38a8cc49d6c5",
+    "width": 230.0,
+    "depth": 230.0,
+    "height": 265.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Elegoo Neptune X",
+    "machine": "Elegoo Neptune X 0.4 nozzle",
+    "key": "oc-a5216c11eb3a",
+    "width": 235.0,
+    "depth": 235.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Elegoo"
+  },
+  {
+    "model": "Flashforge AD5X",
+    "machine": "Flashforge AD5X 0.4 nozzle",
+    "key": "oc-26db16b6fbdc",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 220.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Flashforge"
+  },
+  {
+    "model": "FlyingBear Ghost 6",
+    "machine": "FlyingBear Ghost 6 0.4 nozzle",
+    "key": "oc-15203c790621",
+    "width": 255.0,
+    "depth": 210.0,
+    "height": 210.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS"
+    ],
+    "vendor": "FlyingBear"
+  },
+  {
+    "model": "FlyingBear Reborn3",
+    "machine": "FlyingBear Reborn3 0.4 nozzle",
+    "key": "oc-073319d2b89e",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 350.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS"
+    ],
+    "vendor": "FlyingBear"
+  },
+  {
+    "model": "InfiMech TX",
+    "machine": "InfiMech TX 0.4 nozzle",
+    "key": "oc-9be767c17e3d",
+    "width": 220.0,
+    "depth": 220.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS"
+    ],
+    "vendor": "InfiMech"
+  },
+  {
+    "model": "LONGER LK10",
+    "machine": "LONGER LK10 (0.4 nozzle)",
+    "key": "oc-9a586d294bb3",
+    "width": 225.0,
+    "depth": 225.0,
+    "height": 265.0,
+    "materials": [
+      "PLA",
+      "PETG"
+    ],
+    "vendor": "LONGER"
+  },
+  {
+    "model": "LONGER LK10 Plus",
+    "machine": "LONGER LK10 Plus (0.4 nozzle)",
+    "key": "oc-240f2bf61b15",
+    "width": 320.0,
+    "depth": 320.0,
+    "height": 400.0,
+    "materials": [
+      "PLA",
+      "PETG"
+    ],
+    "vendor": "LONGER"
+  },
+  {
+    "model": "Orca Arena X1 Carbon",
+    "machine": "Orca Arena X1 Carbon 0.4 nozzle",
+    "key": "oc-ea8e50045c3f",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "OrcaArena"
+  },
+  {
+    "model": "Peopoly Magneto X",
+    "machine": "Peopoly Magneto X 0.4 nozzle",
+    "key": "oc-5d1faf2b93e5",
+    "width": 300.0,
+    "depth": 400.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Peopoly"
+  },
+  {
+    "model": "Prusa MINI",
+    "machine": "Prusa MINI 0.4 nozzle",
+    "key": "oc-5ea5277f7ea8",
+    "width": 180.0,
+    "depth": 180.0,
+    "height": 180.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Prusa"
+  },
+  {
+    "model": "Prusa MINI IS",
+    "machine": "Prusa MINIIS 0.4 nozzle",
+    "key": "oc-2e7178cfd252",
+    "width": 180.0,
+    "depth": 180.0,
+    "height": 180.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Prusa"
+  },
+  {
+    "model": "Prusa MK3.5",
+    "machine": "Prusa MK3.5 0.4 nozzle",
+    "key": "oc-5be3d720fbb2",
+    "width": 250.0,
+    "depth": 210.0,
+    "height": 210.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Prusa"
+  },
+  {
+    "model": "Prusa MK3S",
+    "machine": "Prusa MK3S 0.4 nozzle",
+    "key": "oc-32aabaee8c16",
+    "width": 250.0,
+    "depth": 210.0,
+    "height": 210.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Prusa"
+  },
+  {
+    "model": "Prusa MK4",
+    "machine": "Prusa MK4 0.4 nozzle",
+    "key": "oc-1be5b0b86bdb",
+    "width": 250.0,
+    "depth": 210.0,
+    "height": 220.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Prusa"
+  },
+  {
+    "model": "Qidi Q1 Pro",
+    "machine": "Qidi Q1 Pro 0.4 nozzle",
+    "key": "oc-8d7669b70374",
+    "width": 245.0,
+    "depth": 245.0,
+    "height": 240.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi Q2",
+    "machine": "Qidi Q2 0.4 nozzle",
+    "key": "oc-6320b773c704",
+    "width": 270.0,
+    "depth": 270.0,
+    "height": 256.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi Q2C",
+    "machine": "Qidi Q2C 0.4 nozzle",
+    "key": "oc-84bb68b9fa18",
+    "width": 270.0,
+    "depth": 270.0,
+    "height": 256.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-CF Pro",
+    "machine": "Qidi X-CF Pro 0.4 nozzle",
+    "key": "oc-fb28920c7ed9",
+    "width": 300.0,
+    "depth": 250.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Max",
+    "machine": "Qidi X-Max 0.4 nozzle",
+    "key": "oc-da8261b8ca78",
+    "width": 300.0,
+    "depth": 250.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Max 3",
+    "machine": "Qidi X-Max 3 0.4 nozzle",
+    "key": "oc-1e2b6672b249",
+    "width": 325.0,
+    "depth": 325.0,
+    "height": 315.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Max 4",
+    "machine": "Qidi X-Max 4 0.4 nozzle",
+    "key": "oc-82d05cf54af5",
+    "width": 390.0,
+    "depth": 390.0,
+    "height": 340.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Plus",
+    "machine": "Qidi X-Plus 0.4 nozzle",
+    "key": "oc-5f7d8879dfc7",
+    "width": 270.0,
+    "depth": 200.0,
+    "height": 200.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Plus 3",
+    "machine": "Qidi X-Plus 3 0.4 nozzle",
+    "key": "oc-84af490b65b7",
+    "width": 280.0,
+    "depth": 280.0,
+    "height": 270.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Plus 4",
+    "machine": "Qidi X-Plus 4 0.4 nozzle",
+    "key": "oc-a831b97d1530",
+    "width": 305.0,
+    "depth": 305.0,
+    "height": 280.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Smart 3",
+    "machine": "Qidi X-Smart 3 0.4 nozzle",
+    "key": "oc-4df20174c978",
+    "width": 175.0,
+    "depth": 180.0,
+    "height": 170.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Qidi X-Smart 5",
+    "machine": "Qidi X-Smart 5 0.4 nozzle",
+    "key": "oc-506ff877282d",
+    "width": 180.0,
+    "depth": 180.0,
+    "height": 180.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "ABS"
+    ],
+    "vendor": "Qidi"
+  },
+  {
+    "model": "Tiertime UP300 HS",
+    "machine": "Tiertime UP300 HS 0.4 nozzle",
+    "key": "oc-85167a66f38e",
+    "width": 207.0,
+    "depth": 255.0,
+    "height": 230.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Tiertime"
+  },
+  {
+    "model": "Tiertime UP310 Pro",
+    "machine": "Tiertime UP310 Pro 0.4 nozzle",
+    "key": "oc-2409aa875c17",
+    "width": 300.0,
+    "depth": 300.0,
+    "height": 300.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Tiertime"
+  },
+  {
+    "model": "Tiertime UP400 Pro",
+    "machine": "Tiertime UP400 Pro 0.4 nozzle",
+    "key": "oc-de1ca8834f23",
+    "width": 400.0,
+    "depth": 350.0,
+    "height": 380.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Tiertime"
+  },
+  {
+    "model": "Tiertime UP600 HS",
+    "machine": "Tiertime UP600 HS 0.4 nozzle",
+    "key": "oc-f790eca5c357",
+    "width": 500.0,
+    "depth": 400.0,
+    "height": 600.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "Tiertime"
+  },
+  {
+    "model": "VIRTU E3",
+    "machine": "VIRTU E3 - 0.4 nozzle",
+    "key": "oc-f76e9436b9ff",
+    "width": 230.0,
+    "depth": 232.0,
+    "height": 232.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ],
+    "vendor": "RH3D"
+  }
+]

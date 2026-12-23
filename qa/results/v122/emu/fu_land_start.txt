@@ -1,0 +1,38 @@
+Prepare
+FPS —
+⚙
+v0.122
+AMS · spools and drying
+Printer and filament  ▾
+Printer
+Bambu Lab H2C  ›
+Filament
+ABS  ›
+H2C feed path
+Right · Vortek  ›
+Quality  ▾
+Layer height, mm
+0.20  ›
+Wall loops
+3  ›
+Infill, %
+15  ›
+Model
+Prepare
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.122. Check for updates
+Принтер: Bambu Lab H2C
+Материал: ABS
+Тракт H2C: Правый · Vortek
+Слой, мм: 0.20
+Стенки: 3
+Заполнение, %: 15
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

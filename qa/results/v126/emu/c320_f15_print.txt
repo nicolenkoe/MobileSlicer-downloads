@@ -1,0 +1,26 @@
+Print
+FPS 60
+⚙
+v0.126
+Refresh farm
+Состояние
+Status unavailable.
+Пока только нарезка и сохранение файла. Отправка на принтер для этого профиля ещё не готова.
+Отправка на печать
+Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.
+Model
+Prep.
+Slice
+Layers
+Print
+App frame rate
+App settings
+Version 0.126. Check for updates
+Anycubic Kobra 3 Max · Slicing only; sending is not ready yet
+Printer status
+Status unavailable.
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

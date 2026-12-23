@@ -1,0 +1,165 @@
+SAVE 00_launch n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+SAVE 01_after_dismiss n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Модель -> Модель @137,2240
+SAVE tab_model n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.123', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl']
+TAB model hit=Модель ok=True
+TAP Подготовка -> Подготовка @338,2240
+SAVE tab_prep n=52 pkg=True sample=['Prepare', 'FPS —', '⚙', 'v0.123', 'AMS · spools and drying', 'Printer and filament  ▾', 'Printer', 'Bambu Lab H2C  ›', 'Filament', 'ABS  ›', 'H2C feed path', 'Right · Vortek  ›', 'Nozzle: 0.4 mm', 'Quality  ▾']
+TAB prep hit=Подготовка ok=True
+TAP Нарезка -> Нарезка @539,2240
+SAVE tab_slice n=22 pkg=True sample=['Slice', 'FPS —', '⚙', 'v0.123', 'cube20.stl · Bambu Lab H2C · ABS', 'OrcaSlicer 2.5.1 · Test engine', 'Обычная нарезка: один материал. Работает и для моделей с цветами объектов.', '● Slice locally · test', 'Next: preview →', 'Model', 'Prepare', 'Slice', 'Preview', 'Print']
+TAB slice hit=Нарезка ok=True
+TAP Просмотр -> Просмотр @740,2240
+SAVE tab_preview n=19 pkg=True sample=['Preview', 'FPS —', '⚙', 'v0.123', 'Сначала нарежьте модель. Обычная нарезка доступна всегда.', '● Slice locally · test', 'Model', 'Prepare', 'Slice', 'Preview', 'Print', 'App frame rate', 'App settings', 'Version 0.123. Check for updates']
+TAB preview hit=Просмотр ok=True
+TAP Печать -> Печать @942,2240
+SAVE tab_print n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAB print hit=Печать ok=True
+TAP Модель -> Модель @137,2240
+SAVE model_before_fs n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.123', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl']
+MISS Развернуть 3D-просмотр на весь экран
+MISS Expand 3D view to full screen
+MISS Deploy a full-screen 3D view
+TAP ⛶ -> ⛶ @959,299
+SAVE model_fullscreen_sys n=6 pkg=True sample=['↺ View', '⊙', '⛶ Collapse', 'cube20.stl', 'Centralize the allocated', 'Close the full screen view.']
+SAVE model_fullscreen n=6 pkg=True sample=['↺ View', '⊙', '⛶ Collapse', 'cube20.stl', 'Centralize the allocated', 'Close the full screen view.']
+SAVE model_after_fs_back n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.123', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl']
+TAP Печать -> Печать @942,2240
+SAVE print_before_camera n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Камера -> Камера @301,1121
+SAVE camera_gate n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+MISS Подключить по Wi
+TAP Connect over Wi -> Connect over Wi‑Fi @540,1217
+SAVE wifi_dialog n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера']
+MISS ОТМЕНА
+MISS Отмена
+TAP CANCEL -> CANCEL @565,1826
+TAP Печать -> Печать @942,2240
+TAP Файлы -> Файлы @778,1121
+SAVE files_gate n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера']
+MISS ОТМЕНА
+MISS Отмена
+TAP CANCEL -> CANCEL @565,1826
+MISS App settings
+MISS Настройки приложения
+TAP ⚙ -> ⚙ @831,152
+SAVE settings n=8 pkg=True sample=['App settings', 'Appearance', 'Language · English', 'Theme · Bambu  ›', 'Model view · Solid', 'Units · mm', 'Accent colour — available&#10;Pink — in development&#10;Grey — unavailable', 'Close']
+TAP Theme -> Theme · Bambu  › @540,1069
+SAVE theme n=15 pkg=True sample=['Choose appearance', 'One interface · four themes', 'Bambu ✓', 'Graphite · green', 'Orca', 'Graphite · cyan', 'Prusa', 'Graphite · orange', 'Light', 'White · blue', 'Cancel', 'Theme. Bambu', 'Theme. Orca', 'Theme. Prusa']
+MISS Close
+MISS Закрыть
+TAP CANCEL -> Cancel @540,1713
+MISS Language
+MISS Язык
+MISS Close
+MISS Закрыть
+MISS Print
+MISS Печать
+MISS Printer list
+MISS Список принтеров
+MISS Bambu Lab H2C
+MISS H2C
+MISS Prepare
+MISS Подготовка
+SAVE prepare2 n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home', 'Phone', 'Messages', 'Chrome', 'Predicted app: Slicer 3D', 'Google', 'Google search']
+MISS AMS
+MISS spools
+MISS катушк
+MISS Print
+MISS Печать
+MISS Model
+MISS Модель
+MISS v0.123
+MISS Check for updates
+MISS Version 0.123
+MISS Проверить обновления
+MISS v0.123
+SAVE update_check n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home', 'Phone', 'Messages', 'Chrome', 'Predicted app: Slicer 3D', 'Google', 'Google search']
+MISS OK
+MISS ОК
+MISS Close
+MISS Закрыть
+MISS Later
+MISS Позже
+MISS LATER
+COVER c280_f10
+SAVE c280_f10_start n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Model -> Model @32,595
+TAP Prepare -> Prepare → @140,528
+TAP Slice -> Slice @139,595
+TAP Preview -> Preview @193,595
+TAP Print -> Print @247,595
+TAP Print -> Print @247,595
+SAVE c280_f10_print n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+MISS Camera
+TAP Камера -> Камера @78,439
+SAVE c280_f10_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @140,404
+COVER_REC {"tag": "c280_f10", "w": 280, "font": 1.0, "start_ok": true, "wm": "Physical size: 1080x2400\r\nOverride size: 280x640 / Physical density: 420\r\nOverride density: 160", "tabs": ["Model", "Prepare", "Slice", "Preview", "Print"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+COVER c280_f13
+SAVE c280_f13_start n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Model -> Model @32,595
+TAP Prepare -> Prepare → @140,528
+TAP Slice -> Slice @139,595
+TAP Preview -> Next: preview → @140,321
+TAP Print -> Print @247,595
+TAP Print -> Print @247,595
+SAVE c280_f13_print n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+MISS Camera
+TAP Камера -> Камера @78,492
+SAVE c280_f13_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @140,421
+COVER_REC {"tag": "c280_f13", "w": 280, "font": 1.3, "start_ok": true, "wm": "Physical size: 1080x2400\r\nOverride size: 280x640 / Physical density: 420\r\nOverride density: 160", "tabs": ["Model", "Prepare", "Slice", "Preview", "Print"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+COVER c320_f10
+SAVE c320_f10_start n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Model -> Model @40,591
+TAP Prepare -> Prepare → @160,524
+TAP Slice -> Slice @160,591
+TAP Preview -> Preview @220,591
+TAP Print -> Print @280,591
+TAP Print -> Print @280,591
+SAVE c320_f10_print n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+MISS Camera
+TAP Камера -> Камера @90,443
+SAVE c320_f10_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @160,392
+COVER_REC {"tag": "c320_f10", "w": 320, "font": 1.0, "start_ok": true, "wm": "Physical size: 1080x2400\r\nOverride size: 320x640 / Physical density: 420\r\nOverride density: 160", "tabs": ["Model", "Prepare", "Slice", "Preview", "Print"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+COVER c320_f13
+SAVE c320_f13_start n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Model -> Model @40,591
+TAP Prepare -> Prepare → @160,524
+TAP Slice -> Slice @160,591
+TAP Preview -> Next: preview → @160,305
+TAP Print -> Print @280,591
+TAP Print -> Print @280,591
+SAVE c320_f13_print n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+MISS Camera
+TAP Камера -> Камера @90,496
+SAVE c320_f13_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @160,421
+COVER_REC {"tag": "c320_f13", "w": 320, "font": 1.3, "start_ok": true, "wm": "Physical size: 1080x2400\r\nOverride size: 320x640 / Physical density: 420\r\nOverride density: 160", "tabs": ["Model", "Prepare", "Slice", "Preview", "Print"], "camera_btn": true, "nav_print": true, "connect": true, "watch": false, "wifi": true, "close": true, "clip_nav": false}
+SAVE c320_f15_start n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Print -> Print @280,591
+SAVE c320_f15_print n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+MISS Camera
+TAP Камера -> Камера @90,525
+SAVE c320_f15_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @160,428
+SAVE fold600_start n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Print -> Print @528,844
+SAVE fold600_print n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+MISS Camera
+TAP Камера -> Камера @162,456
+SAVE fold600_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @300,523
+TAP Model -> Model @71,844
+SAVE fold600_model n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.123', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl']
+SAVE land_start n=52 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.123', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl']
+TAP Print -> Print @2130,953
+SAVE land_print n=26 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model', 'Prepare', 'Slice']
+SAVE land_scroll1 n=25 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.', '⚙  More', '⌃', 'Облако Bambu Lab', 'Model', 'Prepare']
+TAP Камера -> Камера @631,322
+SAVE land_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @1200,728
+SAVE 99_restored n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.123', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+QA123_DONE

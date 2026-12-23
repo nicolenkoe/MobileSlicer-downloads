@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+PY="$(cygpath -w "$(dirname "$0")/unzip.py")"
+ARGS=()
+skip=
+for a in "$@"; do
+  if [[ -n "$skip" ]]; then
+    ARGS+=("$(cygpath -w "$a")")
+    skip=
+    continue
+  fi
+  if [[ "$a" == "-d" ]]; then
+    ARGS+=("$a")
+    skip=1
+    continue
+  fi
+  if [[ "$a" == -* ]]; then
+    ARGS+=("$a")
+  elif [[ -e "$a" ]]; then
+    ARGS+=("$(cygpath -w "$a")")
+  else
+    ARGS+=("$a")
+  fi
+done
+exec python "$PY" "${ARGS[@]}"

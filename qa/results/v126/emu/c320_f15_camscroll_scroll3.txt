@@ -1,0 +1,24 @@
+Print
+FPS 58
+⚙
+v0.126
+Пока только нарезка и сохранение файла. Отправка на принтер для этого профиля ещё не готова.
+Отправка на печать
+Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.
+⚙  More
+⌃
+Internet and cloud
+Notifications
+Model
+Prep.
+Slice
+Layers
+Print
+App frame rate
+App settings
+Version 0.126. Check for updates
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

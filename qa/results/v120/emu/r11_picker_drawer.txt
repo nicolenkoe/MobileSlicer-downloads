@@ -1,0 +1,36 @@
+Images
+Audio
+Videos
+Documents
+Recent files
+Recent
+ui.xml
+Dec 12, 6.45 kB, XML document
+ms_ui.xml
+Dec 10, 3.41 kB, XML document
+ms_emu.png
+Dec 10, 154 kB, PNG image
+lube520.gcode.3mf
+Dec 10, 697 kB, BIN file
+lube520.stl
+Dec 10, 576 kB, STL file
+nakladka_ekran_corrected2 (1)_CamaraD.3mf
+Dec 10, 570 kB, BIN file
+Open from
+Recent
+Images
+Documents
+Downloads
+sdk_gphone64_x86_64
+SDCARD
+Grid view
+Show roots
+Search
+More options
+Preview the file ui.xml
+Preview the file ms_ui.xml
+Preview the file ms_emu.png
+Preview the file lube520.gcode.3mf
+Preview the file lube520.stl
+Preview the file nakladka_ekran_corrected2 (1)_CamaraD.3mf
+Eject

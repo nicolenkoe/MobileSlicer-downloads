@@ -1,0 +1,8 @@
+working file id: 1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF
+title: MobileSlicer-v0.117.apk
+download: https://drive.usercontent.google.com/download?id=1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF&export=download&confirm=t
+HTTP 200 application/octet-stream Content-Length 30566762
+MD5 272b968dc6556af9930abb7e58320bea
+SHA-256 706EA12D95064011221E5A1448A3EE72F596FA8ED0CBC59E2A3A6871BB40C852
+matches local APK: yes
+note: plain uc?export=download HEAD returns HTML interstitial; usercontent download is the real APK bytes

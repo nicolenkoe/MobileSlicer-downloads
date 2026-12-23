@@ -1,0 +1,22 @@
+SAVE fu_start n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+TAP v0.124 -> v0.124 @981,152
+SAVE fu_update n=3 pkg=True sample=['Up to date', 'You have the latest version v0.124. No download was started.', 'OK']
+TAP OK -> OK @813,1332
+TAP Print -> Print @942,2273
+SAVE fu_print n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.124', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере']
+TAP Список принтеров -> Список принтеров · 4 @552,361
+SAVE fu_printers n=25 pkg=True sample=['My printers', 'Bambu Lab H2C', 'Not connected. · 0.4 mm', '✓', '⋮', 'Bambu Lab A1 №1', 'Not connected. · 0.4 mm', '›', '⋮', 'Bambu Lab A1 №2', 'Not connected. · 0.4 mm', '›']
+TAP Prepare -> Prepare @338,2273
+SAVE fu_prepare n=52 pkg=True sample=['Prepare', 'FPS —', '⚙', 'v0.124', 'AMS · spools and drying', 'Printer and filament  ▾', 'Printer', 'Bambu Lab H2C  ›', 'Filament', 'ABS  ›', 'H2C feed path', 'Right · Vortek  ›']
+TAP AMS -> AMS · spools and drying @540,286
+SAVE fu_ams n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—']
+TAP CANCEL -> CANCEL @565,1826
+SAVE land_start n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—']
+MISS Print
+MISS Печать
+SAVE land_print n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+SAVE land_scroll1 n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+SAVE land_scroll2 n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+SAVE land_scroll3 n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+SAVE 99_restored n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+FOLLOWUP124_DONE

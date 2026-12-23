@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+REAL="$(cygpath -w "${ANDROID_BUILD_TOOLS:?}/lib/apksigner.jar")"
+ARGS=()
+for a in "$@"; do
+  if [[ "$a" == --* ]] || [[ "$a" == -* ]]; then
+    ARGS+=("$a")
+  elif [[ -e "$a" ]]; then
+    ARGS+=("$(cygpath -w "$a")")
+  else
+    ARGS+=("$a")
+  fi
+done
+exec "${JAVA_HOME}/bin/java.exe" -jar "$REAL" "${ARGS[@]}"

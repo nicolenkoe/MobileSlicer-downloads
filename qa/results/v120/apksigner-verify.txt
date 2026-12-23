@@ -1,0 +1,29 @@
+﻿java.exe : WARNING: A restricted method in java.lang.System has been called
+C:\Users\Админ\AppData\Local\Temp\ps-script-6b98ca26-f2b3-4fc0-98a2-a6d854499936.ps1:679 знак:1
++ & $java -jar $apksigner verify --verbose --print-certs $tempApk 2>&1  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A rest...has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C
+:/Users/%d0%90%d0%b4%d0%bc%d0%b8%d0%bd/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=MobileSlicer Local Release, OU=MobileSlicer, O=MobileSlicer, L=Local, C=RU
+Signer #1 certificate SHA-256 digest: e3ff4c66a8d928b51cbc97e7ebc4a2fb81ac4e44e20fbcddc23e3a255a04ba39
+Signer #1 certificate SHA-1 digest: 4e1ac94443418bee2c1e59f88ac4bd8392d1e96e
+Signer #1 certificate MD5 digest: 35b03ab5878f9ecb0b61784fa807fad9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 69fe2a2a36f8f17019f3a4586400d228f9fd7397a57ccf5db005283ae5e57d6f
+Signer #1 public key SHA-1 digest: 81e7f79b4163382d1d9f8b210cfe5af0e4c539d4
+Signer #1 public key MD5 digest: d6f770e8920ca33eb9d18ce70d061369

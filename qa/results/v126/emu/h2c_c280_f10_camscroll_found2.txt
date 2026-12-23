@@ -1,0 +1,28 @@
+Print
+FPS —
+⚙
+v0.126
+Connect over Wi‑Fi
+Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.
+На принтере
+Камера
+Файлы
+Отправка на печать
+Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.
+⚙  More
+⌃
+Internet and cloud
+Notifications
+Model
+Prep.
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.126. Check for updates
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

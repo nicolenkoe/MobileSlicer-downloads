@@ -1,0 +1,15 @@
+Choose appearance
+One interface · four themes
+Bambu ✓
+Graphite · green
+Orca
+Graphite · cyan
+Prusa
+Graphite · orange
+Light
+White · blue
+Cancel
+Theme. Bambu
+Theme. Orca
+Theme. Prusa
+Theme. Light

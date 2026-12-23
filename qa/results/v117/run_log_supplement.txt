@@ -1,0 +1,15 @@
+04:49:44 sup_start: lines=23 pkg=True
+04:49:47 sup_nav: lines=24 pkg=True
+04:49:51 sup_print: lines=22 pkg=True
+04:49:56 camera_live_recheck: lines=24 pkg=True
+04:49:56 camera texts: Печать | FPS — | ⚙ | v0.117 | Состояние | Статус: Печать | Прогресс: 36% · Осталось: 203 мин | Ⅱ Пауза
+04:49:59 sup_nav: lines=24 pkg=True
+04:50:03 sup_files_prep: lines=22 pkg=True
+04:50:08 files_recheck: lines=25 pkg=True
+04:50:09 sup_nav: lines=25 pkg=True
+04:50:13 sup_upd: lines=0 pkg=False
+04:50:16 update_recheck: lines=0 pkg=False
+04:50:16 update: 
+04:50:19 sup_nav: lines=0 pkg=False
+04:50:21 print_font10_b: lines=0 pkg=False
+04:50:26 sup_nav: lines=0 pkg=False

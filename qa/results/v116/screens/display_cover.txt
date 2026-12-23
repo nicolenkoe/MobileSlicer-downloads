@@ -1,0 +1,107 @@
+DISPLAY MANAGER (dumpsys display)
+  mSafeMode=false
+  mPendingTraversal=false
+  mViewports=[DisplayViewport{type=INTERNAL, valid=true, isActive=true, displayId=0, uniqueId='local:4630946165277524611', physicalPort=131, orientation=0, logicalFrame=Rect(0, 0 - 1856, 2160), physicalFrame=Rect(0, 0 - 1856, 2160), deviceWidth=1856, deviceHeight=2160}, DisplayViewport{type=INTERNAL, valid=true, isActive=false, displayId=1, uniqueId='local:4630947194243491972', physicalPort=132, orientation=0, logicalFrame=Rect(0, 0 - 968, 2376), physicalFrame=Rect(0, 0 - 968, 2376), deviceWidth=968, deviceHeight=2376}]
+  mDefaultDisplayDefaultColorMode=0
+  mWifiDisplayScanRequestCount=0
+  mStableDisplaySize=Point(1856, 2160)
+  mMinimumBrightnessCurve=[(0.0, 0.0), (2000.0, 50.0), (4000.0, 90.0)]
+
+  mHdrConversionMode=HdrConversionMode{ConversionMode=HDR_CONVERSION_SYSTEM, PreferredHdrOutputType=HDR_TYPE_INVALID}
+
+Display States: size=2
+  Display Id=0
+  Display State=ON
+  Display Brightness=0.20392157
+  Display SdrBrightness=0.20392157
+  Display Id=1
+  Display State=OFF
+  Display Brightness=-1.0
+  Display SdrBrightness=-1.0
+
+Display State Override Locks: size=0
+
+Display State Overrides: size=2
+  Display Id=0
+  Display State Override=UNKNOWN
+  Display Id=1
+  Display State Override=UNKNOWN
+
+Display Adapters: size=4
+  LocalDisplayAdapter
+  VirtualDisplayAdapter
+  OverlayDisplayAdapter
+    mCurrentOverlaySetting=
+    mOverlays: size=0
+  WifiDisplayAdapter
+    mCurrentStatus=WifiDisplayStatus{featureState=2, scanState=0, activeDisplayState=0, activeDisplay=null, displays=[], sessionInfo=WifiDisplaySessionInfo:
+        Client/Owner: Client
+        GroupId: 
+        Passphrase: 
+        SessionId: 0
+        IP Address: }
+    mFeatureState=2
+    mScanState=0
+    mActiveDisplayState=0
+    mActiveDisplay=null
+    mDisplays=[]
+    mAvailableDisplays=[]
+    mRememberedDisplays=[[TV] Samsung 6 Series (65) (2a:39:5e:c5:3f:6f), isAvailable false, canConnect false, isRemembered false, deviceType 7-0050F204-1, samsungDeviceType 0, samsungDeviceIcon 0, isEmptySurface false, flags 0, mode 0, DeviceInfo 0, paramters {}]
+    mPendingStatusChangeBroadcast=false
+    mSupportsProtectedBuffers=false
+    mDisplayController:
+      mWifiDisplayOnSetting=false
+      mWifiP2pEnabled=true
+      mWfdEnabled=false
+      mWfdEnabling=false
+      mNetworkInfo=[type: WIFI_P2P[], state: UNKNOWN/IDLE, reason: (unspecified), extra: (none), failover: false, available: false, roaming: false]
+      mScanRequested=false
+      mDiscoverPeersInProgress=false
+      mDesiredDevice=null
+      mConnectingDisplay=null
+      mDisconnectingDisplay=null
+      mCancelingDisplay=null
+      mConnectedDevice=null
+      mConnectionRetriesLeft=0
+      mRemoteDisplay=null
+      mRemoteDisplayInterface=null
+      mRemoteDisplayConnected=false
+      mAdvertisedDisplay=null
+      mAdvertisedDisplaySurface=null
+      mAdvertisedDisplayWidth=0
+      mAdvertisedDisplayHeight=0
+      mAdvertisedDisplayFlags=0
+      mAvailableWifiDisplayPeers: size=0
+
+Display Devices: size=2
+  DisplayDeviceInfo{"Р’СЃС‚СЂРѕРµРЅРЅС‹Р№ СЌРєСЂР°РЅ": uniqueId="local:4630946165277524611", 1856 x 2160, modeId 1, renderFrameRate 120.00001, defaultModeId 1, userPreferredModeId -1, supportedModes [{id=1, width=1856, height=2160, fps=120.00001, vsync=120.00001, synthetic=false, alternativeRefreshRates=[10.0, 24.000002, 30.000002, 48.000004, 60.000004, 96.00001], supportedHdrTypes=[2, 3, 4]}, {id=2, width=1856, height=2160, fps=96.00001, vsync=96.00001, synthetic=false, alternativeRefreshRates=[10.0, 24.000002, 30.000002, 48.000004, 60.000004, 120.00001], supportedHdrTypes=[2, 3, 4]}, {id=3, width=1856, height=2160, fps=60.000004, vsync=60.000004, synthetic=false, alternativeRefreshRates=[10.0, 24.000002, 30.000002, 48.000004, 96.00001, 120.00001], supportedHdrTypes=[2, 3, 4]}, {id=4, width=1856, height=2160, fps=48.000004, vsync=48.000004, synthetic=false, alternativeRefreshRates=[10.0, 24.000002, 30.000002, 60.000004, 96.00001, 120.00001], supportedHdrTypes=[2, 3, 4]}, {id=5, width=1856, height=2160, fps=30.000002, vsync=30.000002, synthetic=false, alternativeRefreshRates=[10.0, 24.000002, 48.000004, 60.000004, 96.00001, 120.00001], supportedHdrTypes=[2, 3, 4]}, {id=6, width=1856, height=2160, fps=24.000002, vsync=24.000002, synthetic=false, alternativeRefreshRates=[10.0, 30.000002, 48.000004, 60.000004, 96.00001, 120.00001], supportedHdrTypes=[2, 3, 4]}, {id=7, width=1856, height=2160, fps=10.0, vsync=10.0, synthetic=false, alternativeRefreshRates=[24.000002, 30.000002, 48.000004, 60.000004, 96.00001, 120.00001], supportedHdrTypes=[2, 3, 4]}], colorMode 0, supportedColorModes [0, 7, 9], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[2, 3, 4], mMaxLuminance=400.0, mMaxAverageLuminance=200.00024, mMinLuminance=5.0E-4}, allmSupported false, gameContentTypeSupported false, density 420, 377.139 x 375.78 dpi, appVsyncOff 0, presDeadline 9333333, touch INTERNAL, rotation 0, type INTERNAL, address {port=131, model=0x40446d00635302}, deviceProductInfo DeviceProductInfo{name=, manufacturerPnpId=QCM, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.5019608, hdrSdrRatio 1.0, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=11, center=Point(11, 11)}, RoundedCorner{position=TopRight, radius=11, center=Point(1845, 11)}, RoundedCorner{position=BottomRight, radius=11, center=Point(1845, 2149)}, RoundedCorner{position=BottomLeft, radius=11, center=Point(11, 2149)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_OWN_CONTENT_ONLY, FLAG_TRUSTED, installOrientation 3, displayShape DisplayShape{ spec=1406003047 displayWidth=1856 displayHeight=2160 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+    mAdapter=LocalDisplayAdapter
+    mUniqueId=local:4630946165277524611
+    mDisplayToken=android.os.BinderProxy@31e2495
+    mCurrentLayerStack=0
+    mCurrentFlags=1
+    mCurrentOrientation=0
+    mCurrentLayerStackRect=Rect(0, 0 - 1856, 2160)
+    mCurrentDisplayRect=Rect(0, 0 - 1856, 2160)
+    mCurrentSurface=null
+    mPhysicalDisplayId=4630946165277524611
+    mDisplayModeSpecs={baseModeId=1 allowGroupSwitching=false primary=physical: (10.0 120.0) render:  (0.0 120.0) appRequest=physical: (10.0 120.0) render:  (0.0 120.0) idleScreenRefreshRateConfig=null}
+    mDisplayModeSpecsInvalid=false
+    mActiveModeId=1
+    mActiveColorMode=0
+    mDefaultModeId=1
+    mUserPreferredModeId=-1
+    mState=ON
+    mCommittedState=ON
+    mBrightnessState=0.20392157
+    mBacklightAdapter=BacklightAdapter [useSurfaceControl=true (force_anyway? false), backlight=null]
+    mAllmSupported=false
+    mAllmRequested=false
+    mGameContentTypeSupported=false
+    mGameContentTypeRequested=false
+    mStaticDisplayInfo=StaticDisplayInfo{isInternal=true, density=2.625, secure=true, deviceProductInfo=DeviceProductInfo{name=, manufacturerPnpId=QCM, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, installOrientation=3}
+    mSfDisplayModes=
+      DisplayMode{id=0, width=1856, height=2160, xDpi=377.139, yDpi=375.78, peakRefreshRate=120.00001, vsyncRate=120.00001, appVsyncOffsetNanos=0, presentationDeadlineNanos=9333333, supportedHdrTypes=[4, 2, 3], group=2160}
+      DisplayMode{id=1, width=1856, height=2160, xDpi=377.139, yDpi=375.78, peakRefreshRate=96.00001, vsyncRate=96.00001, appVsyncOffsetNanos=0, presentationDeadlineNanos=11416666, supportedHdrTypes=[4, 2, 3], group=2160}
+      DisplayMode{id=2, width=1856, height=2160, xDpi=377.139, yDpi=375.78, peakRefreshRate=60.000004, vsyncRate=60.000004, appVsyncOffsetNanos=0, presentationDeadlineNanos=17666666, supportedHdrTypes=[4, 2, 3], group=2160}
+      DisplayMode{id=3, width=1856, height=2160, xDpi=377.139, yDpi=375.78, peakRefresh

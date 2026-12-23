@@ -1,0 +1,45 @@
+=== SafetyRegressionTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+Safety regressions passed
+
+PASS SafetyRegressionTest rc=0
+=== UpdateFallbackTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+One-byte range fallback metadata and 3-digit versions PASS
+
+PASS UpdateFallbackTest rc=0
+=== UiLanguageTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+System UI language and explicit override PASS
+
+PASS UiLanguageTest rc=0
+=== CameraFailureTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+Sanitized camera diagnostics PASS
+
+PASS CameraFailureTest rc=0
+=== CameraCapabilityTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+Camera capability, secure URL validation and disabled state PASS
+
+PASS CameraCapabilityTest rc=0
+=== PrintControlTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+Job identity, state and resume guards PASS
+
+PASS PrintControlTest rc=0
+=== PrinterDiscoveryTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+Discovery model resolution and identity passed
+
+PASS PrinterDiscoveryTest rc=0
+=== CameraEndpointTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+RTSPS endpoint and TLS socket scope PASS
+
+PASS CameraEndpointTest rc=0
+=== CameraRtspTunnelTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v120\classes ===
+
+Camera tunnel SDP sanitize, JPEG auth and action hints PASS
+
+PASS CameraRtspTunnelTest rc=0

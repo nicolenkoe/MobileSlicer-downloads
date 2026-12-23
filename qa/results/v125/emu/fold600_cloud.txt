@@ -1,0 +1,7 @@
+Internet and cloud
+The slicer currently talks to the printer over home Wi‑Fi.
+Bambu Lab does not provide an official cloud login for a third-party phone app. Bambu Connect is computer-only. Developer Mode works only on the home network and turns cloud off.
+You can watch and manage printers over the internet in the official Bambu Handy app. Home Wi‑Fi in this slicer stays available.
+Open Bambu Handy
+Connect over Wi‑Fi
+Close

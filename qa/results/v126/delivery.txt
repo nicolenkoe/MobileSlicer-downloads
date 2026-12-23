@@ -1,0 +1,23 @@
+v0.126 delivery · 20 декабря 2026
+
+Локальный APK SHA-256 A632001F1AC1D5185225342281F2AF03415DD9301FA2510BD0BE6D1DD36C1A7F
+MD5 1429BE7694C02484ACC6142F5F629960
+размер 30579050
+
+Рабочий Drive ID 1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF
+имя MobileSlicer-v0.126.apk
+Range 206, Content-Range bytes 0-0/30579050
+скачанный SHA совпал
+
+GitHub latest tag v0.126
+https://github.com/nicolenkoe/MobileSlicer-downloads/releases/latest/download/MobileSlicer.apk
+скачанный SHA совпал
+
+Приватный ZIP ID 1V-vXm3FU8IQ6EnlcOws8GULlDGujt7kW
+имя MobileSlicer-source-v0.126.zip
+MD5 0cf27b24fd87b3a40c00b4353dc512a8
+размер 40812249
+
+Эмулятор: v0.125 после чистой установки показала «Update available · v0.126».
+Описание в диалоге: «пока не приложено» (P3, как в прошлых выпусках).
+Живой полный экран камеры BLOCKED. Fold6 offline. Fold7 не трогал.

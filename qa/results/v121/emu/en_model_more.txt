@@ -1,0 +1,56 @@
+↺
+⊙
+⛶
+Plate 1 / 1 ▾
++ Plate
+cube20.stl
+⋮
+20 × 20 × 20 mm
+Scale
+Rotate
+Move
+Copies
+Bounds
+Delete
+More
+Divide
+Cut.
+STEP - test
+Colors.
+Auto orient
+Auto arrange
+Mirror.
+STL is retained
+On the build plates.
+Prepare →
+Model
+Prepare
+Slice
+Preview
+Print
+Remove the view
+Centralize the allocated
+Expand 3D view to full screen
+Потяните для изменения высоты рабочего стола
+Object menu
+Масштаб
+Поворот
+Сдвиг
+Копии
+Границы
+Удалить
+Ещё
+Разделить
+Разрез
+STEP · тест
+Цвета
+Автоориент.
+Авторасстановка
+Зеркало
+STL сохранить
+По столам
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

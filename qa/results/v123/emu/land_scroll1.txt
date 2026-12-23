@@ -1,0 +1,25 @@
+Print
+FPS —
+⚙
+v0.123
+На принтере
+Камера
+Файлы
+Отправка на печать
+Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.
+⚙  More
+⌃
+Облако Bambu Lab
+Model
+Prepare
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.123. Check for updates
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

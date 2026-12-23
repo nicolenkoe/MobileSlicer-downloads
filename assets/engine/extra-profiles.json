@@ -1,0 +1,122 @@
+[
+  {
+    "model": "Bambu Lab A1 mini",
+    "key": "A1mini",
+    "width": 180.0,
+    "depth": 180.0,
+    "height": 180.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU"
+    ]
+  },
+  {
+    "model": "Bambu Lab P1P",
+    "key": "P1P",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ]
+  },
+  {
+    "model": "Bambu Lab P1S",
+    "key": "P1S",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ]
+  },
+  {
+    "model": "Bambu Lab X1",
+    "key": "X1",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ]
+  },
+  {
+    "model": "Bambu Lab X1 Carbon",
+    "key": "X1Carbon",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ]
+  },
+  {
+    "model": "Bambu Lab X1E",
+    "key": "X1E",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 250.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ]
+  },
+  {
+    "model": "Bambu Lab P2S",
+    "key": "P2S",
+    "width": 256.0,
+    "depth": 256.0,
+    "height": 256.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "ABS",
+      "ASA"
+    ]
+  },
+  {
+    "model": "Bambu Lab A2L",
+    "key": "A2L",
+    "width": 330.0,
+    "depth": 320.0,
+    "height": 325.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU"
+    ]
+  },
+  {
+    "model": "Bambu Lab H2S",
+    "key": "H2S",
+    "width": 340.0,
+    "depth": 320.0,
+    "height": 340.0,
+    "materials": [
+      "PLA",
+      "PETG",
+      "TPU"
+    ]
+  }
+]

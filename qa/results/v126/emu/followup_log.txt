@@ -1,0 +1,30 @@
+SAVE fu2_start n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.126', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale']
+TAP Print -> Print @942,2273
+TAP Bambu Lab H2C · Not connected -> Bambu Lab H2C · Not connected · tap to select and connect @540,781
+TAP CANCEL -> CANCEL @565,1826
+SAVE fu2_print n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect']
+SAVE fu2_files_seek n=37 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера']
+TAP Файлы -> Файлы @778,1330
+SAVE fu2_files n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера']
+TAP CANCEL -> CANCEL @565,1826
+TAP Prepare -> Prepare @338,2273
+SAVE fu2_prepare n=52 pkg=True sample=['Prepare', 'FPS —', '⚙', 'v0.126', 'AMS · spools and drying', 'Printer and filament  ▾', 'Printer', 'Bambu Lab H2C  ›', 'Filament', 'PLA  ›', 'H2C feed path', 'Right · Vortek  ›', 'Nozzle: 0.4 mm', 'Quality  ▾']
+TAP AMS -> AMS · spools and drying @540,286
+SAVE fu2_ams n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера']
+TAP CANCEL -> CANCEL @565,1826
+TAP Print -> Print @942,2273
+SAVE fu2_print2 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect']
+TAP Bambu Lab H2C · Not connected -> Bambu Lab H2C · Not connected · tap to select and connect @540,781
+SAVE fu2_card_second n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера']
+TAP CANCEL -> CANCEL @565,1826
+SAVE land_ok_start n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect']
+TAP Print -> Print @2130,953
+SAVE land_ok_print n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect']
+SAVE land_ok_scroll1 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet']
+SAVE land_ok_scroll2 n=26 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Model', 'Prepare', 'Slice', 'Preview']
+SAVE land_ok_scroll3 n=24 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.126', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.', 'Model', 'Prepare', 'Slice']
+TAP Камера -> Камера @631,604
+SAVE land_ok_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @1199,728
+SAVE fu2_restored n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.126', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale']
+FOLLOWUP_H2C_DONE

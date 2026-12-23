@@ -1,0 +1,4 @@
+Physical size: 1856x2160
+Physical density: 420
+Override density: 496
+font_scale=1.15

@@ -1,0 +1,127 @@
+URL https://drive.google.com/uc?export=download&confirm=t&id=1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF
+STATUS 200 OK
+Content-Type: text/html; charset=utf-8
+X-GUploader-UploadID: AEM5jnH5b7wNFzX9NuUiHh3OckoE8BIOMQbiJ60U_h85EYfXOsg9qGglTlMqd9f4NfOuVO6xVTLgBi4
+Vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site
+Content-Security-Policy: sandbox allow-scripts allow-forms allow-downloads
+Content-Security-Policy: script-src 'report-sample' 'nonce-SqVxgs48griOuZ5-RIIh0g' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /_/DriveUntrustedContentHttp/cspreport;worker-src 'self'
+Content-Security-Policy: require-trusted-types-for 'script';report-uri /_/DriveUntrustedContentHttp/cspreport
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Sun, 20 Dec 2026 08:54:50 GMT
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Cross-Origin-Resource-Policy: same-site
+Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+Cross-Origin-Opener-Policy: same-origin
+Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+reporting-endpoints: default="/_/DriveUntrustedContentHttp/web-reports?context=eJzj4tDikmJw0JBiEOLhuLV-3k02gQOzNr9lVFJNyi-MTynKLEvNKCkpSCzILE4tKkstijcyMDIzNDI01DMwiS8wAABqPBQs"
+document-policy: include-js-call-stacks-in-crash-reports
+Content-Length: 2563
+Server: UploadServer
+Set-Cookie: NID=CuIBCAESlAEBktb8T-cNU6IY0cNGHQhbUXbjQJLgwnfv2EWznqq6RvHZkZxr91b7Jk4s-1OlHvK-2cXvnhuDB7yHcJUfviGunR5RojS1ccE6XfwjQ3ZK-8ir0gnz0i1MDOUyfv7oHg0e-7f-81yua3yzHfhqXKo5HsE6il0nm_DtBPViX_9Y88Azqck8Cd3KyYTA293z93S4owZ3KAEyRQFG1o4f-y9EYQme9Sl1y8_X-86hR1ju9xuvekA9dEtW9iYQEWUXeNItsMbVjWblQsowtp0YEscGf8pVQdanb5HXd5o8Bg; expires=Mon, 21-Jun-2027 08:54:50 GMT; path=/; domain=.google.com; HttpOnly
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Connection: close
+
+
+BODY_LEN=16
+
+----
+URL https://drive.usercontent.google.com/download?id=1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF&export=download&confirm=t
+STATUS 206 Partial Content
+Content-Type: application/octet-stream
+X-GUploader-UploadID: AEM5jnESxS-B8BcjXYhyijOC2SL9kndtbuB16zyQPfKV12-MJK-R8yrFPuzPTtEeDNSKvDc3SIboSEw
+Content-Security-Policy: sandbox
+Content-Security-Policy: default-src 'none'
+Content-Security-Policy: frame-ancestors 'none'
+X-Content-Security-Policy: sandbox
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Embedder-Policy: require-corp
+Cross-Origin-Resource-Policy: same-site
+X-Content-Type-Options: nosniff
+Content-Disposition: attachment; filename="MobileSlicer-v0.122.apk"
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: false
+Access-Control-Allow-Headers: Accept, Accept-Language, Authorization, Cache-Control, Content-Disposition, Content-Encoding, Content-Language, Content-Length, Content-MD5, Content-Range, Content-Type, Date, developer-token, DPoP, financial-institution-id, X-Goog-Sn-Metadata, X-Goog-Sn-PatientId, GData-Version, google-cloud-resource-prefix, linked-customer-id, login-customer-id, login-account, linked-account, x-goog-request-params, Host, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Origin, OriginToken, Pragma, Range, request-id, Signature, Signature-Agent, Signature-Input, Slug, Transfer-Encoding, User-Agent, hotrod-board-name, hotrod-chrome-cpu-model, hotrod-chrome-processors, Want-Digest, X-Ad-Manager-Impersonation, x-chrome-connected, X-ClientDetails, X-Client-Pctx, X-Client-Version, x-debug-settings-metadata, X-Firebase-AppId, X-Firebase-AppVersion, X-Firebase-Locale, X-Goog-Firebase-Installations-Auth, X-Firebase-Client, X-Firebase-Client-Log-Type, X-Firebase-GMPID, X-Firebase-Auth-Token, X-Firebase-AppCheck, X-Firebase-RC-Fetch-Type, X-Firebase-Token, X-Goog-Drive-Client-Version, X-Goog-Drive-Resource-Keys, X-GData-Client, X-GData-Key, X-GoogApps-Allowed-Domains, X-Goog-AdX-Buyer-Impersonation, X-Goog-Api-Client, X-Goog-Api-Version, X-Goog-Visibilities, X-Goog-AuthUser, X-Google-EOM, x-goog-ext-124712974-jspb, x-goog-ext-467253834-jspb, x-goog-ext-353267353-bin, x-goog-ext-353267353-jspb, x-goog-ext-251363160-jspb, X-Restricted-Content-Limit, x-goog-ext-259736195-jspb, x-goog-ext-477772811-jspb, x-goog-ext-359275022-bin, x-goog-ext-328800237-jspb, x-goog-ext-198889211-bin, x-goog-ext-202735639-bin, x-goog-ext-223261916-bin, x-goog-ext-223435598-bin, x-goog-ext-233818517-bin, x-goog-ext-202964622-bin, X-Goog-PageId, X-Goog-Encode-Response-If-Executable, X-Goog-Correlation-Id, X-Goog-Request-Info, X-Goog-Request-Reason, X-Goog-Request-Time, X-Goog-Experiments, x-goog-iam-authority-selector, x-goog-iam-authorization-token, X-Goog-Spatula, X-Goog-Travel-Bgr, X-Goog-Travel-Settings, X-Goog-Upload-Command, X-Goog-Upload-Content-Disposition, X-Goog-Upload-Content-Length, X-Goog-Upload-Content-Type, X-Goog-Upload-File-Name, X-Goog-Upload-Header-Content-Encoding, X-Goog-Upload-Header-Content-Length, X-Goog-Upload-Header-Content-Type, X-Goog-Upload-Header-Transfer-Encoding, X-Goog-Upload-Offset, X-Goog-Upload-Protocol, x-goog-user-project, X-Goog-Visitor-Id, X-Goog-FieldMask, X-Google-Project-Override, x-goog-maps-api-salt, x-goog-maps-api-signature, x-goog-maps-client-id, X-Goog-Api-Key, x-goog-spanner-database-role, X-HTTP-Method-Override, X-JavaScript-User-Agent, X-Pan-Versionid, X-Proxied-User-IP, X-Origin, X-Referer, X-Requested-With, X-Stadia-Client-Context, X-Upload-Content-Length, X-Upload-Content-Type, X-Use-Alt-Service, X-Use-HTTP-Status-Code-Override, X-Ios-Bundle-Identifier, X-Places-Ios-Sdk, X-Android-Package, X-Android-Cert, X-Places-Android-Sdk, X-Goog-Maps-Ios-Uuid, X-Goog-Maps-Android-Uuid, X-Ariane-Xsrf-Token, X-A2A-Extensions, A2A-Extensions, A2A-Version, X-YouTube-Bootstrap-Logged-In, X-Youtube-Client-Name, X-Youtube-Client-Version, X-Youtube-Finch-Config-Data, X-Youtube-Finch-Hash-Data, X-YouTube-Lava-Device-Context, X-YouTube-VVT, X-YouTube-Page-CL, X-YouTube-Page-Label, X-YouTube-Page-Timestamp, X-Compass-Routing-Destination, x-framework-xsrf-token, X-Goog-Meeting-ABR, X-Goog-Meeting-Botguardid, X-Goog-Meeting-Bot-Info, X-Goog-Meeting-ClientInfo, X-Goog-Meeting-ClientVersion, X-Goog-Meeting-Debugid, X-Goog-Meeting-Identifier, X-Goog-Meeting-Interop-Cohorts, X-Goog-Meeting-Interop-Type, X-Goog-Meeting-OidcIdToken, X-Goog-Meeting-RtcClient, X-Goog-Meeting-StartSource, X-Goog-Meeting-Token, X-Goog-Meeting-Viewer-Token, X-Goog-Healthcare-Audit-First-Party-Application-Access, Prefer, X-Client-Data, x-sdm-id-token, X-Sfdc-Authorization, MIME-Version, Content-Transfer-Encoding, X-Earth-Engine-App-ID-Token, X-Earth-Engine-Computation-Profile, X-Earth-Engine-Computation-Profiling, X-Play-Console-Experiments-Override, X-Play-Console-Session-Id, x-tab-id, x-alkali-account-key, x-alkali-application-key, x-alkali-auth-apps-namespace, x-alkali-auth-entities-namespace, x-alkali-auth-entity, x-alkali-client-locale, EES-S7E-MODE, cast-device-capabilities, X-Server-Timeout, x-foyer-client-environment, x-goog-greenenergyuserappservice-metadata, x-goog-sherlog-context, X-Server-Token, X-WebChannel-Content-Type, x-rfui-request-context, X-Workflow-Client, X-Tenant-Scope, x-goog-nest-jwt, X-Cloud-Trace-Context, traceparent, x-goog-chat-space-id, x-goog-pan-request-context, X-AppInt-Credentials, X-Iceberg-Access-Delegation, x-goog-firestore-api-requester, x-Goog-Ws-AgentId, x-impersonate-sid, X-Goog-Gemini-Enterprise-SidePanel, X-Goog-Voice-Client-Info
+Access-Control-Allow-Methods: GET,HEAD,OPTIONS
+Accept-Ranges: bytes
+Content-Length: 1
+Last-Modified: Sun, 20 Dec 2026 08:52:41 GMT
+Content-Range: bytes 0-0/30566762
+Date: Sun, 20 Dec 2026 08:54:51 GMT
+Expires: Sun, 20 Dec 2026 08:54:51 GMT
+Cache-Control: private, max-age=0
+Server: UploadServer
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Connection: close
+
+
+BODY_LEN=1
+
+----
+URL https://drive.google.com/uc?export=download&confirm=t&id=1VqXsv4TYgERgjV8qGm7rPCkBa_AO-COV
+STATUS 200 OK
+Content-Type: text/html; charset=utf-8
+X-Frame-Options: DENY
+Set-Cookie: __Host-GAPS=1:pxfzcO36JhlElA3iMtO9MxP7ie5zjQ:MZNfNwVCCmIGDjzO; Expires=Tue, 19-Dec-2028 08:54:52 GMT; Path=/; Secure; HttpOnly; Priority=HIGH
+Vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site
+x-auto-login: realm=com.google&args=service%3Dwise%26continue%3Dhttps://drive.usercontent.google.com/download?id%253D1VqXsv4TYgERgjV8qGm7rPCkBa_AO-COV%2526export%253Ddownload
+Link: <https://www.google.com/intl/en-US/drive/>; rel="canonical"
+x-ua-compatible: IE=edge
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Sun, 20 Dec 2026 08:54:52 GMT
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to="AccountsSignInUi"
+Report-To: {"group":"AccountsSignInUi","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/AccountsSignInUi"}]}
+Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+Cross-Origin-Resource-Policy: same-site
+Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+Content-Security-Policy: script-src 'report-sample' 'nonce-dlkAeMymAv_Yr-MG0A3COw' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /v3/signin/_/AccountsSignInUi/cspreport;worker-src 'self'
+Content-Security-Policy: require-trusted-types-for 'script';report-uri /v3/signin/_/AccountsSignInUi/cspreport
+reporting-endpoints: default="/v3/signin/_/AccountsSignInUi/web-reports?context=eJwNw1tI02EYB2D72PcrxojRQd2IELvRQt1WmqQUNmzl3HIuZTk3t_-2cGSaczO0C6ODRAZGoYQdNJEyVuzCiyJRFyQo0UxbtYMhlYqSZUVKgkHvA494QbRbLE9Qp8kTgqkv2OOdg-w5DTmj7BM9OBBlxfSzLsZk-hhLo5HWGAu9jLHWfXHmexBnmryvrMAyywqpKDDHlIZ5tn53nnVKFlkXvRIN8Vv0qXqCD5VMcG_vBL9Ir9HbtNo2yWuoMmWKH6Ke5DC_QNNzwzyDBovDvMX8nr9Kj_Ax-rs5wqXnI1y9GuEaOloQ5d17YjwxFudyOh6e5m9on7UICxotlmhHtxYtr7W4RFdmtFij0h9aPHpXjPRMHTLoaoMOIq8O31r1WKb-Dj0CVPT9OEY_lmCcZp8wQE0_9BhQN2JAAw3NGjBFj5aU4ud2I_5QabIR2-ivHCNWaFG-EXo6Zzdikf6l63SrYEQSvSopw67mMmQNlWO_zIQ8mlRogpwe9ptwhPrOVaCJXqc3aFd_Be7RxkQzxsxm7LhjRgp94jdDfLkSmynvrESuxoJ8-q_Ngv63FsBghZj29FvRR4sGrNBTF3XTyWEr2g7Y0E6HO2zYO2jDl9N2ZCzb8WyjACYRABrWCDhTI6Ce9rULOHnMAf9NB1YGHVijpSMOlNPVJSfCwWzZFsmm6cD9KKQ9M8GHG1KzhLr6KrfTVet1e5tOeepqva5ap93nrfa5G1yeRpenSqVQ5ShVyuxMRU7VWcV_NRT9wg"
+document-policy: include-js-call-stacks-in-crash-reports
+Transfer-Encoding: chunked
+Server: ESF
+X-XSS-Protection: 0
+X-Content-Type-Options: nosniff
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Connection: close
+
+
+BODY_LEN=16
+
+----
+URL https://drive.usercontent.google.com/download?id=1VqXsv4TYgERgjV8qGm7rPCkBa_AO-COV&export=download&confirm=t
+STATUS 200 OK
+Content-Type: text/html; charset=utf-8
+X-Frame-Options: DENY
+Vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site
+Set-Cookie: __Host-GAPS=1:eFYt2ZLTc0Ki-ZVs58sa_X57SdSgrQ:ghjP2QRsZohhfemG; Expires=Tue, 19-Dec-2028 08:54:53 GMT; Path=/; Secure; HttpOnly; Priority=HIGH
+x-auto-login: realm=com.google&args=service%3Dwise%26continue%3Dhttps://drive.usercontent.google.com/download?id%253D1VqXsv4TYgERgjV8qGm7rPCkBa_AO-COV%2526export%253Ddownload%2526confirm%253Dt
+Link: <https://www.google.com/intl/en-US/drive/>; rel="canonical"
+x-ua-compatible: IE=edge
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Sun, 20 Dec 2026 08:54:53 GMT
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Report-To: {"group":"AccountsSignInUi","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/AccountsSignInUi"}]}
+Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to="AccountsSignInUi"
+Content-Security-Policy: script-src 'report-sample' 'nonce-iO4qvbW7rsupvwB8vEWpkQ' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /v3/signin/_/AccountsSignInUi/cspreport;worker-src 'self'
+Content-Security-Policy: require-trusted-types-for 'script';report-uri /v3/signin/_/AccountsSignInUi/cspreport
+Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+Cross-Origin-Resource-Policy: same-site
+Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+reporting-endpoints: default="/v3/signin/_/AccountsSignInUi/web-reports?context=eJwNw1tIE1AABuA67PzFkhArbw8R9qKFl4mapBQmtnRuOZdizs1dQ8lL6mZoD0YXCQ2MQgmptBBSJHzwoUi8BAlKNNNWbVOJSkXJsiJFwaD_g085pziijNyRHR25Yzjqpeg7OCResMfhF_N8YtAvcvmLNiAidAERzb7mgPC8CojmpFnhfjwr1GnfRIZpQWSxYmBRqPRLYvvBkugIWhGdfNPvkff4WeaUHM6bkq4nU_Iat_B9LrNMywpWHZqRJ7k23CuvckyqV8byWK5XNhk_yNcxPjnBfxp9MviKT2Zu-KSaxzP8sutoQIYGZmUkT3rn5FvuMeegeacGLbys1mCV27s0aHqjwXVe_6zBFof81ODp-1zExGkRyxt1WihcWnxv1mGN-9t1GGDFj7MY_5SHSU4-p0cmf-zWo3pUjzr2LOgxw2fy8vHrgAF_OTjcgP38O8WAdc5JN0DHi1YDVniTt3mfzYAwvhVUgMONBYgfLsSxiCKkcVhWESL5VH8RTrP7cjEa-Dbf4c7eYjzk-lAjJoxGKG-UYC_LjhKkqk1I53-tJvS-MwF6M5Tc3WtGDxcPmmHm6REzWo9b0MYj7RYkDVnw9aIVsWtWPN9lgwiyAexV21BZYUMN97TZcD7bjv67dqwP2bHF-aN2FPLGqgPeseSIkD275wce-RG83LdZGRVvq64pLXc4q1zlroYLtdVVLmeVw-p2lbnL65y19c7a0sSExBRVoio5LiGl9FLCf_JZ-Lg"
+document-policy: include-js-call-stacks-in-crash-reports
+Transfer-Encoding: chunked
+Server: ESF
+X-XSS-Protection: 0
+X-Content-Type-Options: nosniff
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Connection: close
+
+
+BODY_LEN=16

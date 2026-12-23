@@ -1,0 +1,35 @@
+Print
+FPS —
+⚙
+v0.122
+Bambu Lab H2C
+Список принтеров · 1
+▾
+Состояние
+Status unavailable.
+Connect over Wi‑Fi
+Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.
+На принтере
+Камера
+Файлы
+Отправка на печать
+Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.
+⚙  More
+⌃
+Облако Bambu Lab
+Notifications
+Model
+Prepare
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.122. Check for updates
+Printer status
+Status unavailable.
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

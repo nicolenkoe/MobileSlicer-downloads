@@ -1,0 +1,64 @@
+SAVE r00_start n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120', '↺', '⛶']
+TAP Модель -> Модель @137,2273
+SAVE r01_model n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120', '↺', '⛶']
+MISS Развернуть 3D-просмотр на весь экран
+MISS Deploy a full-screen 3D view
+TAP ⛶ -> ⛶ @959,299
+SAVE r02_fs3d n=4 pkg=True sample=['↺ Вид', '⛶ Свернуть', 'Модель не загружена', 'Закрыть полноэкранный просмотр']
+SAVE r03_fs3d_back n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120', '↺', '⛶']
+TAP Печать -> Печать @942,2273
+SAVE r04_print n=35 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.120', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Состояние не получено.', 'Подключить по Wi‑Fi']
+TAP Камера -> Камера @301,1121
+SAVE r05_camera n=4 pkg=True sample=['Камера · Bambu Lab H2C', 'Сначала подключите принтер по Wi‑Fi.', 'Подключить по Wi‑Fi', 'Закрыть']
+TAP Подключить по Wi -> Подключить по Wi‑Fi @540,1217
+SAVE r06_wifi n=24 pkg=True sample=['Подключение · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—']
+MISS Закрыть
+MISS Close
+TAP Отмена -> ОТМЕНА @480,1782
+SAVE r07_after_wifi_close n=35 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.120', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Состояние не получено.', 'Подключить по Wi‑Fi']
+TAP Печать -> Печать @942,2273
+TAP Файлы -> Файлы @778,1121
+SAVE r08_files n=24 pkg=True sample=['Подключение · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—']
+MISS Закрыть
+MISS Close
+TAP Отмена -> ОТМЕНА @480,1782
+TAP v0.120 -> v0.120 @963,152
+SAVE r09_update n=3 pkg=True sample=['Обновление не требуется', 'У вас самая свежая версия v0.120. Ничего не скачано.', 'ОК']
+TAP ОК -> ОК @813,1332
+TAP Модель -> Модель @137,2273
+TAP ＋ -> ＋ @692,152
+SAVE r10_picker n=28 pkg=False sample=['Images', 'Audio', 'Videos', 'Documents', 'Recent files', 'Recent', 'ui.xml', 'Dec 12, 6.45 kB, XML document', 'ms_ui.xml', 'Dec 10, 3.41 kB, XML document']
+TAP Show roots -> Show roots @73,126
+SAVE r11_picker_drawer n=36 pkg=False sample=['Images', 'Audio', 'Videos', 'Documents', 'Recent files', 'Recent', 'ui.xml', 'Dec 12, 6.45 kB, XML document', 'ms_ui.xml', 'Dec 10, 3.41 kB, XML document']
+TAP Download -> Downloads @441,724
+SAVE r12_picker_list n=31 pkg=False sample=['Downloads', 'Images', 'Audio', 'Videos', 'Documents', 'Files in Downloads', 'Downloads', 'cube20.stl', '2.57 kB', 'Dec 12']
+TAP cube20.stl -> Preview the file cube20.stl @466,673
+SAVE r13_imported n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120', '↺', '⊙']
+TAP Копии -> Копии @917,1767
+SAVE r14_copies n=63 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120', '↺', '⊙']
+TAP ＋ -> ＋ @692,152
+SAVE r15_copied n=4 pkg=True sample=['Открыть модель', 'Добавить на стол', 'Заменить текущую модель', 'ОТМЕНА']
+MISS Готово
+MISS Done
+MISS Применить
+MISS Выбрать объекты
+MISS Ещё
+MISS More
+MISS ⋮
+SAVE r16_more n=4 pkg=True sample=['Открыть модель', 'Добавить на стол', 'Заменить текущую модель', 'ОТМЕНА']
+MISS Выбрать объекты
+MISS Select objects
+MISS Объекты
+SAVE r17_select n=4 pkg=True sample=['Открыть модель', 'Добавить на стол', 'Заменить текущую модель', 'ОТМЕНА']
+TAP Отмена -> ОТМЕНА @790,1395
+SAVE r19_fold600_start n=32 pkg=False sample=['Downloads', 'Images', 'Audio', 'Videos', 'Documents', 'Large files', 'Files in Downloads', 'Downloads', 'cube20.stl', '2.57 kB']
+MISS Печать
+MISS Print
+SAVE r20_fold600_print n=32 pkg=False sample=['Downloads', 'Images', 'Audio', 'Videos', 'Documents', 'Large files', 'Files in Downloads', 'Downloads', 'cube20.stl', '2.57 kB']
+MISS Камера
+MISS Camera
+SAVE r21_fold600_camera n=32 pkg=False sample=['Downloads', 'Images', 'Audio', 'Videos', 'Documents', 'Large files', 'Files in Downloads', 'Downloads', 'cube20.stl', '2.57 kB']
+MISS Закрыть
+MISS Close
+SAVE r99_final n=31 pkg=False sample=['Downloads', 'Images', 'Audio', 'Videos', 'Documents', 'Files in Downloads', 'Downloads', 'cube20.stl', '2.57 kB', 'Dec 12']
+REMAIN_DONE

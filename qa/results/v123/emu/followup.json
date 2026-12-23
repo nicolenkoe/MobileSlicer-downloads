@@ -1,0 +1,51 @@
+{
+  "pkg": true,
+  "version_chip": true,
+  "update_labels": [
+    "Up to date",
+    "You have the latest version v0.123. No download was started.",
+    "OK"
+  ],
+  "update_pkg": true,
+  "update_no_download": true,
+  "update_offers_download": false,
+  "update_offers_old": false,
+  "printers_labels": [
+    "My printers",
+    "Bambu Lab H2C",
+    "Not connected. · 0.4 mm",
+    "✓",
+    "⋮",
+    "Add принтер",
+    "Из списка",
+    "Найти по Wi‑Fi",
+    "Set up подключение"
+  ],
+  "ams_labels": [
+    "Connect · Bambu Lab H2C",
+    "Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.",
+    "⌕ Найти по Wi‑Fi",
+    "Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.",
+    "Адрес в Wi‑Fi",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    ".",
+    "—",
+    "Серийный номер",
+    "Код с экрана принтера",
+    "?",
+    "Enter access code",
+    "CANCEL",
+    "CONNECT",
+    "Часть адреса 1",
+    "Часть адреса 2",
+    "Часть адреса 3",
+    "Часть адреса 4",
+    "Где найти код доступа",
+    "Показать код"
+  ],
+  "ams_problem_action": true
+}

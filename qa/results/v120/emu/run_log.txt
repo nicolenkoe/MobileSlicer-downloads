@@ -1,0 +1,72 @@
+SAVE 00_launch n=3 pkg=True
+TAP GOT IT -> GOT IT @809,1730
+SAVE 01_after_dismiss n=48 pkg=True
+TAP Модель -> Модель @137,2240
+SAVE tab_model n=48 pkg=True
+TAB model hit=Модель ok=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.120', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+TAP Подготовка -> Подготовка @338,2240
+SAVE tab_prep n=52 pkg=True
+TAB prep hit=Подготовка ok=True sample=['Prepare', 'FPS —', '⚙', 'v0.120', 'AMS · spools and drying', 'Printer and filament  ▾', 'Printer', 'Bambu Lab H2C  ›', 'Filament', 'ABS  ›', 'H2C feed path', 'Right · Vortek  ›']
+TAP Нарезка -> Нарезка @539,2240
+SAVE tab_slice n=22 pkg=True
+TAB slice hit=Нарезка ok=True sample=['Slice', 'FPS —', '⚙', 'v0.120', 'The model is not loaded · Bambu Lab H2C · ABS', 'OrcaSlicer 2.5.1 · Test engine', 'Обычная нарезка: один материал. Работает и для моделей с цветами объектов.', '● Slice locally · test', 'Next: preview →', 'Model', 'Prepare', 'Slice']
+TAP Просмотр -> Просмотр @740,2240
+SAVE tab_preview n=19 pkg=True
+TAB preview hit=Просмотр ok=True sample=['Preview', 'FPS —', '⚙', 'v0.120', '● Load the trajectories of layers', 'Next: print →', 'Model', 'Prepare', 'Slice', 'Preview', 'Print', 'App frame rate']
+TAP Печать -> Печать @942,2240
+SAVE tab_print n=35 pkg=True
+TAB print hit=Печать ok=True sample=['Print', 'FPS —', '⚙', 'v0.120', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере']
+TAP Модель -> Модель @137,2240
+SAVE model_before_fs n=48 pkg=True
+MISS Развернуть 3D-просмотр на весь экран
+MISS Deploy a full-screen 3D view
+TAP ⛶ -> ⛶ @959,299
+SAVE model_fullscreen n=3 pkg=False
+SAVE model_after_fs_back n=3 pkg=False
+MISS Печать
+MISS Print
+SAVE print_main n=3 pkg=False
+MISS Камера
+MISS Camera
+MISS ▣ Камера
+MISS Printer camera
+SAVE camera_dialog n=3 pkg=False
+MISS Закрыть
+MISS Close
+MISS Печать
+MISS Print
+MISS Файлы
+MISS Files
+SAVE files_gate n=3 pkg=False
+MISS Закрыть
+MISS Close
+MISS Отмена
+MISS Cancel
+MISS ⚙
+MISS Настройки
+MISS Settings
+MISS ⚙
+SAVE settings n=3 pkg=False
+MISS Язык
+MISS Language
+MISS Закрыть
+MISS Close
+MISS ⚙
+MISS Печать
+MISS Print
+SAVE print_ru_or_cur n=3 pkg=False
+MISS Камера
+MISS Camera
+SAVE camera_dialog_2 n=3 pkg=False
+MISS Закрыть
+MISS Close
+MISS v0.120
+MISS 0.120
+SAVE update_check n=3 pkg=False
+MISS ОК
+MISS OK
+MISS Позже
+MISS Later
+MISS Отмена
+MISS Cancel
+SMOKE_DONE {"whatsnew_or_start": ["H2C ▾", "↶", "↷", "ABS ▾", "＋", "FPS —", "⚙", "v0.120", "↺", "⛶", "Plate 1 / 1 ▾", "+ Plate", "The model is not loaded", "Scale", "Rotate", "Move", "Copies", "Bounds", "Delete", "More", "Prepare →", "Model", "Prepare", "Slice", "Preview", "Print", "Bambu Lab H2C", "Undo", "Redo", "Open model", "App frame rate", "App settings", "Check for updates", "Remove the view", "Deploy a full-screen 3D view", "Потяните для изменения высоты рабочего стола", "Масштаб", "Поворот", "Сдвиг", "Копии"], "pkg_after_start": true, "tabs": {"model": true, "prep": true, "slice": true, "preview": true, "print": true}, "fs3d_open": true, "fs3d_back": false, "camera_opened": false, "watch_video_present": false, "wifi_action": false, "camera_dead_end_ok_only": false, "wifi_tapped": false, "files_opened": false, "files_action": false, "watch_video_present_2": false, "wifi_action_2": false, "update_tapped": false, "update_no_download_old": false, "update_offered_download": false, "crash_fatal": false}

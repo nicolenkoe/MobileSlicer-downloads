@@ -1,0 +1,6 @@
+﻿package: name='ru.mobile.slicer' versionCode='122' versionName='0.122' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+sdkVersion:'26'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.CHANGE_WIFI_MULTICAST_STATE'

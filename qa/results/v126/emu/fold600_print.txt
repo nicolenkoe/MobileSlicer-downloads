@@ -1,0 +1,43 @@
+Print
+FPS —
+⚙
+v0.126
+Anycubic Kobra 3 Max
+Список принтеров · 4
+▾
+Farm
+All printers and their status. Printing is not started from here.
+No connection · 3
+Bambu Lab H2C
+Not connected · tap to select and connect
+Bambu Lab A1 №1
+Not connected · tap to select and connect
+Bambu Lab A1 №2
+Not connected · tap to select and connect
+Other brands · 1
+Anycubic Kobra 3 Max
+Slicing only; sending is not ready yet
+Refresh farm
+Состояние
+Status unavailable.
+Пока только нарезка и сохранение файла. Отправка на принтер для этого профиля ещё не готова.
+Отправка на печать
+Model
+Prepare
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.126. Check for updates
+Bambu Lab H2C · Not connected · tap to select and connect
+Bambu Lab A1 №1 · Not connected · tap to select and connect
+Bambu Lab A1 №2 · Not connected · tap to select and connect
+Anycubic Kobra 3 Max · Slicing only; sending is not ready yet
+Printer status
+Status unavailable.
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

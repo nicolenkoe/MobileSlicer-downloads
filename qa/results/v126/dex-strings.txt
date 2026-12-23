@@ -1,0 +1,38 @@
+classes.dex: expandCamera x1
+classes.dex: collapseCamera x1
+classes.dex: openSkipObjects x1
+classes.dex: showSkipPicker x1
+classes.dex: Пропустить объект x1
+classes.dex: refreshFarm x1
+classes.dex: showCloud x1
+classes.dex: CameraStage x7
+classes.dex: setCover x1
+classes.dex: attachCameraStage x1
+classes.dex: showCameraPanel x1
+assets/locale/en.json: Пропустить объект x1
+assets/locale/en.json: Skip object x1
+assets/locale/en.json: Refresh farm x2
+assets/locale/en.json: Internet and cloud x1
+
+TOTALS
+SENSOR_LANDSCAPE=0
+setRequestedOrientation=0
+expandCamera=1
+collapseCamera=1
+restoreCameraOrientation=0
+openSkipObjects=1
+showSkipPicker=1
+Пропустить объект=2
+Skip object=1
+Refresh farm=2
+refreshFarm=1
+openFarm=0
+Internet and cloud=1
+openCloud=0
+showCloud=1
+CameraStage=7
+setCover=1
+SCREEN_ORIENTATION=0
+cameraSavedOrientation=0
+attachCameraStage=1
+showCameraPanel=1

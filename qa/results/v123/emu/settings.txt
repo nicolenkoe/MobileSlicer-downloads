@@ -1,0 +1,8 @@
+App settings
+Appearance
+Language · English
+Theme · Bambu  ›
+Model view · Solid
+Units · mm
+Accent colour — available&#10;Pink — in development&#10;Grey — unavailable
+Close

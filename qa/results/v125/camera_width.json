@@ -1,0 +1,13 @@
+{
+  "note": "Root dialog bounds from UIAutomator, not title. Density: default/landscape 420; cover/fold 160.",
+  "default_411": {"bounds": [10, 909, 1069, 1491], "w_px": 1059, "screen_w": 1080, "w_dp": 403.4, "ratio": 0.991},
+  "c280_f10": {"bounds": [4, 196, 276, 443], "w_px": 272, "screen_w": 280, "w_dp": 272, "ratio": 0.986},
+  "c280_f13": {"bounds": [4, 179, 276, 460], "w_px": 272, "screen_w": 280, "w_dp": 272, "ratio": 0.986},
+  "c320_f10": {"bounds": [4, 196, 316, 443], "w_px": 312, "screen_w": 320, "w_dp": 312, "ratio": 0.987},
+  "c320_f13": {"bounds": [4, 179, 316, 460], "w_px": 312, "screen_w": 320, "w_dp": 312, "ratio": 0.987},
+  "c320_f15": {"bounds": [4, 172, 316, 467], "w_px": 312, "screen_w": 320, "w_dp": 312, "ratio": 0.987},
+  "fold600_f13": {"bounds": [4, 330, 596, 562], "w_px": 592, "screen_w": 600, "w_dp": 592, "ratio": 0.993},
+  "land_ok": {"bounds": [10, 249, 2389, 831], "w_px": 2379, "screen_w": 2400, "w_dp": 906.3, "ratio": 0.996},
+  "cloud_411": {"bounds": [10, 694, 1069, 1706], "w_px": 1059, "screen_w": 1080, "ratio": 0.991},
+  "cloud_600": {"bounds": [4, 250, 596, 642], "w_px": 592, "screen_w": 600, "ratio": 0.993}
+}

@@ -1,0 +1,2 @@
+Thumbnail renderer adapted from OrcaStudio-Android (AGPL-3.0), android/core/jni/Thumbnails.cpp and Thumbnails.hpp.
+Upstream source: https://github.com/BaIanced/OrcaStudio-Android/tree/92da59ebec749167c07c7058a4b0b29892d5edcd

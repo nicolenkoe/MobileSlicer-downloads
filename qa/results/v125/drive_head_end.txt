@@ -1,0 +1,7 @@
+STATUS 206
+URL https://drive.usercontent.google.com/download?id=1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF&export=download&confirm=t
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="MobileSlicer-v0.124.apk"
+Content-Length: 1
+Last-Modified: Sun, 20 Dec 2026 10:44:04 GMT
+Content-Range: bytes 0-0/30570858

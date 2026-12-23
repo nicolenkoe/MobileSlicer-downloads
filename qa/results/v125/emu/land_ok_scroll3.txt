@@ -1,0 +1,26 @@
+Print
+FPS —
+⚙
+v0.125
+Anycubic Kobra 3 Max
+Slicing only; sending is not ready yet
+Refresh farm
+Состояние
+Status unavailable.
+Connect over Wi‑Fi
+Model
+Prepare
+Slice
+Preview
+Print
+App frame rate
+App settings
+Version 0.125. Check for updates
+Anycubic Kobra 3 Max · Slicing only; sending is not ready yet
+Printer status
+Status unavailable.
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

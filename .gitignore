@@ -1,0 +1,17 @@
+signing/
+build/
+output/
+exports/
+*.jks
+*.keystore
+*.idsig
+local.env
+.env
+.env.*
+pcmon-gh-token.json
+qa/results/**/*.apk
+qa/results/**/*.zip
+qa/results/**/*.png
+qa/results/**/*.jpg
+qa/results/**/extract/
+qa/results/**/apk/

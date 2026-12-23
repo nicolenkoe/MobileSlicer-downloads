@@ -1,0 +1,48 @@
+H2C ▾
+ABS ▾
+＋
+↶
+↷
+FPS —
+⚙
+v0.124
+↺
+⛶
+Plate 1 / 1 ▾
++ Plate
+The model is not loaded
+Size
+Rotate
+Move
+Copies
+Bounds
+Delete
+More
+Prepare →
+Model
+Prep.
+Slice
+Layers
+Print
+Bambu Lab H2C
+Open model
+Undo
+Redo
+App frame rate
+App settings
+Check for updates
+Remove the view
+Expand 3D view to full screen
+Потяните для изменения высоты рабочего стола
+Масштаб
+Поворот
+Сдвиг
+Копии
+Границы
+Удалить
+Ещё
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

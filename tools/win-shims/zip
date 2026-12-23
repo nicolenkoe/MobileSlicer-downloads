@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+PY="$(cygpath -w "$(dirname "$0")/zip.py")"
+ARGS=()
+for a in "$@"; do
+  if [[ "$a" == -* ]]; then
+    ARGS+=("$a")
+  elif [[ "$a" == *[:/\\]* ]] || [[ -e "$a" ]]; then
+    ARGS+=("$(cygpath -w "$a" 2>/dev/null || echo "$a")")
+  else
+    ARGS+=("$a")
+  fi
+done
+exec python "$PY" "${ARGS[@]}"

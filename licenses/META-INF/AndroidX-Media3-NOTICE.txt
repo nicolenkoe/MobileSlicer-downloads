@@ -1,0 +1,6 @@
+AndroidX Media3 1.5.1 (Android Open Source Project), AndroidX Core, Collection, Annotation, ExifInterface, Concurrent, Lifecycle, Arch Core and VersionedParcelable, Apache License 2.0.
+Source: https://github.com/androidx/media
+Maven artifacts: https://dl.google.com/dl/android/maven2/
+Guava 33.3.1-android and FailureAccess 1.0.2, Google, Apache License 2.0: https://github.com/google/guava
+Kotlin standard library 1.8.0 and annotations, JetBrains, Apache License 2.0: https://github.com/JetBrains/kotlin
+Original library classes included without source modifications; application uses Media3's public custom SocketFactory and explicit TLS-only connection.

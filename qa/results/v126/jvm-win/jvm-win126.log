@@ -1,0 +1,42 @@
+CP=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes;C:\Users\Админ\Documents\MobileSlicer\tools\json-test.jar;C:\Users\Админ\Documents\MobileSlicer\tools\conscrypt-android.jar;C:\Users\Админ\Documents\MobileSlicer\tools\paho.jar;C:\Users\Админ\AppData\Local\Android\Sdk\platforms\android-37.0\android.jar
+json-test before android.jar: True
+=== PrintControlTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+Job identity, state and resume guards PASS
+
+PASS PrintControlTest rc=0
+=== UiLanguageTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+System UI language and explicit override PASS
+
+PASS UiLanguageTest rc=0
+=== UpdateFallbackTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+One-byte range fallback metadata and 3-digit versions PASS
+
+PASS UpdateFallbackTest rc=0
+=== CameraFailureTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+Sanitized camera diagnostics PASS
+
+PASS CameraFailureTest rc=0
+=== SliceObjectsTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+Skip object list, last remaining, payload PASS
+
+PASS SliceObjectsTest rc=0
+=== CameraCapabilityTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+Camera capability, secure URL validation and disabled state PASS
+
+PASS CameraCapabilityTest rc=0
+=== PrinterDiscoveryTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+Discovery model resolution and identity passed
+
+PASS PrinterDiscoveryTest rc=0
+=== SafetyRegressionTest classes=C:\Users\Админ\Documents\MobileSlicer\build\v126\classes ===
+
+Safety regressions passed
+
+PASS SafetyRegressionTest rc=0

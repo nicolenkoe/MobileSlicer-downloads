@@ -1,0 +1,9 @@
+refreshFarm=True
+showFarmBoard=True
+showCloudPanel=True
+openBambuHandy=True
+farmBucket=True
+farmPrinterCard=True
+farmState=True
+openSkipObjects=False
+showSkipPicker=False

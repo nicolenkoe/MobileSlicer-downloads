@@ -1,0 +1,45 @@
+INSTALL Performing Incremental Install Performing Streamed Install Success 
+PUSH bar120.stl
+PUSH cube20.stl
+PUSH cube40.stl
+PUSH plate80.stl
+PUSH tower.stl
+MEDIA_INSERT 
+RETRY_ADB attempt=1 rc=255 cmd=shell am start -n
+RETRY_ADB attempt=2 rc=255 cmd=shell am start -n
+RETRY_ADB attempt=3 rc=255 cmd=shell am start -n
+OPEN_TRY1 Starting: Intent { act=android.intent.action.VIEW dat=content://com.android.externalstorage.documents/... typ=model/stl flg=0x1 cmp=ru.mobile.slicer/.MainActivity }  Exception oc
+UI_TRY1 ['Samsung', 'Google', 'Календарь', 'Outline', 'СберБанк', 'Hik-Connect', 'СберБизнес', 'Ozon Бизнес', 'Таблицы', 'Telegram', 'WireGuard', 'RUTUBE', 'Microsoft', 'Навигатор', 'Google Play', 'ГдеПосылка', 'Pet Zero', 'ColorNote', 'Members', 'Store', 'Facebook', 'Spotify', 'Netflix', 'Телефон', 'Сообщения']
+OPEN_TRY2 Starting: Intent { act=android.intent.action.VIEW dat=file:///... typ=model/stl cmp=ru.mobile.slicer/.MainActivity } 
+TAP ОК @1437,1288
+UI_TRY2 ['H2C ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.118', '↺', '⛶', 'Стол 1 / 1 ▾', '＋ Стол', 'Модель не загружена', 'Размер', 'Повор.', 'Сдвиг', 'Копии', 'Гран.', 'Удал.', 'Ещё', 'Подготовка →', 'Модель', 'Подготовка', 'Нарезка', 'Просмотр']
+OPEN_TRY3 Starting: Intent { act=android.intent.action.SEND typ=model/stl flg=0x1 cmp=ru.mobile.slicer/.MainActivity (has extras) } 
+TAP ОК @1437,1420
+UI_TRY3 ['H2C ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.118', '↺', '⛶', 'Стол 1 / 1 ▾', '＋ Стол', 'Модель не загружена', 'Размер', 'Повор.', 'Сдвиг', 'Копии', 'Гран.', 'Удал.', 'Ещё', 'Подготовка →', 'Модель', 'Подготовка', 'Нарезка', 'Просмотр']
+FALLBACK_PICKER
+TAB Модель
+TAP ＋ Стол @1722,327
+MISS Заменить текущую модель
+MISS Заменить
+MISS Добавить на стол
+MISS Downloads
+MISS Загрузки
+MISS Recent
+MISS Недавние
+MISS MobileSlicerQA
+MISS Show roots
+MISS ☰
+MISS cube20
+MISS cube20
+PICKER_LOADED False
+STATE ['H2C ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.118', '↺', '⛶', 'Стол 2 / 2 ▾', '＋ Стол', 'Модель не загружена', 'Размер', 'Повор.', 'Сдвиг', 'Копии', 'Гран.', 'Удал.', 'Ещё', 'Подготовка →', 'Модель', 'Подготовка', 'Нарезка', 'Просмотр', 'Печать', 'Bambu Lab H2C', 'Отменить действие', 'Повторить действие', 'Открыть модель', 'Частота кадров приложения', 'Настройки приложения', 'Проверить обновление', 'Сбросить вид', 'Развернуть 3D-просмотр на весь экран', 'Потяните для изменения высоты рабочего стола', 'Масштаб', 'Поворот', 'Сдвиг', 'Копии']
+TAB Подготовка
+TABUX Подготовка: ['Подготовка', 'FPS —', '⚙', 'v0.118', 'AMS · катушки и сушка', 'Принтер и пластик  ▾', 'Принтер', 'Bambu Lab H2C  ›', 'Материал', 'PLA  ›', 'Тракт H2C', 'Правый · Vortek  ›']
+TAB Нарезка
+TABUX Нарезка: ['Нарезка', 'FPS —', '⚙', 'v0.118', 'Модель не загружена · Bambu Lab H2C · PLA', 'OrcaSlicer 2.5.1 · тестовый движок', 'Обычная нарезка: один материал. Работает и для моделей с цветами объектов.', '● Нарезать локально · тест', 'Далее: предпросмотр →', 'Модель', 'Подготовка', 'Нарезка']
+TAB Просмотр
+TABUX Просмотр: ['Предпросмотр', 'FPS —', '⚙', 'v0.118', '● Загрузить траектории слоёв', 'Далее: печать →', 'Модель', 'Подготовка', 'Нарезка', 'Просмотр', 'Печать', 'Частота кадров приложения']
+TAB Печать
+TABUX Печать: ['Печать', 'FPS —', '⚙', 'v0.118', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Состояние', 'Получение состояния…', 'Обновить', 'Данные подключения', 'На принтере']
+TAB Модель
+TABUX Модель: ['H2C ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.118', '↺', '⛶', 'Стол 2 / 2 ▾', '＋ Стол']

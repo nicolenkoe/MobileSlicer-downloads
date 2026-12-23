@@ -1,0 +1,46 @@
+tap 'Закрыть' -> 'Закрыть'
+record fold_sw599_font115_settings_closed: after boot (26 texts)
+tap 'Модель' -> '＋'
+record fold_tab_Модель_font115: Модель (21 texts)
+FAIL tap 'Подготовка'
+record fold_tab_Подготовка_font115: Подготовка (21 texts)
+FAIL tap 'Нарезка'
+record fold_tab_Нарезка_font115: Нарезка (21 texts)
+tap 'Предпросмотр' -> 'Открыть файл "qa.png" в режиме предпросмотра.'
+record fold_tab_Предпросмотр_font115: Предпросмотр (4 texts)
+FAIL tap 'Печать'
+record fold_tab_Печать_font115: Печать (4 texts)
+FAIL tap 'Настройки|⚙|шестерн'
+FAIL tap 'Настройки приложения'
+FAIL tap 'Bambu Lab H2C|Принтер'
+FAIL tap 'Настройки приложения|⚙'
+record fold_app_settings: settings menu (4 texts)
+FAIL tap 'Обновлен'
+FAIL tap 'Проверить обнов'
+FAIL tap 'Версия'
+FAIL tap 'Закрыть'
+tap 'Bambu Lab H2C|H2C|Принтер' -> 'H2C ▾'
+record fold_printer_picker: printer list (21 texts)
+tap 'Найти по Wi' -> 'Найти по Wi‑Fi'
+FAIL tap 'Печать'
+FAIL tap 'Подключить по Wi'
+FAIL tap 'Данные подключения'
+FAIL tap 'Подключить'
+record fold_wifi_connect: connect dialog (23 texts)
+tap 'Найти по Wi' -> 'Найти по Wi‑Fi'
+record fold_wifi_discover_empty_or_list: discover result (5 texts)
+FAIL tap 'Искать снова|Закрыть|Отмена'
+FAIL tap 'Печать'
+tap 'Камера' -> 'Камера'
+record fold_camera_gate: camera (4 texts)
+FAIL tap 'Подключить по Wi|Закрыть'
+FAIL tap 'Модель'
+record fold_model_font10: font 1.0 (56 texts)
+FAIL tap 'Печать'
+record fold_print_font10: font 1.0 print (56 texts)
+FAIL tap 'Модель'
+record fold_model_font135: font 1.35 (0 texts)
+FAIL tap 'Печать'
+record fold_print_font135: font 1.35 print (0 texts)
+adb err: shell cmd device_state state folded -> Error: requested state should be an integer
+record fold_cover_attempt: after folded cmd (0 texts)

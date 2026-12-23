@@ -1,0 +1,159 @@
+Wed Dec  9 20:56:40 UTC 2026
+bd5883ec0ba9f8572a049988dbb997ac5f680bb8d083e1ad3e880c9c3f5bb1d3  /workspace/shared/downloads/MobileSlicer-v0.111.apk
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Mobile Slicer Alpha
+Signer #1 certificate SHA-256 digest: 79e42ec7e046559bafa0e1c415936264345ab6a1bf68a819cd7425f00b644aa8
+Signer #1 certificate SHA-1 digest: 7915a62d482d300b2e59459c86e23e2c7562e7d2
+Signer #1 certificate MD5 digest: 272baec7af11ddd923953f826d74e1a4
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 0677c29db58053b91abee5c9e0958df7d64c280b8a5546a288549b21cb511b3d
+Signer #1 public key SHA-1 digest: 1cc0519f77fda1eb8347c8649ca8e4e35bb6670c
+Signer #1 public key MD5 digest: 41976025200c59078700bb431d09e6da
+No errors detected in compressed data of /workspace/shared/downloads/MobileSlicer-v0.111.apk.
+=== JobTest ===
+PASS: project, A1 job, H2C job
+PASS JobTest
+=== MeshTest ===
+PASS: Bambu-style separate mesh and component transforms
+PASS MeshTest
+=== VersionTest ===
+PASS: version comparison, old/equal/new, legacy and duplicate filenames
+PASS VersionTest
+=== MaterialTest ===
+PASS: actual sliced material PLA differs from ABS
+PASS MaterialTest
+=== SettingsTest ===
+PASS: bed type, bed temperature and profile overrides
+PASS SettingsTest
+=== AdhesionTest ===
+PASS Без юбки и каймы
+PASS Юбка (skirt)
+PASS Кайма (brim)
+PASS AdhesionTest
+=== TrackballTest ===
+Trackball: direction, reset and rotation stability OK
+PASS TrackballTest
+=== PreviewTest ===
+Bambu/Orca marker compatibility OK
+PASS PreviewTest
+=== UpdateSourceTest ===
+Update header parsing: OK; installed=25, remote=25 -> no APK download.
+PASS UpdateSourceTest
+=== ReadinessTest ===
+Manual cancellation and busy/error guards passed.
+PASS ReadinessTest
+=== HiddenHmsTest ===
+Exact hidden HMS entry, busy state and blocking warnings verified.
+PASS HiddenHmsTest
+=== AmsTest ===
+AMS slots, physical paths, H2C file URL and job confirmation OK
+PASS AmsTest
+=== AmsDetailsTest ===
+AMS occupancy, RFID, actual material, remaining filament, temperature and humidity verified.
+PASS AmsDetailsTest
+=== AmsEditorTest ===
+AMS editor: exact slot, profile, color and RFID protection OK
+PASS AmsEditorTest
+=== DryerTest ===
+Dryer: device type, humidity, safe mixed-spool temperature, start/stop payload verified.
+PASS DryerTest
+=== ModelTest ===
+Geometry checks passed
+PASS ModelTest
+=== SafetyRegressionTest ===
+Safety regressions passed
+PASS SafetyRegressionTest
+=== PrinterDiscoveryTest ===
+Discovery model resolution and identity passed
+PASS PrinterDiscoveryTest
+=== ModelSceneTest ===
+Independent scene copies, rotation, placement, deletion and legacy recovery passed
+PASS ModelSceneTest
+=== SceneToolsTest ===
+Group transform, delete, arrange, overflow, auto-orientation PASS
+PASS SceneToolsTest
+=== ArrangeGroupsTest ===
+Colored independent objects and rigid touching assembly arrange PASS
+PASS ArrangeGroupsTest
+=== SceneImportTest ===
+Append, connected shells, mirror and 3MF build objects PASS
+PASS SceneImportTest
+=== MeshAppearanceTest ===
+Display-only dark color contrast, light theme and adaptive budget PASS
+PASS MeshAppearanceTest
+=== MeshHitTest ===
+Precise triangle selection, degenerate exclusion, edge tolerance PASS
+PASS MeshHitTest
+=== DisplayUnitsTest ===
+Canonical millimeter/inch roundtrip and field units PASS
+PASS DisplayUnitsTest
+=== PlateDistributionTest ===
+Virtual plate distribution, bounds, oversize PASS
+PASS PlateDistributionTest
+=== SettingRulesTest ===
+Setting ranges, normalization and integer validation PASS
+PASS SettingRulesTest
+=== ProjectArchiveTest ===
+Portable project round-trip, clean metadata, path rejection PASS
+PASS ProjectArchiveTest
+=== DryRuleBookTest ===
+Independent per-AMS one-shot rules and printer isolation PASS
+PASS DryRuleBookTest
+=== OfflineProfilesTest ===
+9 Bambu + 93 community profiles, explicit compatibility and bed bounds PASS
+PASS OfflineProfilesTest
+=== PlaneCutTest ===
+Closed box and concave prism cuts, caps, conserved volume, multiple/open contour rejection PASS
+PASS PlaneCutTest
+=== JobPlateTest ===
+Ready 3MF plate number order PASS
+PASS JobPlateTest
+=== ImportFormatTest ===
+STL/STEP/STP display names and MIME-only imports PASS
+PASS ImportFormatTest
+=== Colored3mfTest ===
+Color assignments, standard 3MF materials and separate geometry PASS
+PASS Colored3mfTest
+=== PrintProfileCheckTest ===
+Fresh G-code print profile without preview; mismatches rejected PASS
+PASS PrintProfileCheckTest
+=== PrintControlTest ===
+Job identity, state and resume guards PASS
+PASS PrintControlTest
+=== CameraCapabilityTest ===
+Camera capability, secure URL validation and disabled state PASS
+PASS CameraCapabilityTest
+=== CameraEndpointTest ===
+RTSPS endpoint and TLS socket scope PASS
+PASS CameraEndpointTest
+=== PrinterFilesTest ===
+FTPS listing parsing, Unicode, search, sort and safe paths PASS
+PASS PrinterFilesTest
+=== PrinterReprintTest ===
+Stored job profile, one material/tray, path and payload PASS
+PASS PrinterReprintTest
+=== CameraFailureTest ===
+Sanitized camera diagnostics PASS
+PASS CameraFailureTest
+=== ColorSlicePlanTest ===
+Explicit same material object color mapping PASS
+PASS ColorSlicePlanTest
+=== ColorResultCheckTest ===
+Actual multiple tool extrusion and palette verified, mono rejected
+PASS ColorResultCheckTest
+=== UiLanguageTest ===
+System UI language and explicit override PASS
+PASS UiLanguageTest
+=== UpdateFallbackTest ===
+One-byte range fallback metadata and 3-digit versions PASS
+PASS UpdateFallbackTest
+ANDROID runtime booted: separate visual QA required; check native ABI.
+JVM result: 0

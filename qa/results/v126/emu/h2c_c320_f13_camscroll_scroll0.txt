@@ -1,0 +1,31 @@
+Print
+FPS —
+⚙
+v0.126
+Bambu Lab H2C
+Список принтеров · 4
+▾
+Farm
+All printers and their status. Printing is not started from here.
+No connection · 3
+Bambu Lab H2C
+Not connected · tap to select and connect
+Bambu Lab A1 №1
+Not connected · tap to select and connect
+Bambu Lab A1 №2
+Model
+Prep.
+Slice
+Layers
+Print
+App frame rate
+App settings
+Version 0.126. Check for updates
+Bambu Lab H2C · Not connected · tap to select and connect
+Bambu Lab A1 №1 · Not connected · tap to select and connect
+Bambu Lab A1 №2 · Not connected · tap to select and connect
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

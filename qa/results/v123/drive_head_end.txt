@@ -1,0 +1,4 @@
+﻿STATUS=206
+Content-Disposition=attachment; filename="MobileSlicer-v0.122.apk"
+Content-Range=bytes 0-0/30566762
+Last-Modified=Sun, 20 Dec 2026 08:52:41 GMT

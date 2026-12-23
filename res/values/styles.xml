@@ -1,0 +1,87 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#4AEE83</item>
+        <item name="android:colorBackground">#111513</item>
+        <item name="android:textColorPrimary">#F4F7F5</item>
+        <item name="android:textColorSecondary">#A1AAA4</item>
+        <item name="android:windowBackground">#111513</item>
+        <item name="android:statusBarColor">#111513</item>
+        <item name="android:navigationBarColor">#111513</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:alertDialogTheme">@style/SlicerAlert</item>
+    </style>
+    <style name="SlicerAlert" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#4AEE83</item>
+        <item name="android:colorBackground">#232925</item>
+        <item name="android:textColorPrimary">#F4F7F5</item>
+        <item name="android:textColorSecondary">#A1AAA4</item>
+        <item name="android:windowBackground">@drawable/dialog_surface</item>
+        <item name="android:windowMinWidthMajor">320dp</item>
+        <item name="android:windowMinWidthMinor">280dp</item>
+    </style>
+
+<style name="AppThemeOrca" parent="android:style/Theme.Material.NoActionBar">
+ <item name="android:colorAccent">#58D5E6</item>
+ <item name="android:colorBackground">#12181D</item>
+ <item name="android:textColorPrimary">#F2F8FB</item>
+ <item name="android:textColorSecondary">#A6B4BF</item>
+ <item name="android:windowBackground">#12181D</item>
+ <item name="android:statusBarColor">#12181D</item>
+ <item name="android:navigationBarColor">#12181D</item>
+ <item name="android:windowLightStatusBar">false</item>
+ <item name="android:windowLightNavigationBar">false</item>
+ <item name="android:alertDialogTheme">@style/SlicerAlertOrca</item>
+ </style>
+ <style name="SlicerAlertOrca" parent="android:style/Theme.Material.Dialog.Alert">
+ <item name="android:colorAccent">#58D5E6</item>
+ <item name="android:colorBackground">#232C34</item>
+ <item name="android:textColorPrimary">#F2F8FB</item>
+ <item name="android:textColorSecondary">#A6B4BF</item>
+ <item name="android:windowBackground">@drawable/dialog_surface_orca</item>
+ <item name="android:windowMinWidthMajor">320dp</item>
+ <item name="android:windowMinWidthMinor">280dp</item>
+ </style>
+<style name="AppThemePrusa" parent="android:style/Theme.Material.NoActionBar">
+ <item name="android:colorAccent">#FFA349</item>
+ <item name="android:colorBackground">#181613</item>
+ <item name="android:textColorPrimary">#F8F6F3</item>
+ <item name="android:textColorSecondary">#BCB0A5</item>
+ <item name="android:windowBackground">#181613</item>
+ <item name="android:statusBarColor">#181613</item>
+ <item name="android:navigationBarColor">#181613</item>
+ <item name="android:windowLightStatusBar">false</item>
+ <item name="android:windowLightNavigationBar">false</item>
+ <item name="android:alertDialogTheme">@style/SlicerAlertPrusa</item>
+ </style>
+ <style name="SlicerAlertPrusa" parent="android:style/Theme.Material.Dialog.Alert">
+ <item name="android:colorAccent">#FFA349</item>
+ <item name="android:colorBackground">#2C2824</item>
+ <item name="android:textColorPrimary">#F8F6F3</item>
+ <item name="android:textColorSecondary">#BCB0A5</item>
+ <item name="android:windowBackground">@drawable/dialog_surface_prusa</item>
+ <item name="android:windowMinWidthMajor">320dp</item>
+ <item name="android:windowMinWidthMinor">280dp</item>
+ </style>
+<style name="AppThemeLight" parent="android:style/Theme.Material.Light.NoActionBar">
+ <item name="android:colorAccent">#155D87</item>
+ <item name="android:colorBackground">#F2F5F7</item>
+ <item name="android:textColorPrimary">#18242C</item>
+ <item name="android:textColorSecondary">#52616C</item>
+ <item name="android:windowBackground">#F2F5F7</item>
+ <item name="android:statusBarColor">#F2F5F7</item>
+ <item name="android:navigationBarColor">#F2F5F7</item>
+ <item name="android:windowLightStatusBar">true</item>
+ <item name="android:windowLightNavigationBar">true</item>
+ <item name="android:alertDialogTheme">@style/SlicerAlertLight</item>
+ </style>
+ <style name="SlicerAlertLight" parent="android:style/Theme.Material.Light.Dialog.Alert">
+ <item name="android:colorAccent">#155D87</item>
+ <item name="android:colorBackground">#FFFFFF</item>
+ <item name="android:textColorPrimary">#18242C</item>
+ <item name="android:textColorSecondary">#52616C</item>
+ <item name="android:windowBackground">@drawable/dialog_surface_light</item>
+ <item name="android:windowMinWidthMajor">320dp</item>
+ <item name="android:windowMinWidthMinor">280dp</item>
+ </style>
+</resources>

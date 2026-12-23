@@ -1,0 +1,7 @@
+curl -sI -r 0-0 "https://drive.usercontent.google.com/download?id=1v9r0d3X_VqwRYqGPHgHbHqQwanxnuRaF&export=download&confirm=t"
+HTTP/1.1 206 Partial Content
+Content-Disposition: attachment; filename="MobileSlicer-v0.111.apk"
+Content-Range: bytes 0-0/30673664
+Last-Modified: Wed, 09 Dec 2026 21:01:11 GMT
+
+Permanent OTA channel still serves v0.111 (30 673 664 bytes). Do NOT replace with v0.116 until independent GO on that SHA.

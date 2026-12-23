@@ -1,0 +1,16 @@
+encoding=utf-8
+expandCamera=True
+collapseCamera=True
+restoreCameraOrientation=False
+attachCameraStage=True
+restoreCameraStage=True
+showCameraPanel=True
+openCamera=True
+openSkipObjects=True
+showSkipPicker=True
+refreshFarm=True
+showFarmBoard=True
+showCloudPanel=True
+setRequestedOrientation=False
+SENSOR_LANDSCAPE=False
+setCover=True

@@ -1,0 +1,263 @@
+SAVE 00_launch n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+SAVE 01_after_dismiss n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAP Модель -> Модель @137,2240
+SAVE tab_model n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAB model hit=Модель ok=True
+TAP Подготовка -> Подготовка @338,2240
+SAVE tab_prep n=52 pkg=True sample=['Prepare', 'FPS —', '⚙', 'v0.125', 'AMS · spools and drying', 'Printer and filament  ▾', 'Printer', 'Bambu Lab H2C  ›', 'Filament', 'ABS  ›', 'H2C feed path', 'Right · Vortek  ›', 'Nozzle: 0.4 mm', 'Quality  ▾', 'Layer height, mm', '0.20  ›']
+TAB prep hit=Подготовка ok=True
+TAP Нарезка -> Нарезка @539,2240
+SAVE tab_slice n=22 pkg=True sample=['Slice', 'FPS —', '⚙', 'v0.125', 'The model is not loaded · Bambu Lab H2C · ABS', 'OrcaSlicer 2.5.1 · Test engine', 'Обычная нарезка: один материал. Работает и для моделей с цветами объектов.', '● Slice locally · test', 'Next: preview →', 'Model', 'Prepare', 'Slice', 'Preview', 'Print', 'App frame rate', 'App settings']
+TAB slice hit=Нарезка ok=True
+TAP Просмотр -> Просмотр @740,2240
+SAVE tab_preview n=19 pkg=True sample=['Preview', 'FPS —', '⚙', 'v0.125', '● Load the trajectories of layers', 'Next: print →', 'Model', 'Prepare', 'Slice', 'Preview', 'Print', 'App frame rate', 'App settings', 'Version 0.125. Check for updates', 'Модель', 'Подготовка']
+TAB preview hit=Просмотр ok=True
+TAP Печать -> Печать @942,2240
+SAVE tab_print n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+TAB print hit=Печать ok=True
+TAP Модель -> Модель @137,2240
+SAVE model_before_fs n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+MISS Развернуть 3D-просмотр на весь экран
+MISS Expand 3D view to full screen
+MISS Deploy a full-screen 3D view
+TAP ⛶ -> ⛶ @959,299
+SAVE model_fullscreen_sys n=4 pkg=True sample=['↺ View', '⛶ Collapse', 'The model is not loaded', 'Close the full screen view.']
+SAVE model_fullscreen n=4 pkg=True sample=['↺ View', '⛶ Collapse', 'The model is not loaded', 'Close the full screen view.']
+SAVE model_after_fs_back n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAP Print -> Print @942,2273
+SAVE default_print0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE default_farm_found0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+FARM_REC default {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": true}, "cards": ["Bambu Lab H2C", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab A1 №2", "Anycubic Kobra 3 Max", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect", "Bambu Lab A1 №2 · Not connected · tap to select and connect", "Anycubic Kobra 3 Max · Slicing only; sending is not ready yet"], "refresh": true, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Refresh farm -> Refresh farm @540,1611
+SAVE farm_after_refresh n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+TAP Bambu Lab A1 -> Bambu Lab A1 №1 · Not connected · tap to select and connect @540,977
+SAVE farm_card_tap n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+MISS CANCEL
+MISS Cancel
+MISS ОТМЕНА
+MISS Отмена
+MISS Close
+MISS Закрыть
+MISS Bambu
+MISS Далее
+MISS Готово
+MISS Выбрать
+MISS Select
+MISS Continue
+MISS Продолжить
+TAP Print -> Print @942,2273
+MISS Printer list
+TAP Список принтеров -> Список принтеров · 4 @552,361
+SAVE printers n=25 pkg=True sample=['My printers', 'Bambu Lab H2C', 'Not connected. · 0.4 mm', '›', '⋮', 'Bambu Lab A1 №1', 'Not connected. · 0.4 mm', '✓', '⋮', 'Bambu Lab A1 №2', 'Not connected. · 0.4 mm', '›', '⋮', 'Anycubic Kobra 3 Max', 'Not connected. · 0.4 mm', 'Slicing · test, export only']
+TAP Print -> Print @942,2273
+SAVE more_scroll0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE more_found1 n=37 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать']
+TAP Internet and cloud -> Internet and cloud @540,1922
+SAVE cloud_panel n=7 pkg=True sample=['Internet and cloud', 'The slicer currently talks to the printer over home Wi‑Fi.', 'Bambu Lab does not provide an official cloud login for a third-party phone app. Bambu Connect is computer-only. Developer Mode works only on the home network and turns cloud off.', 'You can watch and manage printers over the internet in the official Bambu Handy app. Home Wi‑Fi in this slicer stays available.', 'Open Bambu Handy', 'Connect over Wi‑Fi', 'Close']
+TAP Open Bambu Handy -> Open Bambu Handy @539,1319
+SAVE handy_missing n=3 pkg=False sample=['Sign in to find the latest Android apps, games, movies, music, &amp; more', 'Sign in', 'Options']
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Bambu -> Bambu Lab does not provide an official cloud login for a third-party phone app.  @539,998
+TAP Print -> You can watch and manage printers over the internet in the official Bambu Handy  @539,1171
+SAVE more2_found0 n=7 pkg=True sample=['Internet and cloud', 'The slicer currently talks to the printer over home Wi‑Fi.', 'Bambu Lab does not provide an official cloud login for a third-party phone app. Bambu Connect is computer-only. Developer Mode works only on the home network and turns cloud off.', 'You can watch and manage printers over the internet in the official Bambu Handy app. Home Wi‑Fi in this slicer stays available.', 'Open Bambu Handy', 'Connect over Wi‑Fi', 'Close']
+TAP Internet and cloud -> Internet and cloud @539,777
+SAVE cloud_panel_again n=7 pkg=True sample=['Internet and cloud', 'The slicer currently talks to the printer over home Wi‑Fi.', 'Bambu Lab does not provide an official cloud login for a third-party phone app. Bambu Connect is computer-only. Developer Mode works only on the home network and turns cloud off.', 'You can watch and manage printers over the internet in the official Bambu Handy app. Home Wi‑Fi in this slicer stays available.', 'Open Bambu Handy', 'Connect over Wi‑Fi', 'Close']
+TAP Connect over Wi -> Connect over Wi‑Fi @539,1461
+SAVE cloud_wifi_dialog n=24 pkg=True sample=['Connect · Bambu Lab A1 №1', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера', '?', 'Enter access code']
+TAP CANCEL -> CANCEL @565,1822
+TAP Print -> Print @942,2273
+SAVE more3_scroll0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE more3_found1 n=41 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.']
+TAP More -> ⚙  More @508,2073
+MISS Internet and cloud
+MISS Интернет и облако
+TAP Print -> Print @942,2273
+SAVE default_print n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE default_camscroll_scroll0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE default_camscroll_found1 n=41 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере']
+TAP Камера -> Камера @301,1580
+SAVE default_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @539,1388
+CAM_REC default {"camera_btn": true, "connect": true, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [1080, 2400], "density": 420, "screen_dp": 411.4, "dialog_bounds": [52, 941, 1027, 1044], "dialog_w_px": 975, "dialog_h_px": 103, "dialog_w_dp": 371.4, "ratio": 0.903, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+TAP Печать -> Печать @942,2240
+SAVE wifi_cam_scroll0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE wifi_cam_found1 n=41 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере']
+TAP Камера -> Камера @301,1580
+MISS Подключить по Wi
+TAP Connect over Wi -> Connect over Wi‑Fi @539,1217
+SAVE wifi_dialog n=24 pkg=True sample=['Connect · Bambu Lab A1 №1', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера', '?', 'Enter access code']
+MISS ОТМЕНА
+MISS Отмена
+TAP CANCEL -> CANCEL @565,1822
+TAP Печать -> Печать @942,2240
+SAVE files_scroll0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE files_found1 n=41 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере']
+TAP Файлы -> Файлы @778,1580
+SAVE files_gate n=24 pkg=True sample=['Connect · Bambu Lab A1 №1', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера', '?', 'Enter access code']
+MISS ОТМЕНА
+MISS Отмена
+TAP CANCEL -> CANCEL @565,1822
+MISS App settings
+MISS Настройки приложения
+TAP ⚙ -> ⚙ @831,152
+SAVE settings n=8 pkg=True sample=['App settings', 'Appearance', 'Language · System default', 'Theme · Bambu  ›', 'Model view · Solid', 'Units · mm', 'Accent colour — available&#10;Pink — in development&#10;Grey — unavailable', 'Close']
+TAP Theme -> Theme · Bambu  › @540,1069
+SAVE theme n=15 pkg=True sample=['Choose appearance', 'One interface · four themes', 'Bambu ✓', 'Graphite · green', 'Orca', 'Graphite · cyan', 'Prusa', 'Graphite · orange', 'Light', 'White · blue', 'Cancel', 'Theme. Bambu', 'Theme. Orca', 'Theme. Prusa', 'Theme. Light']
+MISS Close
+MISS Закрыть
+TAP CANCEL -> Cancel @540,1713
+MISS Close
+MISS Закрыть
+MISS Prepare
+MISS Подготовка
+SAVE prepare2 n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home', 'Phone', 'Messages', 'Chrome', 'Predicted app: Slicer 3D', 'Google', 'Google search', 'Google app', 'Voice search']
+MISS AMS
+MISS spools
+MISS катушк
+MISS Print
+MISS Печать
+MISS Model
+MISS Модель
+MISS v0.125
+MISS Check for updates
+MISS Version 0.125
+MISS Проверить обновления
+MISS v0.125
+SAVE update_check n=17 pkg=False sample=['Sun, Dec 20', 'Phone', 'Messages', 'Chrome', 'Slicer 3D', 'At a glance', 'Sun, Dec 20', 'Home', 'Phone', 'Messages', 'Chrome', 'Predicted app: Slicer 3D', 'Google', 'Google search', 'Google app', 'Voice search']
+MISS OK
+MISS ОК
+MISS Close
+MISS Закрыть
+MISS Later
+MISS Позже
+MISS LATER
+COVER c280_f10
+SAVE c280_f10_start n=48 pkg=True sample=['A1 №1 ▾', 'PLA ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAP Print -> Print @247,595
+SAVE c280_f10_print0 n=33 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE c280_f10_farm_found0 n=33 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+FARM_REC c280_f10 {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": true}, "cards": ["Bambu Lab A1 №1", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab A1 №2", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect", "Bambu Lab A1 №2 · Not connected · tap to select and connect"], "refresh": false, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Print -> Print @247,595
+SAVE c280_f10_print n=33 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE c280_f10_camscroll_scroll0 n=33 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE c280_f10_camscroll_scroll1 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.']
+SAVE c280_f10_camscroll_found2 n=33 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Камера -> Камера @78,534
+SAVE c280_f10_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @140,404
+CAM_REC c280_f10 {"camera_btn": true, "connect": false, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [280, 640], "density": 160, "screen_dp": 280.0, "dialog_bounds": [20, 208, 260, 273], "dialog_w_px": 240, "dialog_h_px": 65, "dialog_w_dp": 240.0, "ratio": 0.857, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+COVER c280_f13
+SAVE c280_f13_start n=48 pkg=True sample=['A1 №1 ▾', 'PLA ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAP Print -> Print @247,595
+SAVE c280_f13_print0 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+SAVE c280_f13_farm_found0 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+FARM_REC c280_f13 {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": false}, "cards": ["Bambu Lab A1 №1", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab A1 №2", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect", "Bambu Lab A1 №2 · Not connected · tap to select and connect"], "refresh": false, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Print -> Print @247,595
+SAVE c280_f13_print n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+SAVE c280_f13_camscroll_scroll0 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+SAVE c280_f13_camscroll_scroll1 n=32 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Model']
+SAVE c280_f13_camscroll_scroll2 n=32 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model', 'Prep.']
+SAVE c280_f13_camscroll_found3 n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Model', 'Prep.', 'Slice']
+TAP Камера -> Камера @78,507
+SAVE c280_f13_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @140,421
+CAM_REC c280_f13 {"camera_btn": true, "connect": false, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [280, 640], "density": 160, "screen_dp": 280.0, "dialog_bounds": [20, 191, 260, 264], "dialog_w_px": 240, "dialog_h_px": 73, "dialog_w_dp": 240.0, "ratio": 0.857, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+COVER c320_f10
+SAVE c320_f10_start n=48 pkg=True sample=['A1 №1 ▾', 'PLA ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAP Print -> Print @280,591
+SAVE c320_f10_print0 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE c320_f10_farm_found0 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+FARM_REC c320_f10 {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": true}, "cards": ["Bambu Lab A1 №1", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab A1 №2", "Anycubic Kobra 3 Max", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect", "Bambu Lab A1 №2 · Not connected · tap to select and connect", "Anycubic Kobra 3 Max · Slicing only; sending is not ready yet"], "refresh": false, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Print -> Print @280,591
+SAVE c320_f10_print n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE c320_f10_camscroll_scroll0 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE c320_f10_camscroll_scroll1 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.']
+SAVE c320_f10_camscroll_found2 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.', '⚙  More', '⌃']
+TAP Камера -> Камера @90,394
+SAVE c320_f10_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @160,404
+CAM_REC c320_f10 {"camera_btn": true, "connect": false, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [320, 640], "density": 160, "screen_dp": 320.0, "dialog_bounds": [20, 208, 300, 273], "dialog_w_px": 280, "dialog_h_px": 65, "dialog_w_dp": 280.0, "ratio": 0.875, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+COVER c320_f13
+SAVE c320_f13_start n=48 pkg=True sample=['A1 №1 ▾', 'PLA ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAP Print -> Print @280,591
+SAVE c320_f13_print0 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+SAVE c320_f13_farm_found0 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+FARM_REC c320_f13 {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": false}, "cards": ["Bambu Lab A1 №1", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab A1 №2", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect", "Bambu Lab A1 №2 · Not connected · tap to select and connect"], "refresh": false, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Print -> Print @280,591
+SAVE c320_f13_print n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+SAVE c320_f13_camscroll_scroll0 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Model']
+SAVE c320_f13_camscroll_scroll1 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Model', 'Prep.']
+SAVE c320_f13_camscroll_scroll2 n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model', 'Prep.', 'Slice']
+SAVE c320_f13_camscroll_found3 n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.', '⚙  More', '⌃', 'Model']
+TAP Камера -> Камера @90,363
+SAVE c320_f13_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @160,421
+CAM_REC c320_f13 {"camera_btn": true, "connect": false, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [320, 640], "density": 160, "screen_dp": 320.0, "dialog_bounds": [20, 191, 300, 264], "dialog_w_px": 280, "dialog_h_px": 73, "dialog_w_dp": 280.0, "ratio": 0.875, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+SAVE c320_f15_start n=48 pkg=True sample=['A1 №1 ▾', 'PLA ▾', '＋', '↶', '↷', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Size', 'Rotate', 'Move']
+TAP Print -> Print @280,591
+SAVE c320_f15_print0 n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Model', 'Prep.']
+SAVE c320_f15_farm_found0 n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Model', 'Prep.']
+FARM_REC c320_f15 {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": false}, "cards": ["Bambu Lab A1 №1", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect"], "refresh": false, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Print -> Print @280,591
+SAVE c320_f15_print n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Model', 'Prep.']
+SAVE c320_f15_camscroll_scroll0 n=29 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Model', 'Prep.']
+SAVE c320_f15_camscroll_scroll1 n=31 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Model', 'Prep.']
+SAVE c320_f15_camscroll_scroll2 n=28 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model', 'Prep.', 'Slice', 'Layers']
+SAVE c320_f15_camscroll_found3 n=28 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.', 'Model', 'Prep.', 'Slice']
+TAP Камера -> Камера @90,397
+SAVE c320_f15_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @160,428
+CAM_REC c320_f15 {"camera_btn": true, "connect": false, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [320, 640], "density": 160, "screen_dp": 320.0, "dialog_bounds": [20, 184, 300, 263], "dialog_w_px": 280, "dialog_h_px": 79, "dialog_w_dp": 280.0, "ratio": 0.875, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+SAVE fold600_start n=48 pkg=True sample=['A1 №1 ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Size', 'Rotate', 'Move']
+TAP Print -> Print @528,844
+SAVE fold600_print0 n=42 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE fold600_farm_found0 n=42 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+FARM_REC fold600 {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": true}, "cards": ["Bambu Lab A1 №1", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab A1 №2", "Anycubic Kobra 3 Max", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect", "Bambu Lab A1 №2 · Not connected · tap to select and connect", "Anycubic Kobra 3 Max · Slicing only; sending is not ready yet"], "refresh": true, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Print -> Print @528,844
+SAVE fold600_print n=42 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE fold600_camscroll_scroll0 n=42 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE fold600_camscroll_found1 n=36 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера']
+TAP Камера -> Камера @162,653
+SAVE fold600_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @300,523
+CAM_REC fold600 {"camera_btn": true, "connect": true, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [600, 900], "density": 160, "screen_dp": 600.0, "dialog_bounds": [20, 342, 580, 386], "dialog_w_px": 560, "dialog_h_px": 44, "dialog_w_dp": 560.0, "ratio": 0.933, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+TAP Model -> Model @71,844
+SAVE fold600_model n=48 pkg=True sample=['A1 №1 ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Size', 'Rotate', 'Move']
+TAP Print -> Print @528,844
+SAVE fold600_more_scroll0 n=42 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE fold600_more_scroll1 n=40 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Not connected · tap to select and connect', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.']
+SAVE fold600_more_found2 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.', '⚙  More']
+TAP Internet and cloud -> Internet and cloud @300,710
+SAVE fold600_cloud n=7 pkg=True sample=['Internet and cloud', 'The slicer currently talks to the printer over home Wi‑Fi.', 'Bambu Lab does not provide an official cloud login for a third-party phone app. Bambu Connect is computer-only. Developer Mode works only on the home network and turns cloud off.', 'You can watch and manage printers over the internet in the official Bambu Handy app. Home Wi‑Fi in this slicer stays available.', 'Open Bambu Handy', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @300,603
+SAVE land_start n=48 pkg=True sample=['A1 №1 ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+TAP Print -> Print @942,2273
+SAVE land_print n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+TAP Print -> Print @942,2273
+SAVE land_print0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE land_farm_found0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+FARM_REC land {"farm_first": true, "skip_visible": false, "farm_found": true, "groups": {"printing": true, "idle": false, "noconnection": true, "other": true}, "cards": ["Bambu Lab A1 №1", "Bambu Lab H2C", "Bambu Lab A1 №1", "Bambu Lab A1 №2", "Anycubic Kobra 3 Max", "Bambu Lab H2C · Not connected · tap to select and connect", "Bambu Lab A1 №1 · Not connected · tap to select and connect", "Bambu Lab A1 №2 · Not connected · tap to select and connect", "Anycubic Kobra 3 Max · Slicing only; sending is not ready yet"], "refresh": true, "no_print_from_farm": true, "connect_hint": true, "pkg": true}
+TAP Print -> Print @942,2273
+SAVE land_print n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE land_camscroll_scroll0 n=43 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Bambu Lab A1 №1', 'Список принтеров · 4', '▾', 'Farm', 'All printers and their status. Printing is not started from here.', 'No connection · 3', 'Bambu Lab H2C', 'Not connected · tap to select and connect', 'Bambu Lab A1 №1', 'Not connected · tap to select and connect', 'Bambu Lab A1 №2', 'Not connected · tap to select and connect']
+SAVE land_camscroll_found1 n=39 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.125', 'Not connected · tap to select and connect', 'Other brands · 1', 'Anycubic Kobra 3 Max', 'Slicing only; sending is not ready yet', 'Refresh farm', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы']
+TAP Камера -> Камера @301,1399
+SAVE land_camera n=4 pkg=True sample=['Camera · Bambu Lab A1 №1', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @539,1388
+CAM_REC land {"camera_btn": true, "connect": true, "watch": false, "wifi": true, "close": true, "reason": true, "metrics": {"ok": true, "screen_px": [1080, 2400], "density": 420, "screen_dp": 411.4, "dialog_bounds": [52, 941, 1027, 1044], "dialog_w_px": 975, "dialog_h_px": 103, "dialog_w_dp": 371.4, "ratio": 0.903, "near_full": false, "looks_540_cap": false, "title": "Camera · Bambu Lab A1 №1"}, "pkg": true}
+SAVE 99_restored n=48 pkg=True sample=['A1 №1 ▾', '↶', '↷', 'PLA ▾', '＋', 'FPS —', '⚙', 'v0.125', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'The model is not loaded', 'Scale', 'Rotate', 'Move']
+QA125_DONE

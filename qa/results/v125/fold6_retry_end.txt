@@ -1,0 +1,15 @@
+﻿TIME=2026-12-20T14:58:02.5308989+03:00
+ADB_DEVICES:
+List of devices attached
+emulator-5554          device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 device:emu64xa transport_id:4
+
+
+USB_PRESENT=False
+
+Pinging 192.168.3.80 with 32 bytes of data:
+Request timed out.
+
+Ping statistics for 192.168.3.80:
+    Packets: Sent = 1, Received = 0, Lost = 1 (100% loss),
+
+TCP_34639=False

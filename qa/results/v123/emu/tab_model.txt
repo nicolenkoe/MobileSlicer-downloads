@@ -1,0 +1,53 @@
+H2C ▾
+↶
+↷
+ABS ▾
+＋
+FPS —
+⚙
+v0.123
+↺
+⊙
+⛶
+Plate 1 / 1 ▾
++ Plate
+cube20.stl
+⋮
+20 × 20 × 20 mm
+Scale
+Rotate
+Move
+Copies
+Bounds
+Delete
+More
+Prepare →
+Model
+Prepare
+Slice
+Preview
+Print
+Bambu Lab H2C
+Undo
+Redo
+Open model
+App frame rate
+App settings
+Check for updates
+Remove the view
+Centralize the allocated
+Expand 3D view to full screen
+Потяните для изменения высоты рабочего стола
+Object menu
+Масштаб
+Поворот
+Сдвиг
+Копии
+Границы
+Удалить
+Ещё
+Модель
+Подготовка
+Нарезка
+Просмотр
+Печать

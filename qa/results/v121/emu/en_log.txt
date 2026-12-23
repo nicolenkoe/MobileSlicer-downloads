@@ -1,0 +1,65 @@
+SAVE en00_relaunch_raw n=35 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Состояние не получено.', 'Подключить по Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+SAVE en01_start n=35 pkg=True sample=['Печать', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Состояние не получено.', 'Подключить по Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+TAP ⚙ -> ⚙ @831,152
+SAVE en02_settings_before n=8 pkg=True sample=['Настройки приложения', 'Внешний вид', 'Язык · Русский', 'Тема · Bambu  ›', 'Вид модели · Сплошной', 'Единицы · мм', 'Акцентный цвет — работает&#10;Розовый — в разработке&#10;Серый — недоступно', 'Закрыть']
+TAP Язык -> Язык · Русский @540,927
+SAVE en03_language n=5 pkg=True sample=['Выберите язык', 'Как в системе', 'Русский', 'English', 'ОТМЕНА']
+TAP English -> English @540,1313
+SAVE en04_after_english n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+TAP Model -> Model @137,2273
+SAVE en_tab_model n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.121', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl', '⋮', '20 × 20 × 20 mm']
+TAP Prepare -> Prepare @338,2273
+SAVE en_tab_prep n=52 pkg=True sample=['Prepare', 'FPS —', '⚙', 'v0.121', 'AMS · spools and drying', 'Printer and filament  ▾', 'Printer', 'Bambu Lab H2C  ›', 'Filament', 'ABS  ›', 'H2C feed path', 'Right · Vortek  ›', 'Nozzle: 0.4 mm', 'Quality  ▾', 'Layer height, mm', '0.20  ›']
+TAP Slice -> Slice @539,2273
+SAVE en_tab_slice n=22 pkg=True sample=['Slice', 'FPS —', '⚙', 'v0.121', 'cube20.stl · Bambu Lab H2C · ABS', 'OrcaSlicer 2.5.1 · Test engine', 'Обычная нарезка: один материал. Работает и для моделей с цветами объектов.', '● Slice locally · test', 'Next: preview →', 'Model', 'Prepare', 'Slice', 'Preview', 'Print', 'App frame rate', 'App settings']
+TAP Preview -> Preview @740,2273
+SAVE en_tab_preview n=19 pkg=True sample=['Preview', 'FPS —', '⚙', 'v0.121', 'Сначала нарежьте модель. Обычная нарезка доступна всегда.', '● Slice locally · test', 'Model', 'Prepare', 'Slice', 'Preview', 'Print', 'App frame rate', 'App settings', 'Version 0.121. Check for updates', 'Модель', 'Подготовка']
+TAP Print -> Print @942,2273
+SAVE en_tab_print n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+TAP Model -> Model @137,2273
+SAVE en_model2 n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.121', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl', '⋮', '20 × 20 × 20 mm']
+MISS Expand 3D view to full screen
+MISS Deploy a full-screen 3D view
+TAP ⛶ -> ⛶ @959,299
+SAVE en_fs_sys2 n=6 pkg=True sample=['↺ View', '⊙', '⛶ Collapse', 'cube20.stl', 'Centralize the allocated', 'Close the full screen view.']
+SAVE en_fs3d2 n=6 pkg=True sample=['↺ View', '⊙', '⛶ Collapse', 'cube20.stl', 'Centralize the allocated', 'Close the full screen view.']
+SAVE en_fs_back2 n=53 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.121', '↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl', '⋮', '20 × 20 × 20 mm']
+TAP Print -> Print @942,2273
+SAVE en_print2 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+MISS Camera
+MISS Printer camera
+SAVE en_camera2 n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+TAP Connect over Wi -> Connect over Wi‑Fi @540,735
+SAVE en_wifi2 n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера', '?', 'Enter access code']
+TAP CANCEL -> CANCEL @565,1826
+TAP Print -> Print @942,2273
+MISS Printer list
+TAP Bambu Lab H2C -> Bambu Lab H2C @552,285
+SAVE en_printers2 n=9 pkg=True sample=['My printers', 'Bambu Lab H2C', 'Not connected. · 0.4 mm', '✓', '⋮', 'Add принтер', 'Из списка', 'Найти по Wi‑Fi', 'Set up подключение']
+TAP Prepare -> Prepare @338,2273
+SAVE en_prepare2 n=52 pkg=True sample=['Prepare', 'FPS —', '⚙', 'v0.121', 'AMS · spools and drying', 'Printer and filament  ▾', 'Printer', 'Bambu Lab H2C  ›', 'Filament', 'ABS  ›', 'H2C feed path', 'Right · Vortek  ›', 'Nozzle: 0.4 mm', 'Quality  ▾', 'Layer height, mm', '0.20  ›']
+TAP AMS -> AMS · spools and drying @540,286
+SAVE en_ams2 n=24 pkg=True sample=['Connect · Bambu Lab H2C', 'Подключение по домашней Wi‑Fi. Сначала найдите принтер в сети или введите адрес вручную, затем код с экрана принтера.', '⌕ Найти по Wi‑Fi', 'Поиск подставит адрес и серийный номер. Код доступа всё равно нужен с экрана принтера.', 'Адрес в Wi‑Fi', '—', '.', '—', '.', '—', '.', '—', 'Серийный номер', 'Код с экрана принтера', '?', 'Enter access code']
+TAP Model -> Model @137,2273
+TAP More -> More @875,1961
+SAVE en_model_more n=56 pkg=True sample=['↺', '⊙', '⛶', 'Plate 1 / 1 ▾', '+ Plate', 'cube20.stl', '⋮', '20 × 20 × 20 mm', 'Scale', 'Rotate', 'Move', 'Copies', 'Bounds', 'Delete', 'More', 'Divide']
+TAP Print -> Print @942,2273
+SAVE en_before_update n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+TAP v0.121 -> v0.121 @963,152
+SAVE en_update n=3 pkg=True sample=['Up to date', 'You have the latest version v0.121. No download was started.', 'OK']
+TAP OK -> OK @813,1332
+SAVE en_c320_f13_start n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Model']
+TAP Print -> Print @280,591
+SAVE en_c320_f13_print n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Model']
+MISS Camera
+TAP Камера -> Камера @90,496
+SAVE en_c320_f13_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @160,421
+TAP Print -> Print @247,595
+SAVE en_c280_f13_print n=30 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Model']
+MISS Camera
+TAP Камера -> Камера @78,492
+SAVE en_c280_f13_camera n=4 pkg=True sample=['Camera · Bambu Lab H2C', 'First connect the printer over Wi‑Fi.', 'Connect over Wi‑Fi', 'Close']
+TAP Close -> Close @140,421
+SAVE en99_restored n=35 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.121', 'Bambu Lab H2C', 'Список принтеров · 1', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'На принтере', 'Камера', 'Файлы', 'Отправка на печать', 'Сначала откройте или нарежьте модель — тогда здесь появятся кнопки отправки.']
+EN121_DONE

@@ -1,0 +1,10 @@
+{
+  "h2c_default_camera": {"w_dp": 403.4, "ratio": 0.991, "bounds": [10, 909, 1069, 1491], "screen": "1080x2400 dens420 ~411dp"},
+  "h2c_c280_f10_camera": {"w_dp": 272.0, "ratio": 0.986, "bounds": [4, 196, 276, 443], "screen": "280x640 dens160"},
+  "h2c_c280_f13_camera": {"w_dp": 272.0, "ratio": 0.986, "bounds": [4, 179, 276, 460], "screen": "280x640 dens160"},
+  "h2c_c320_f10_camera": {"w_dp": 312.0, "ratio": 0.987, "bounds": [4, 209, 316, 431], "screen": "320x640 dens160"},
+  "h2c_c320_f13_camera": {"w_dp": 312.0, "ratio": 0.987, "bounds": [4, 179, 316, 460], "screen": "320x640 dens160"},
+  "h2c_c320_f15_camera": {"w_dp": 312.0, "ratio": 0.987, "bounds": [4, 172, 316, 467], "screen": "320x640 dens160"},
+  "h2c_fold600_camera": {"w_dp": 592.0, "ratio": 0.993, "bounds": [4, 330, 596, 562], "screen": "600x900 dens160"},
+  "land_ok_camera": {"w_px": 2379, "ratio": 0.996, "bounds": [10, 249, 2389, 831], "screen": "2400x1080 rotation=1"}
+}

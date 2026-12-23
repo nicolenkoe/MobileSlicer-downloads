@@ -1,0 +1,24 @@
+'Пропустить объект' utf8=0 utf16le=0
+'Пропуск недоступен' utf8=0 utf16le=0
+'openSkipObjects' utf8=0 utf16le=0
+'Ферма' utf8=1 utf16le=0
+'Обновить ферму' utf8=2 utf16le=0
+'Печатают' utf8=1 utf16le=0
+'Свободны' utf8=1 utf16le=0
+'Нет связи' utf8=3 utf16le=0
+'Другие марки' utf8=1 utf16le=0
+'Интернет и облако' utf8=1 utf16le=0
+'Открыть Bambu Handy' utf8=1 utf16le=0
+'Bambu Handy' utf8=4 utf16le=0
+'Все принтеры и состояние' utf8=1 utf16le=0
+'Печать отсюда не запускается' utf8=1 utf16le=0
+'Официального облачного входа' utf8=1 utf16le=0
+'Farm' utf8=4 utf16le=0
+'Refresh farm' utf8=0 utf16le=0
+'Internet and cloud' utf8=0 utf16le=0
+'showFarmBoard' utf8=1 utf16le=0
+'showCloudPanel' utf8=1 utf16le=0
+'refreshFarm' utf8=1 utf16le=0
+'Смотреть видео' utf8=0 utf16le=0
+'Watch video' utf8=0 utf16le=0
+'Подключить по Wi' utf8=3 utf16le=0

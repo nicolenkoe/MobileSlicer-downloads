@@ -1,0 +1,2 @@
+System UI isn't responding
+Close app

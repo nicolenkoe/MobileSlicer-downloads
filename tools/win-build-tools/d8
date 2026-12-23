@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+REAL="$(cygpath -w "${ANDROID_BUILD_TOOLS:?}/lib/d8.jar")"
+ARGS=()
+LIST=""
+while [[ $# -gt 0 ]]; do
+  a="$1"; shift
+  if [[ "$a" == "--class-list" ]]; then
+    LIST="$1"; shift
+    continue
+  fi
+  if [[ "$a" == -* ]]; then
+    ARGS+=("$a")
+  elif [[ -e "$a" ]]; then
+    ARGS+=("$(cygpath -w "$a")")
+  else
+    ARGS+=("$a")
+  fi
+done
+if [[ -n "$LIST" && -f "$LIST" ]]; then
+  while IFS= read -r f; do
+    [[ -z "$f" ]] && continue
+    ARGS+=("$(cygpath -w "$f")")
+  done < "$LIST"
+fi
+exec "${JAVA_HOME}/bin/java.exe" -Xmx2048M -Xss1m -cp "$REAL" com.android.tools.r8.D8 "${ARGS[@]}"

@@ -1,0 +1,5 @@
+version=v0.111
+platform=Android
+file=MobileSlicer-v0.111.apk
+size=30673664
+sha256=bd5883ec0ba9f8572a049988dbb997ac5f680bb8d083e1ad3e880c9c3f5bb1d3

@@ -1,0 +1,6 @@
+CameraRtspTunnel.java is adapted from bambu-dash RtspTunnel.java
+https://github.com/zwmwei/bambu-dash
+MIT License · Copyright (c) 2026 zwmwei
+
+MobileSlicer changes: certificate pinning (no trust-all), forced TCP interleaved
+transport, SDP line sanitization, Russian diagnostic helpers. Full MIT text applies.

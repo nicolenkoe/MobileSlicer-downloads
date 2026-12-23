@@ -1,0 +1,7 @@
+Fold6 retry start 2026-12-20 ~12:27 local
+USB RFCX7071S8J: not present in adb devices
+adb devices: emulator-5554 only
+ping 192.168.3.80: timeout
+Wi-Fi adb 192.168.3.80:34639: TcpTestSucceeded False
+Lock file stale (until 2026-12-12); lock not taken because device offline.
+Fold7 not touched.

@@ -1,0 +1,10 @@
+WM Physical size: 1080x2400 rot=1 accel=0
+SAVE land_retry_start n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+TAP Print -> Print @2130,953
+SAVE land_retry_print n=26 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.124', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model']
+SAVE land_retry_scroll1 n=26 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.124', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model']
+SAVE land_retry_scroll2 n=26 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.124', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model']
+SAVE land_retry_scroll3 n=26 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.124', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model']
+SAVE land_retry_scroll4 n=26 pkg=True sample=['Print', 'FPS —', '⚙', 'v0.124', 'Bambu Lab H2C', 'Список принтеров · 4', '▾', 'Состояние', 'Status unavailable.', 'Connect over Wi‑Fi', 'Нужны адрес, серийный номер и код с экрана принтера. Поиск в сети сам не подключает управление.', 'Model']
+SAVE land_retry_restored n=48 pkg=True sample=['H2C ▾', '↶', '↷', 'ABS ▾', '＋', 'FPS —', '⚙', 'v0.124', '↺', '⛶', 'Plate 1 / 1 ▾', '+ Plate']
+LAND124_DONE

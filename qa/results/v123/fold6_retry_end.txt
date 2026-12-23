@@ -1,0 +1,15 @@
+﻿Fold6 retry end 2026-12-20 12:42 local
+adb devices:
+List of devices attached
+emulator-5554          device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 device:emu64xa transport_id:4
+
+USB/F956 present: False
+
+Pinging 192.168.3.80 with 32 bytes of data:
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.3.80:
+    Packets: Sent = 2, Received = 0, Lost = 2 (100% loss),
+Wi-Fi adb 192.168.3.80:34639 TcpTestSucceeded: False
+Fold7 not touched. Phone screen not woken.
